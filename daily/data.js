@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "28 Nov 2026, 6:57 AM IST";
+const UPDATED = "29 Nov 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "If you can design one thing, you can design everything.",
-  "author": "Massimo Vignelli"
+  "text": "Engineering is the art of directing the great sources of power in nature for the use and convenience of man.",
+  "author": "Thomas Tredgold"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Marc Marquez announces retirement from MotoGP",
-        "source": "motogp.com",
-        "url": "https://www.motogp.com/en/news/2026/11/27/marc-marquez-announces-retirement-from-motogp/1268528",
-        "img": "https://resources.motogp.pulselive.com/photo-resources/2026/11/27/6b621185-16d9-479a-8300-827e355ff987/RD21_Portimao_2026-04406-1-.jpg?width=1200&height=630",
-        "why": "The eight-time premier-class champion, level with Agostini's record, retires as reigning champion; Valencia is his final weekend."
+        "title": "MotoGP Valencia GP: Bezzecchi dominates sprint, Marquez 13th after start drama",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-bezzecchi-dominates-sprint-marquez-13th-after-start-drama/10878638/",
+        "img": "https://cdn-1.motorsport.com/images/amp/YBVjgMvY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
+        "why": "Marquez's Ducati caught fire on the grid; the restarted 12-lap sprint went to Bezzecchi ahead of Martin and Bastianini."
       },
       {
-        "title": "Royal Enfield Himalayan 750 launched from Rs 4.89 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/royal-enfield-himalayan-750-launched-from-rs-489-lakh-441443",
-        "img": "https://asset.autocarindia.com/static/news/images/20261127_141046_998311bd.jpg",
-        "why": "Introductory prices run Rs 4.89–6.29 lakh across three variants; bookings open countrywide on December 1."
+        "title": "BMW M 1000 RR India launch price Rs 59.90 lakh – 218 hp, 300 kmph",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/bmw-m-1000-rr-india-launch-price-rs-59-90-lakh-218-hp-300-kmph-12562122.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/BMW-M-1000-RR-india-launch-price-4.jpg",
+        "why": "Imported fully built; the 999cc four now makes 218 hp at 14,500 rpm, 6 hp more than before."
       },
       {
-        "title": "Harley-Davidson turns 17 in India with Mission: The Big RIDE",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/the-big-ride-harley-davidson-india-plans-12562220.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/Artie-Starrs-Pawan-Munjal.jpeg",
-        "why": "A new plan with Hero MotoCorp; the Hero-built X range has sold over 50,000 units, with new dealerships planned."
+        "title": "150cc to 200cc motorcycle sales Oct 2026 – Pulsar, Apache, Unicorn, FZ, MT15, R15",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/150cc-to-200cc-motorcycle-sales-oct-2026-pulsar-apache-unicorn-12562293.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-11.jpg",
+        "why": "The segment grew 10.92% to 2,40,506 units; Pulsar (65,292) narrowly led TVS Apache (63,411)."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "New Mini Cooper SE launched at Rs 53.9 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/new-mini-cooper-se-launched-at-rs-539-lakh-441433",
-        "img": "https://asset.autocarindia.com/static/news/images/20261127_080619_3b354e6c.png",
-        "why": "The second-gen EV gets a 54.2kWh battery and 402km WLTP range; deliveries start in December."
+        "title": "Hyundai Mercury electric SUV debuts – previews Ioniq M with battery swapping",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/hyundai-mercury-electric-suv-debuts-ioniq-m-battery-swapping-12562177.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-ioniq-mercury-concept-suv-debuts-4.jpg",
+        "why": "Shown at Guangzhou; the production Ioniq M is due in H1 2027, with a CATL battery-swap version in development."
       },
       {
-        "title": "Stellantis plans further European factory halts amid rising competition",
-        "source": "Just Auto",
-        "url": "https://www.just-auto.com/news/stellantis-plans-further-european-factory-halts/",
-        "img": "https://www.just-auto.com/wp-content/uploads/sites/30/2026/11/shutterstock_2827268783.jpg",
-        "why": "Mulhouse and Rennes pause over the holidays and about 500 temporary Sochaux jobs go, citing weak demand and Chinese rivals."
+        "title": "Hyundai developing first MPV for Indian market, targeting Innova Hycross segment",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/hyundai-developing-first-mpv-for-indian-market-targeting-innova-hycross-segment-136220",
+        "img": "https://img.autocarpro.in/autocarpro/3a7a35d2-e810-4898-ba09-e5ded0ec9df1_image.png",
+        "why": "Codenamed Ki1i, the C-segment MPV would sit above the Ertiga as the Innova Crysta faces CAFE 3 exit in 2027."
       },
       {
-        "title": "Toyota Innova Hycross facelift launched at Rs 19.59 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/toyota-innova-hycross-facelift-launched-at-rs-1959-lakh-441417",
-        "img": "https://asset.autocarindia.com/static/news/images/20261125_131847_7b49a243.jpg",
-        "why": "The mid-life update adds E85 flex-fuel capability, making it India's only strong-hybrid flex-fuel vehicle on sale."
+        "title": "Maruti 800 chassis 100014 – a place in automotive history",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/maruti-800-first-car-world-vehicle-heritage-12562206.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/Maruti-800-First-Car.jpeg",
+        "why": "India's first Maruti 800, delivered 14 Dec 1983, won FIVA's inaugural World Vehicle Heritage Award."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Neuralink receives FDA approval for 'pivotal' brain implant trial in ALS patients",
-        "source": "Engadget",
-        "url": "https://www.engadget.com/2329008/neuralink-receives-fda-approval-for-brain-implant-trial-in-als-patients/",
-        "img": "https://www.engadget.com/img/gallery/neuralink-receives-fda-approval-for-pivotal-brain-implant-trial-in-als-patients/l-intro-1795677911.jpg",
-        "why": "The FDA authorised the first US pivotal trial of an implantable brain-computer interface."
+        "title": "Harvard's tiny UV light chip could help shrink quantum computers",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+        "img": "https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp",
+        "why": "The thin-film lithium niobate chip emits 4.2 mW at 390 nm, about 120 times prior devices at that wavelength."
       },
       {
-        "title": "Firms set up memory chip 'war rooms' as some prices jump 10x",
-        "source": "The Next Web",
-        "url": "https://thenextweb.com/news/memory-shortage-war-rooms-musk-samsung-wsj",
-        "img": "https://media.thenextweb.com/2026/10/circuit-board-processor-chip-macro.jpg",
-        "why": "The shift to HBM is squeezing memory supply; dozens of phone models in India rose Rs 1,000–4,000."
+        "title": "Quantum: 'Five years, that's all we got…'",
+        "source": "The Register",
+        "url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
+        "img": "https://image.theregister.com/5312040.jpg?imageId=5312040&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "why": "Surface-code error correction can need 500 to 2,000 physical qubits per logical qubit; today's machines run only a handful."
       },
       {
-        "title": "European quantum community reacts to new quantum strategy",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/11/26/european-quantum-community-reacts-to-new-quantum-strategy/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/11/1x3li7tgf6o-1.jpg",
-        "why": "The EU proposed a Quantum Act to commercialise research, secure supply chains and coordinate post-quantum migration."
+        "title": "Quantum leap: computing's next frontier takes shape",
+        "source": "Taipei Times (AFP)",
+        "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/29/2003868561",
+        "img": "https://img.taipeitimes.com/images/2026/11/29/P09-261129-310.jpg",
+        "why": "The European Commission plans to earmark up to €50 billion for quantum computing and AI."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Finnable raises INR 405 Cr Series C to expand formal credit",
-        "source": "Entrepreneur India",
-        "url": "https://india.entrepreneur.com/business-news/finnable-raises-inr-405-cr-series-c-to-expand-formal-credit",
-        "img": "https://india.entrepreneur.com/wp-content/uploads/sites/5/2026/11/team_finnable_309e51b294.png",
-        "why": "The Bengaluru lender's round adds Bharat Value Fund and NKSquared; AUM is above Rs 4,600 Cr."
-      },
-      {
-        "title": "GEF Capital Partners announces first close of India Climate Fund IV at $615 Mn",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/gef-capital-partners-announces-first-close-of-india-climate-fund-iv-at-615-mn/",
-        "img": "https://asset.inc42.com/2026/11/neogeo-funding-social-.jpg",
-        "why": "The first close beat target, about 40% larger than the prior $440 Mn fund, for mid-market cleantech."
-      },
-      {
-        "title": "Exclusive: Namma Yatri raises Rs 27.25 Cr led by Michael & Susan Dell Foundation",
+        "title": "Funding and acquisitions in Indian startups this week [Nov 23 – Nov 28]",
         "source": "Entrackr",
-        "url": "https://entrackr.com/exclusive/exclusive-namma-yatri-raises-rs-2725-cr-led-by-michael-susan-dell-foundation-12844724",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/11/27/namma-yatri-2026-11-27-09-43-41.png",
-        "why": "The zero-commission ride-hailing app's pre-Series A values it at an estimated ~Rs 526 Cr post-money."
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/11/28/feature-image-2026-11-28-10-39-49.png",
+        "why": "15 startups raised $190.18M, down over 34% week on week; travel brand Bloom's $75M round led."
+      },
+      {
+        "title": "Delhivery takes Warburg Pincus, BII to arbitration over Ecom Express deal",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
+        "img": "https://asset.inc42.com/2026/04/delhivery-block-deal-featured.png",
+        "why": "Delhivery seeks ₹51.9 Cr in indemnity claims at SIAC over its ~₹1,369 Cr Ecom Express buy."
+      },
+      {
+        "title": "Warning labels to put D2C food brands' 'healthier' pitch to the test",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
+        "img": "https://asset.inc42.com/2026/11/SC-to-FSSAI-social.jpg",
+        "why": "The Supreme Court told FSSAI to bring front-of-pack high sugar, fat and salt warnings; brands get 365 days to comply."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "India-U.S. trade deal is nearing completion, minister says",
-        "source": "Reuters via BNN Bloomberg",
-        "url": "https://www.bnnbloomberg.ca/tariffs/2026/11/27/india-us-trade-deal-is-nearing-completion-minister-says/",
-        "img": "https://www.bnnbloomberg.ca/resizer/v2/NQ3NFJWM4CMIIK2IWAL3TGEACM.jpg?smart=true&auth=aec77c83f7dabd4880ea9aa3fa34fbc066a806dbc494d9f5a814226f550dd42d&width=1200&height=630",
-        "why": "Goyal says the deal is close; USTR says tariffs on Indian imports would be capped at 17% rather than 25%."
+        "title": "India's GDP growth likely to stay above 7% in Q2FY27 despite headwinds",
+        "source": "Business Today",
+        "url": "https://www.businesstoday.in/latest/economy/story/indias-gdp-growth-likely-to-stay-above-7-in-q2fy27-despite-headwinds-569788-2026-11-27",
+        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b08e18b9388c-bank-of-baroda-bob-expects-gdp-growth-of-74-to-75--while-icra-has-also-projected-75--higher-274858303-16x9.jpeg",
+        "why": "A Reuters poll sees 7.6% growth, above RBI's 7.2%; official data is due 30 November."
       },
       {
-        "title": "RBI lets rupee rise to break one-way bets on further depreciation",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/finance/news/rbi-lets-rupee-rise-to-break-one-way-bets-on-further-depreciation-126112700277_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/04/thumb/fitandfill/1200X628/1793780659-2742.JPG",
-        "why": "With foreign inflows back, RBI is letting the rupee strengthen instead of rebuilding reserves."
+        "title": "RBI clubs 25 card payment circulars into a single framework",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
+        "img": "https://asset.inc42.com/2026/11/RBI-social-1.jpg",
+        "why": "The new card directions apply immediately; MDR for small merchants up to ₹20 lakh turnover is capped at 0.4%."
       },
       {
-        "title": "Global brands move Bangladesh orders worth millions to India amid unrest",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/industry/news/global-brands-move-bangladesh-orders-worth-millions-to-india-amid-unrest-126112700649_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-12/03/thumb/featurecrop/1200X628/1764752140-0328.JPG",
-        "why": "Zara, H&M and M&S diverted about $254M of garment orders from Bangladesh in early November, mostly to India."
+        "title": "BMW Group India eyes 20,000 car sales in 2026, expects double-digit growth",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/bmw-group-india-eyes-20000-car-sales-in-2026-expects-double-digit-growth-136208",
+        "img": "https://img.autocarpro.in/autocarpro/2dfb6b1b-84db-4a4c-a94d-93e2865b4795_BMW-i5-LWB.png",
+        "why": "BMW and MINI expect over 20,000 units, up from 18,001 in 2025, after a record 9,075 in H1."
       }
     ]
   },
@@ -170,44 +170,31 @@ const NEWS = [
     "topic": "Design & manufacturing",
     "stories": [
       {
-        "title": "Researchers turn your arm into a smartwatch trackpad",
+        "title": "Curtains made out of aluminum or wood",
         "source": "Core77",
-        "url": "https://www.core77.com/posts/146018/Researchers-Figure-Out-How-to-Turn-Your-Arm-Into-a-Smartwatch-Trackpad",
-        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858326_lead_400_146018_.jpg",
-        "why": "NC State's EpiPad uses a 4mm x 5mm wrist radar to track finger presses on the forearm, for under $10."
+        "url": "https://www.core77.com/posts/146013/Curtains-Made-Out-of-Aluminum-or-Wood",
+        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858309_lead_400_146013_.jpeg",
+        "why": "Pablo Octavio's Nolastar links 20 x 20 cm aluminium or wood panels into a curtain, sold by the square metre."
       },
       {
-        "title": "5 things to know about Autodesk's Q3 FY27 results",
-        "source": "Autodesk News",
-        "url": "https://adsknews.autodesk.com/en/news/5-things-to-know-autodesk-q3fy27-results/",
-        "img": "https://adsknews.autodesk.com/app/uploads/2026/11/Earnings-thumbnailQ3.png",
-        "why": "Revenue rose 17% to $2.16B, beating guidance, and Autodesk raised its full-year revenue outlook."
+        "title": "Adaptive eyeglasses that automatically adjust for close or distant viewing",
+        "source": "Core77",
+        "url": "https://www.core77.com/posts/146011/Adaptive-Eyeglasses-that-Automatically-Adjust-for-Close-or-Distant-Viewing",
+        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858250_lead_400_146011_.jpg",
+        "why": "The VIVIFoCAL S1 Kickstarter passed $200,000; the $340 glasses are due to ship in January."
       },
       {
-        "title": "This stainless steel cube unfolds into a camping stove",
+        "title": "A vintage lighting design classic: Carlo Nason's Sfumato floor lamp",
         "source": "Core77",
-        "url": "https://www.core77.com/posts/146010/This-Stainless-Steel-Cube-Unfolds-Into-a-Camping-Stove",
-        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858219_lead_400_146010_.jpg",
-        "why": "Kovea's Container Stove unfolds into a wind-resistant burner that holds pots up to 22 cm and stores its canister."
+        "url": "https://www.core77.com/posts/146023/A-Vintage-Lighting-Design-Classic-Carlo-Nasons-Sfumato-Floor-Lamp",
+        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858404_lead_400_146023_.jpg",
+        "why": "Nason's 1966 LT316 for Mazzega gives each bulb its own hand-blown glass section."
       }
     ]
   }
 ];
 
 const CALENDAR = [
-  {
-    "day": "Sat 28 Nov",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
   {
     "day": "Sun 29 Nov",
     "items": [
@@ -259,13 +246,26 @@ const CALENDAR = [
         "title": "Bedtime: be in bed"
       }
     ]
+  },
+  {
+    "day": "Thu 3 Dec",
+    "items": [
+      {
+        "time": "9:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Bedtime: be in bed"
+      }
+    ]
   }
 ];
 
 const RACING = {
   "items": [
     {
-      "when": "27–29 Nov (race Sun 2:00 PM local)",
+      "when": "Today, 29 Nov (race 2:00 PM local)",
       "what": "MotoGP: Valencian GP, Ricardo Tormo (season finale)"
     },
     {
@@ -281,10 +281,10 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Champion Marc Marquez announced before FP1 that Valencia is his last Grand Prix, then topped Friday Practice with a lap record of 1'28.483, ahead of Bezzecchi and Ogura.",
+  "note": "Saturday's sprint: Bezzecchi won ahead of Martin and Bastianini after Marquez's Ducati caught fire on the grid; Marquez finished 13th after double long-lap penalties. Sunday is his final Grand Prix.",
   "source": {
-    "name": "motogp.com: Valencia Friday report",
-    "url": "https://www.motogp.com/en/news/2026/11/27/marc-marquez-sets-new-lap-record-in-final-friday-of-motogp-career-in-valencia/1268364"
+    "name": "Autosport: Valencia sprint report",
+    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-bezzecchi-dominates-sprint-marquez-13th-after-start-drama/10878638/"
   }
 };
 
@@ -301,10 +301,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Vacuum Boogie",
-    "artist": "Floating Points",
-    "id": "5xKb4N3I7NKmDy899KMTJr",
-    "why": "A wiry, synth-driven Floating Points club single, in the same restless electronic lane as the Fred again.. and Mall Grab in your recent plays."
+    "title": "Midas",
+    "artist": "Maribou State",
+    "id": "6VNooTY5w9A9wg1YUsEbKB",
+    "why": "A warm, melodic UK electronic track with Holly Walker's vocals, close to the soulful house in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery: Electronic Explorations",
@@ -312,113 +312,113 @@ const MUSIC = {
     "date": "2026-11-23"
   },
   "lately": [
-    "Fred again..",
-    "SOFY",
-    "Chris Lorenzo",
-    "bakker",
-    "TWOFACED",
-    "Calvin Harris"
+    "Kolter",
+    "CHRIS STASSY",
+    "Death Grips",
+    "dentist",
+    "SELKER",
+    "Nick Curly"
   ]
 };
 
 const LEARN = {
-  "term": "Tolerance stack-up: worst case vs RSS",
-  "body": "A tolerance stack-up adds the tolerances of every part in a dimensional chain to predict the variation of one critical feature, such as a shut line, a button's travel or a snap-fit's engagement. The worst-case method sums all tolerances arithmetically, guaranteeing fit for every combination of parts but forcing tight, expensive tolerances as the chain grows. The root-sum-square (RSS) method takes the square root of the sum of the squared tolerances, assuming independent, normally distributed and centred processes, so four parts at ±0.1 mm stack to ±0.2 mm instead of ±0.4 mm. RSS is often oversold: it breaks down when processes drift off-centre, when the chain is short, or when errors are correlated, as with parts from one mould cavity, so engineers add a correction factor or run a Monte Carlo simulation. For designers the real lever is shortening the chain: locate a visible gap from a datum on as few parts as possible, so fewer tolerances accumulate where the eye can see them.",
+  "term": "Optical correction: designing for the eye",
+  "body": "Optical correction means deliberately making a form geometrically wrong so that it looks right, because human perception does not measure the way a ruler does. The visual centre of a field sits slightly above its geometric centre, so a logo or label placed at true centre on a product face reads as sagging and is usually lifted a few percent. Round and pointed forms look smaller than flat ones of the same height, which is why type designers let an 'O' or the apex of an 'A' overshoot the baseline and cap height, and horizontal strokes look heavier than vertical strokes of equal width, so horizontals are drawn thinner. The same logic explains why a perfectly flat panel can look dished and gets a slight crown, and why a constant-radius corner on a box can read as a kink where curvature jumps. The Parthenon's curved stylobate and tapered, swelling columns (entasis) are the classic example, but the popular claim that they were purely optical corrections is overstated: scholars still debate whether the motive was perception, drainage, structure or aesthetics.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Chain",
-        "note": "List every dimension between the two faces"
+        "label": "Centre",
+        "note": "Visual centre sits above the true centre"
       },
       {
-        "label": "Worst",
-        "note": "Add them: 4 × ±0.1 = ±0.4 mm"
+        "label": "Overshoot",
+        "note": "Round forms pass the line to look equal"
       },
       {
-        "label": "RSS",
-        "note": "√Σt²: 4 × ±0.1 ≈ ±0.2 mm",
+        "label": "Stroke",
+        "note": "Horizontals drawn thinner than verticals"
+      },
+      {
+        "label": "Crown",
+        "note": "Flat panels get slight convexity",
         "hl": true
-      },
-      {
-        "label": "Datum",
-        "note": "Fewer links where the gap is visible"
       }
     ],
-    "caption": "Fewer links in the chain, smaller visible gap."
+    "caption": "Correct for the eye, not for the ruler."
   },
   "source": {
-    "name": "Wikipedia: Tolerance analysis",
-    "url": "https://en.wikipedia.org/wiki/Tolerance_analysis"
+    "name": "Wikipedia: Entasis",
+    "url": "https://en.wikipedia.org/wiki/Entasis"
   },
   "past": [
+    "Tolerance stack-up: worst case vs RSS",
     "Fitts's law for physical controls",
     "Form hierarchy: primary, secondary, tertiary",
     "Natural mapping: controls that explain themselves",
-    "Poka-yoke: designing out mistakes",
-    "The Bauhaus: what it actually taught"
+    "Poka-yoke: designing out mistakes"
   ]
 };
 
 const DESIGN = {
-  "name": "Honda Super Cub C100",
-  "designer": "Soichiro Honda and Takeo Fujisawa (concept), Jozaburo Kimura (industrial design)",
-  "year": "1958",
-  "why": "Its step-through frame, polyethylene leg shield and automatic centrifugal clutch let anyone ride it one-handed in ordinary clothes, which turned a motorcycle into an everyday appliance. The form has barely changed because every curve does a job, and it became the best-selling motor vehicle in history.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_super_cub,_1st_Gen._1958,_Left_side.jpg?width=1200",
+  "name": "BMW R32",
+  "designer": "Max Friz",
+  "year": "1923",
+  "why": "BMW's first motorcycle mounted its flat-twin engine across the frame so both cylinders sat in the cooling airflow, and paired it with shaft drive instead of a messy chain. That clean, logical layout set the template BMW boxers still follow more than a century later.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_R32_vl_TCE.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Honda_super_cub,_1st_Gen._1958,_Left_side.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:BMW_R32_vl_TCE.jpg"
   },
   "source": {
-    "name": "Honda Global: Cub Stories",
-    "url": "https://global.honda/en/Cub/history/stories/vol1/p1.html"
+    "name": "Wikipedia: BMW R32",
+    "url": "https://en.wikipedia.org/wiki/BMW_R32"
   }
 };
 
 const FUNDING = {
-  "summary": "$290M across 23 Indian startup deals, 16–21 Nov, up nearly 826% from $31.3M the week before.",
+  "summary": "$190.18M across 15 Indian startup deals, 23–28 Nov, down over 34% from $290M the week before.",
   "rounds": [
     {
-      "company": "Dreamteam",
-      "amount": "$53 million",
+      "company": "Bloom",
+      "amount": "$75 million",
       "stage": "",
-      "sector": "AI CRM"
+      "sector": "Travel and hospitality"
     },
     {
-      "company": "Nexon Omniverse",
-      "amount": "Rs 485 crore",
-      "stage": "Series E",
-      "sector": "Fashion retail"
+      "company": "Finnable",
+      "amount": "Rs 405 crore",
+      "stage": "Series C",
+      "sector": "Lending"
     },
     {
-      "company": "Humyn Labs",
-      "amount": "$47 million",
-      "stage": "Series A",
-      "sector": "Physical AI"
-    },
-    {
-      "company": "Bharat Semi",
-      "amount": "$24 million",
-      "stage": "Seed",
-      "sector": "Semiconductors"
-    },
-    {
-      "company": "Boba Bhai",
-      "amount": "$18 million",
+      "company": "Ionic Wealth",
+      "amount": "Rs 177 crore",
       "stage": "",
-      "sector": "Food and beverage"
+      "sector": "Wealth-tech"
     },
     {
-      "company": "Henfruit",
-      "amount": "$15 million",
+      "company": "Green Aero",
+      "amount": "$14 million",
       "stage": "Series A",
-      "sector": "Branded eggs"
+      "sector": "Aerospace"
+    },
+    {
+      "company": "Vegapay",
+      "amount": "$10 million",
+      "stage": "Series A",
+      "sector": "Fintech"
+    },
+    {
+      "company": "GIVA",
+      "amount": "Rs 90 crore",
+      "stage": "Debt",
+      "sector": "Jewellery"
     }
   ],
   "source": {
     "name": "Entrackr weekly funding report",
-    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-16-nov-21-12829487"
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
   }
 };
 
@@ -431,7 +431,7 @@ const LAUNCHES = {
     },
     {
       "model": "JSW Combat SUV (unveil)",
-      "when": "4 Dec 2026",
+      "when": "Early Dec 2026",
       "price": "₹30–50 lakh (reported est.)"
     },
     {
@@ -460,3 +460,4 @@ const LAUNCHES = {
     "url": "https://businesstoday.in/latest/trends/photo/december-car-launches-new-fortuner-honda-alpha-ev-jsw-combat-and-the-one-you-can-actually-buy-567675-2026-11-17"
   }
 };
+
