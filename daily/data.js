@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "29 Nov 2026, 6:53 AM IST";
+const UPDATED = "30 Nov 2026, 6:54 AM IST";
 
 const QUOTE = {
-  "text": "Engineering is the art of directing the great sources of power in nature for the use and convenience of man.",
-  "author": "Thomas Tredgold"
+  "text": "When the point of contact between the product and the people becomes a point of friction, then the industrial designer has failed.",
+  "author": "Henry Dreyfuss"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "MotoGP Valencia GP: Bezzecchi dominates sprint, Marquez 13th after start drama",
+        "title": "MotoGP Valencia GP: Fernandez wins finale with Marquez second on farewell",
         "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-bezzecchi-dominates-sprint-marquez-13th-after-start-drama/10878638/",
-        "img": "https://cdn-1.motorsport.com/images/amp/YBVjgMvY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
-        "why": "Marquez's Ducati caught fire on the grid; the restarted 12-lap sprint went to Bezzecchi ahead of Martin and Bastianini."
+        "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044/",
+        "img": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci-2.jpg",
+        "why": "Fernandez beat Marquez by 2.2s in his final race, Acosta third; Aprilia took the constructors' title, ending Ducati's run."
       },
       {
-        "title": "BMW M 1000 RR India launch price Rs 59.90 lakh – 218 hp, 300 kmph",
+        "title": "Royal Enfield Himalayan 750 India launch price Rs 4.89 lakh – bookings open Dec 1",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/bmw-m-1000-rr-india-launch-price-rs-59-90-lakh-218-hp-300-kmph-12562122.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/BMW-M-1000-RR-india-launch-price-4.jpg",
-        "why": "Imported fully built; the 999cc four now makes 218 hp at 14,500 rpm, 6 hp more than before."
+        "url": "https://www.rushlane.com/royal-enfield-himalayan-750-india-launch-price-rs-4-89-lakh-bookings-open-dec-1-12562270.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-royal-enfield-himalayan-750-launch-price-22.jpg",
+        "why": "The 743cc twin makes 55 PS and 63 Nm; spoked-wheel version costs Rs 5.14 lakh."
       },
       {
-        "title": "150cc to 200cc motorcycle sales Oct 2026 – Pulsar, Apache, Unicorn, FZ, MT15, R15",
+        "title": "350cc to 500cc motorcycle sales Oct 2026 – RE, Honda, Triumph, KTM, Bajaj",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/150cc-to-200cc-motorcycle-sales-oct-2026-pulsar-apache-unicorn-12562293.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-bajaj-pulsar-rs-200-launch-price-usd-forks-tft-display-11.jpg",
-        "why": "The segment grew 10.92% to 2,40,506 units; Pulsar (65,292) narrowly led TVS Apache (63,411)."
+        "url": "https://www.rushlane.com/350cc-to-500cc-motorcycle-sales-oct-2026-re-honda-triumph-ktm-12562167.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-honda-cb350c-launch-price-5.jpg",
+        "why": "The segment grew 10.32% to 1,42,177 units; Royal Enfield held 81.79% share, Honda CB350 rose 73.61%."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Hyundai Mercury electric SUV debuts – previews Ioniq M with battery swapping",
+        "title": "Honda Alpha electric SUV teased again – illuminated H logo, LED light, big touchscreen",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/hyundai-mercury-electric-suv-debuts-ioniq-m-battery-swapping-12562177.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-ioniq-mercury-concept-suv-debuts-4.jpg",
-        "why": "Shown at Guangzhou; the production Ioniq M is due in H1 2027, with a CATL battery-swap version in development."
+        "url": "https://www.rushlane.com/honda-alpha-electric-suv-teased-again-h-logo-led-touchscreen-12562332.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-teaser-new-out-1.jpg",
+        "why": "Honda's first made-in-India electric SUV gets its global premiere in India on 2 December."
       },
       {
-        "title": "Hyundai developing first MPV for Indian market, targeting Innova Hycross segment",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/hyundai-developing-first-mpv-for-indian-market-targeting-innova-hycross-segment-136220",
-        "img": "https://img.autocarpro.in/autocarpro/3a7a35d2-e810-4898-ba09-e5ded0ec9df1_image.png",
-        "why": "Codenamed Ki1i, the C-segment MPV would sit above the Ertiga as the Innova Crysta faces CAFE 3 exit in 2027."
+        "title": "Top 10 electric cars Oct 2026 – Punch, XEV 9S, Windsor, Nexon, Harrier, eVitara",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/top-10-electric-cars-oct-2026-punch-xev-9s-windsor-nexon-12562296.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/new-tata-punch-ev-waiting-period-1.jpeg",
+        "why": "EV dispatches rose 75% to 39,170; Punch EV hit 5,060, the first Indian EV car past 5,000 a month."
       },
       {
-        "title": "Maruti 800 chassis 100014 – a place in automotive history",
+        "title": "Mini Cooper SE launch price Rs 53.90 L – Paul Smith Editions ICE and EV range",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/maruti-800-first-car-world-vehicle-heritage-12562206.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/Maruti-800-First-Car.jpeg",
-        "why": "India's first Maruti 800, delivered 14 Dec 1983, won FIVA's inaugural World Vehicle Heritage Award."
+        "url": "https://www.rushlane.com/mini-cooper-se-launch-price-rs-53-90-l-paul-smith-editions-12562214.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/bmw-india-mini-launch-kareena-kapoor-2.jpg.jpg",
+        "why": "Fully imported, with a 54.2 kWh battery, 402 km WLTP range and 218 hp; deliveries begin in December."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Harvard's tiny UV light chip could help shrink quantum computers",
-        "source": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
-        "img": "https://www.sciencedaily.com/images/1920/sidewall-poled-lithium-niobate-device.webp",
-        "why": "The thin-film lithium niobate chip emits 4.2 mW at 390 nm, about 120 times prior devices at that wavelength."
+        "title": "USTC demonstrates 123-qubit ultracold-atom optical lattice processor",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-223.png",
+        "why": "Rubidium-87 atoms form a 123-qubit cluster state; two-qubit CZ gates average 94.8% fidelity."
       },
       {
-        "title": "Quantum: 'Five years, that's all we got…'",
-        "source": "The Register",
-        "url": "https://www.theregister.com/hpc/2026/11/28/quantum-five-years-thats-all-we-got/5312034",
-        "img": "https://image.theregister.com/5312040.jpg?imageId=5312040&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
-        "why": "Surface-code error correction can need 500 to 2,000 physical qubits per logical qubit; today's machines run only a handful."
+        "title": "Qedma, IBM, RIKEN and BlueQubit resolve prethermal Floquet dynamics on 74 qubits",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-217.png",
+        "why": "Run mainly on IBM's 156-qubit Heron r3, past the point where classical tensor-network methods stopped converging."
       },
       {
-        "title": "Quantum leap: computing's next frontier takes shape",
-        "source": "Taipei Times (AFP)",
-        "url": "https://www.taipeitimes.com/News/biz/archives/2026/11/29/2003868561",
-        "img": "https://img.taipeitimes.com/images/2026/11/29/P09-261129-310.jpg",
-        "why": "The European Commission plans to earmark up to €50 billion for quantum computing and AI."
+        "title": "University of Waterloo delivers quantum photon sources to Canadian Space Agency for QEYSSat",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-219.png",
+        "why": "Two ground light sources for a quantum-key satellite uplink; the mission launches no earlier than 2027."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Funding and acquisitions in Indian startups this week [Nov 23 – Nov 28]",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/11/28/feature-image-2026-11-28-10-39-49.png",
-        "why": "15 startups raised $190.18M, down over 34% week on week; travel brand Bloom's $75M round led."
+        "title": "India's Astrobase raises $75M to build SpaceX-style reusable rockets",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg",
+        "why": "Peak XV led the Series A; its 800 kN Everest engine is about 80% 3D-printed, first orbital launch targeted for 2029."
       },
       {
-        "title": "Delhivery takes Warburg Pincus, BII to arbitration over Ecom Express deal",
+        "title": "Flipkart's losing its edge, and Walmart's patience",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/delhivery-takes-warburg-pincus-bii-to-arbitration-over-ecom-express-deal/",
-        "img": "https://asset.inc42.com/2026/04/delhivery-block-deal-featured.png",
-        "why": "Delhivery seeks ₹51.9 Cr in indemnity claims at SIAC over its ~₹1,369 Cr Ecom Express buy."
+        "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
+        "img": "https://asset.inc42.com/2026/11/Flipkart-Outline-social.jpg",
+        "why": "CEO Kalyan Krishnamurthy steps down on 4 Dec; the IPO slips to 2028 at the earliest after an ₹8,468 Cr FY26 group loss."
       },
       {
-        "title": "Warning labels to put D2C food brands' 'healthier' pitch to the test",
+        "title": "IRDAI's bitter pill for insurtechs",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
-        "img": "https://asset.inc42.com/2026/11/SC-to-FSSAI-social.jpg",
-        "why": "The Supreme Court told FSSAI to bring front-of-pack high sugar, fat and salt warnings; brands get 365 days to comply."
+        "url": "https://inc42.com/features/irdais-bitter-pill-for-insurtechs/",
+        "img": "https://asset.inc42.com/2026/11/IRDAI-Cap-insuretech_Markets-soc.jpg",
+        "why": "A proposed cap on management expenses (12.5% for life, 20% for general insurers) could squeeze insurtech distribution from April 2027."
       }
     ]
   },
@@ -144,70 +144,31 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "India's GDP growth likely to stay above 7% in Q2FY27 despite headwinds",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/latest/economy/story/indias-gdp-growth-likely-to-stay-above-7-in-q2fy27-despite-headwinds-569788-2026-11-27",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202611/6b08e18b9388c-bank-of-baroda-bob-expects-gdp-growth-of-74-to-75--while-icra-has-also-projected-75--higher-274858303-16x9.jpeg",
-        "why": "A Reuters poll sees 7.6% growth, above RBI's 7.2%; official data is due 30 November."
-      },
-      {
-        "title": "RBI clubs 25 card payment circulars into a single framework",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/rbi-clubs-25-card-payment-circulars-into-a-single-framework/",
-        "img": "https://asset.inc42.com/2026/11/RBI-social-1.jpg",
-        "why": "The new card directions apply immediately; MDR for small merchants up to ₹20 lakh turnover is capped at 0.4%."
-      },
-      {
-        "title": "BMW Group India eyes 20,000 car sales in 2026, expects double-digit growth",
+        "title": "PV dispatches seen rising 7–8% in November, industry on course for a record 5.3–5.4 million units in 2026",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/bmw-group-india-eyes-20000-car-sales-in-2026-expects-double-digit-growth-136208",
-        "img": "https://img.autocarpro.in/autocarpro/2dfb6b1b-84db-4a4c-a94d-93e2865b4795_BMW-i5-LWB.png",
-        "why": "BMW and MINI expect over 20,000 units, up from 18,001 in 2025, after a record 9,075 in H1."
-      }
-    ]
-  },
-  {
-    "topic": "Design & manufacturing",
-    "stories": [
-      {
-        "title": "Curtains made out of aluminum or wood",
-        "source": "Core77",
-        "url": "https://www.core77.com/posts/146013/Curtains-Made-Out-of-Aluminum-or-Wood",
-        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858309_lead_400_146013_.jpeg",
-        "why": "Pablo Octavio's Nolastar links 20 x 20 cm aluminium or wood panels into a curtain, sold by the square metre."
+        "url": "https://www.autocarpro.in/news/pv-dispatches-seen-rising-78-percent-in-november-industry-on-course-for-a-record-5354-million-units-in-2026-136223",
+        "img": "https://img.autocarpro.in/autocarpro/e4f48f7f-a427-4930-8994-33cad2e90ab2_image.png",
+        "why": "November wholesale is estimated at 4.45–4.50 lakh units, but dealer stock is about 2.9 lakh, up from 2–2.1 lakh."
       },
       {
-        "title": "Adaptive eyeglasses that automatically adjust for close or distant viewing",
-        "source": "Core77",
-        "url": "https://www.core77.com/posts/146011/Adaptive-Eyeglasses-that-Automatically-Adjust-for-Close-or-Distant-Viewing",
-        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858250_lead_400_146011_.jpg",
-        "why": "The VIVIFoCAL S1 Kickstarter passed $200,000; the $340 glasses are due to ship in January."
+        "title": "ICRA raises FY2027 CV industry growth forecast to 8-10%",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/icra-raises-fy2027-cv-industry-growth-forecast-to-8-10-percent-136222",
+        "img": "https://img.autocarpro.in/autocarpro/996dac6b-53bb-4019-9ee9-66bad0d38b8d_whatevs-_1_.jpg",
+        "why": "Up from 4–6% after commercial vehicle wholesale grew 29% in Q2 FY27; ICRA expects H2 to slow."
       },
       {
-        "title": "A vintage lighting design classic: Carlo Nason's Sfumato floor lamp",
-        "source": "Core77",
-        "url": "https://www.core77.com/posts/146023/A-Vintage-Lighting-Design-Classic-Carlo-Nasons-Sfumato-Floor-Lamp",
-        "img": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858404_lead_400_146023_.jpg",
-        "why": "Nason's 1966 LT316 for Mazzega gives each bulb its own hand-blown glass section."
+        "title": "MRAI seeks zero duty on aluminium scrap imports in Budget 2027-28",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/mrai-seeks-zero-duty-on-aluminium-scrap-imports-in-budget-2027-28-136224",
+        "img": "https://img.autocarpro.in/autocarpro/f7432361-d14c-45c4-b01a-7eb3d498acc4_Industrial-Scrapyard-of-Compressed-Metal.png",
+        "why": "Recyclers want the 2.5% duty removed; India's secondary aluminium industry gets nearly 85% of its feedstock from imported scrap."
       }
     ]
   }
 ];
 
 const CALENDAR = [
-  {
-    "day": "Sun 29 Nov",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
   {
     "day": "Mon 30 Nov",
     "items": [
@@ -259,15 +220,24 @@ const CALENDAR = [
         "title": "Bedtime: be in bed"
       }
     ]
+  },
+  {
+    "day": "Fri 4 Dec",
+    "items": [
+      {
+        "time": "9:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Bedtime: be in bed"
+      }
+    ]
   }
 ];
 
 const RACING = {
   "items": [
-    {
-      "when": "Today, 29 Nov (race 2:00 PM local)",
-      "what": "MotoGP: Valencian GP, Ricardo Tormo (season finale)"
-    },
     {
       "when": "1 Dec 2026",
       "what": "MotoGP: Valencia Test, first official run of the 850cc 2027 bikes"
@@ -281,10 +251,10 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Saturday's sprint: Bezzecchi won ahead of Martin and Bastianini after Marquez's Ducati caught fire on the grid; Marquez finished 13th after double long-lap penalties. Sunday is his final Grand Prix.",
+  "note": "Valencia GP (29 Nov): Raul Fernandez (Trackhouse Aprilia) won the season finale, 2.2s ahead of Marc Marquez in his final race, with Pedro Acosta third. Aprilia won the constructors' title.",
   "source": {
-    "name": "Autosport: Valencia sprint report",
-    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-bezzecchi-dominates-sprint-marquez-13th-after-start-drama/10878638/"
+    "name": "Autosport: Valencia GP report",
+    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044/"
   }
 };
 
@@ -301,78 +271,74 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Midas",
-    "artist": "Maribou State",
-    "id": "6VNooTY5w9A9wg1YUsEbKB",
-    "why": "A warm, melodic UK electronic track with Holly Walker's vocals, close to the soulful house in your recent plays."
+    "title": "Loud Places",
+    "artist": "Jamie xx",
+    "id": "1jy7SkRcmBCTcv4ZMtwz29",
+    "why": "From Jamie xx's 2015 album In Colour, with Romy of The xx singing; a slow-building house track that fits the melodic dance music in your recent plays."
   },
   "playlist": {
-    "name": "Weekly Discovery: Electronic Explorations",
-    "url": "https://open.spotify.com/playlist/0bjn5wWlxFPY44ColrnZPc",
-    "date": "2026-11-23"
+    "name": "Weekly Discovery Mix",
+    "url": "https://open.spotify.com/playlist/22x2MMJpxobbJRbLDY42ar",
+    "date": "2026-11-30"
   },
   "lately": [
     "Kolter",
     "CHRIS STASSY",
-    "Death Grips",
     "dentist",
     "SELKER",
-    "Nick Curly"
+    "Nick Curly",
+    "Dennis Ferrer"
   ]
 };
 
 const LEARN = {
-  "term": "Optical correction: designing for the eye",
-  "body": "Optical correction means deliberately making a form geometrically wrong so that it looks right, because human perception does not measure the way a ruler does. The visual centre of a field sits slightly above its geometric centre, so a logo or label placed at true centre on a product face reads as sagging and is usually lifted a few percent. Round and pointed forms look smaller than flat ones of the same height, which is why type designers let an 'O' or the apex of an 'A' overshoot the baseline and cap height, and horizontal strokes look heavier than vertical strokes of equal width, so horizontals are drawn thinner. The same logic explains why a perfectly flat panel can look dished and gets a slight crown, and why a constant-radius corner on a box can read as a kink where curvature jumps. The Parthenon's curved stylobate and tapered, swelling columns (entasis) are the classic example, but the popular claim that they were purely optical corrections is overstated: scholars still debate whether the motive was perception, drainage, structure or aesthetics.",
+  "term": "Dash-to-axle ratio and stance",
+  "body": "Dash-to-axle is the horizontal distance between the base of the windscreen (where the A-pillar meets the cowl) and the centre of the front wheel, and car designers treat it as the strongest single cue to a vehicle's layout. A long dash-to-axle tells the eye the engine sits longitudinally behind the front axle, as on rear-drive BMWs or Jaguars, which is why it reads as premium and powerful. Transverse front-wheel-drive packages push the cabin forward over the wheels, giving a short dash-to-axle and a longer front overhang that reads as practical rather than sporting. The proportion is fixed largely by package hard points: engine, crash structure, pedestrian-protection space and wheel size, so a designer can exaggerate it with a rearward cowl point, a long bonnet shut line or dark lower panels, but cannot fake it entirely. It is often treated as purely aesthetic, yet on EV skateboards there is no engine to package, and many still imitate a long dash-to-axle simply because buyers have learned to read it as quality.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Centre",
-        "note": "Visual centre sits above the true centre"
+        "label": "Cowl",
+        "note": "Base of windscreen, A-pillar root"
       },
       {
-        "label": "Overshoot",
-        "note": "Round forms pass the line to look equal"
+        "label": "Axle",
+        "note": "Centre of the front wheel"
       },
       {
-        "label": "Stroke",
-        "note": "Horizontals drawn thinner than verticals"
-      },
-      {
-        "label": "Crown",
-        "note": "Flat panels get slight convexity",
+        "label": "Long",
+        "note": "Engine behind axle: reads as premium",
         "hl": true
+      },
+      {
+        "label": "Short",
+        "note": "Transverse FWD: cabin pushed forward"
       }
     ],
-    "caption": "Correct for the eye, not for the ruler."
-  },
-  "source": {
-    "name": "Wikipedia: Entasis",
-    "url": "https://en.wikipedia.org/wiki/Entasis"
+    "caption": "The gap between windscreen and wheel sets the stance."
   },
   "past": [
+    "Optical correction: designing for the eye",
     "Tolerance stack-up: worst case vs RSS",
     "Fitts's law for physical controls",
     "Form hierarchy: primary, secondary, tertiary",
-    "Natural mapping: controls that explain themselves",
-    "Poka-yoke: designing out mistakes"
+    "Natural mapping: controls that explain themselves"
   ]
 };
 
 const DESIGN = {
-  "name": "BMW R32",
-  "designer": "Max Friz",
-  "year": "1923",
-  "why": "BMW's first motorcycle mounted its flat-twin engine across the frame so both cylinders sat in the cooling airflow, and paired it with shaft drive instead of a messy chain. That clean, logical layout set the template BMW boxers still follow more than a century later.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/BMW_R32_vl_TCE.jpg?width=1200",
+  "name": "Land Rover Series I",
+  "designer": "Maurice Wilks",
+  "year": "1948",
+  "why": "With steel rationed after the war, Wilks built the body from flat aluminium-alloy panels that needed only simple tooling and never rusted, on a separate ladder chassis with four-wheel drive. Every surface was shaped by how it could be made and repaired, and that honest, utilitarian form became the template for the Defender line.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Land_Rover_Series_I_1948_(HUE_166).jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:BMW_R32_vl_TCE.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_I_1948_(HUE_166).jpg"
   },
   "source": {
-    "name": "Wikipedia: BMW R32",
-    "url": "https://en.wikipedia.org/wiki/BMW_R32"
+    "name": "Wikipedia: Land Rover Series",
+    "url": "https://en.wikipedia.org/wiki/Land_Rover_Series"
   }
 };
 
