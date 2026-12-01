@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "30 Nov 2026, 6:54 AM IST";
+const UPDATED = "1 Dec 2026, 6:55 AM IST";
 
 const QUOTE = {
-  "text": "When the point of contact between the product and the people becomes a point of friction, then the industrial designer has failed.",
-  "author": "Henry Dreyfuss"
+  "text": "A chair is a very difficult object. A skyscraper is almost easier. That is why Chippendale is famous.",
+  "author": "Ludwig Mies van der Rohe"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "MotoGP Valencia GP: Fernandez wins finale with Marquez second on farewell",
-        "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044/",
-        "img": "https://cdn-1.motorsport.com/images/amp/0qgKao8Y/s6/raul-fernandez-trackhouse-raci-2.jpg",
-        "why": "Fernandez beat Marquez by 2.2s in his final race, Acosta third; Aprilia took the constructors' title, ending Ducati's run."
+        "title": "Marc Marquez confirmed for Valencia Test",
+        "source": "motogp.com",
+        "url": "https://www.motogp.com/en/news/2026/11/30/marc-marquez-confirmed-for-valencia-test/1269410",
+        "img": "https://resources.motogp.pulselive.com/photo-resources/2026/11/30/971568f4-78f8-43e1-9b62-543fb1eadec9/LG9_4930.jpg?width=1200&height=630",
+        "why": "Recently retired Marquez makes a one-day return on Ducati's 850cc bike at today's test, sharing the box with Pedro Acosta."
       },
       {
-        "title": "Royal Enfield Himalayan 750 India launch price Rs 4.89 lakh – bookings open Dec 1",
+        "title": "Honda 2W Sales Breakup Oct 2026 – Activa, Shine, Unicorn, Dio, Hornet, CB350, SP160",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/royal-enfield-himalayan-750-india-launch-price-rs-4-89-lakh-bookings-open-dec-1-12562270.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-royal-enfield-himalayan-750-launch-price-22.jpg",
-        "why": "The 743cc twin makes 55 PS and 63 Nm; spoked-wheel version costs Rs 5.14 lakh."
+        "url": "https://www.rushlane.com/honda-2w-sales-breakup-oct-2026-activa-shine-unicorn-dio-12561884.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/08/new-honda-activa-scooter-sales.jpg",
+        "why": "Honda sold 734,472 two-wheelers in October, up 12.89%; the Activa alone sold 386,029 units domestically."
       },
       {
-        "title": "350cc to 500cc motorcycle sales Oct 2026 – RE, Honda, Triumph, KTM, Bajaj",
+        "title": "New Electric Scooter Patented In India – Next From Keeway?",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/350cc-to-500cc-motorcycle-sales-oct-2026-re-honda-triumph-ktm-12562167.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-honda-cb350c-launch-price-5.jpg",
-        "why": "The segment grew 10.32% to 1,42,177 units; Royal Enfield held 81.79% share, Honda CB350 rose 73.61%."
+        "url": "https://www.rushlane.com/new-electric-scooter-patented-in-india-next-from-keeway-12562395.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/ezi-tecojet-patented-in-india.jpg",
+        "why": "EZI TecoJet e-scooter design patented in India: 4,000W motor, 120+ km claimed range, optional ADAS radar; launch unconfirmed."
       }
     ]
   },
@@ -66,25 +66,24 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Honda Alpha electric SUV teased again – illuminated H logo, LED light, big touchscreen",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/honda-alpha-electric-suv-teased-again-h-logo-led-touchscreen-12562332.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/honda-alpha-electric-suv-teaser-new-out-1.jpg",
-        "why": "Honda's first made-in-India electric SUV gets its global premiere in India on 2 December."
+        "title": "Bharat NCAP 2.0 Rollout Planned for October 2027: Report",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/bharat-ncap-20-rollout-planned-for-october-2027-report-136244",
+        "why": "Adds accident avoidance and vulnerable road-user protection; 12 of about 18 carmakers have volunteered."
       },
       {
-        "title": "Top 10 electric cars Oct 2026 – Punch, XEV 9S, Windsor, Nexon, Harrier, eVitara",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/top-10-electric-cars-oct-2026-punch-xev-9s-windsor-nexon-12562296.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/new-tata-punch-ev-waiting-period-1.jpeg",
-        "why": "EV dispatches rose 75% to 39,170; Punch EV hit 5,060, the first Indian EV car past 5,000 a month."
+        "title": "JLR India Expects to Beat Projected 8–10% Luxury Car Market Growth in FY27",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/jlr-india-expects-to-beat-projected-810-percent-luxury-car-market-growth-in-fy27-136241",
+        "img": "https://img.autocarpro.in/autocarpro/b652c453-cb65-43a6-abf6-9ac222daa658_landrover.avif",
+        "why": "JLR cut UK-import prices about 18–23% after the India–UK trade deal; local assembly brought the Defender 110 to Rs 99 lakh."
       },
       {
-        "title": "Mini Cooper SE launch price Rs 53.90 L – Paul Smith Editions ICE and EV range",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/mini-cooper-se-launch-price-rs-53-90-l-paul-smith-editions-12562214.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/bmw-india-mini-launch-kareena-kapoor-2.jpg.jpg",
-        "why": "Fully imported, with a 54.2 kWh battery, 402 km WLTP range and 218 hp; deliveries begin in December."
+        "title": "Upcoming car launches and debuts in December 2026",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438",
+        "img": "https://asset.autocarindia.com/static/news/images/20261127_122008_d85251bb.jpg",
+        "why": "Honda Alpha EV debuts on 2 Dec, the JSW Combat PHEV on 3 Dec, and the VW Virtus facelift launches 11 Dec."
       }
     ]
   },
@@ -92,25 +91,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "USTC demonstrates 123-qubit ultracold-atom optical lattice processor",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/ustc-demonstrates-123-qubit-ultracold-atom-optical-lattice-processor-using-spin-selective-orbit-qubits/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-223.png",
-        "why": "Rubidium-87 atoms form a 123-qubit cluster state; two-qubit CZ gates average 94.8% fidelity."
+        "title": "South Korea November exports double to record on chip boom",
+        "source": "Reuters (via Investing.com)",
+        "url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202",
+        "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB021J_L.jpg",
+        "why": "Korean chip exports rose 264.9% to a record $62.98B, driven by high-bandwidth memory and data-centre demand."
       },
       {
-        "title": "Qedma, IBM, RIKEN and BlueQubit resolve prethermal Floquet dynamics on 74 qubits",
+        "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
         "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/qedma-ibm-riken-and-bluequbit-resolve-prethermal-floquet-dynamics-on-74-qubits-beyond-classical-convergence-limits/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-217.png",
-        "why": "Run mainly on IBM's 156-qubit Heron r3, past the point where classical tensor-network methods stopped converging."
+        "url": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-224.png",
+        "why": "Logical qubits outlived the best physical qubits (1.04x and 1.18x) without measurement feedback, per two Nature Physics papers."
       },
       {
-        "title": "University of Waterloo delivers quantum photon sources to Canadian Space Agency for QEYSSat",
+        "title": "QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coupled Kitaev Chains",
         "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/university-of-waterloo-delivers-quantum-photon-sources-to-canadian-space-agency-for-qeyssat-mission/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-219.png",
-        "why": "Two ground light sources for a quantum-key satellite uplink; the mission launches no earlier than 2027."
+        "url": "https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-200.png",
+        "why": "Coherent Rabi control of a Majorana qubit reported in Nature, though coherence lasts only tens of nanoseconds."
       }
     ]
   },
@@ -118,25 +117,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "India's Astrobase raises $75M to build SpaceX-style reusable rockets",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/11/astrobase-co-founders.jpg",
-        "why": "Peak XV led the Series A; its 800 kN Everest engine is about 80% 3D-printed, first orbital launch targeted for 2029."
+        "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
+        "img": "https://asset.inc42.com/2026/11/IMG_0456.JPG-1.jpg",
+        "why": "Gaja Capital led the Series B for the industrial vision-AI startup, which says six of the ten largest steelmakers use it."
       },
       {
-        "title": "Flipkart's losing its edge, and Walmart's patience",
+        "title": "Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31",
         "source": "Inc42",
-        "url": "https://inc42.com/features/flipkarts-losing-its-edge-and-walmarts-patience/",
-        "img": "https://asset.inc42.com/2026/11/Flipkart-Outline-social.jpg",
-        "why": "CEO Kalyan Krishnamurthy steps down on 4 Dec; the IPO slips to 2028 at the earliest after an ₹8,468 Cr FY26 group loss."
+        "url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
+        "img": "https://asset.inc42.com/2025/09/Untitled-design-48.png",
+        "why": "Shutting after a $40-50 Mn round collapsed amid alleged ARR overstatement, which the company denies."
       },
       {
-        "title": "IRDAI's bitter pill for insurtechs",
+        "title": "ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations",
         "source": "Inc42",
-        "url": "https://inc42.com/features/irdais-bitter-pill-for-insurtechs/",
-        "img": "https://asset.inc42.com/2026/11/IRDAI-Cap-insuretech_Markets-soc.jpg",
-        "why": "A proposed cap on management expenses (12.5% for life, 20% for general insurers) could squeeze insurtech distribution from April 2027."
+        "url": "https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/",
+        "img": "https://asset.inc42.com/2026/11/crypto-scam-social-.png",
+        "why": "ED alleges about ₹4,000 Cr of remittances were routed via stablecoins outside banking channels."
       }
     ]
   },
@@ -144,44 +143,31 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "PV dispatches seen rising 7–8% in November, industry on course for a record 5.3–5.4 million units in 2026",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/pv-dispatches-seen-rising-78-percent-in-november-industry-on-course-for-a-record-5354-million-units-in-2026-136223",
-        "img": "https://img.autocarpro.in/autocarpro/e4f48f7f-a427-4930-8994-33cad2e90ab2_image.png",
-        "why": "November wholesale is estimated at 4.45–4.50 lakh units, but dealer stock is about 2.9 lakh, up from 2–2.1 lakh."
+        "title": "7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/17/thumb/fitandfill/1200X628/1789626495-8535.jpg",
+        "why": "Q2 FY27 GDP grew 7.9%, up from 7.8% in Q1, with manufacturing GVA at 9.3% and nominal GDP up 12.5%."
       },
       {
-        "title": "ICRA raises FY2027 CV industry growth forecast to 8-10%",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/icra-raises-fy2027-cv-industry-growth-forecast-to-8-10-percent-136222",
-        "img": "https://img.autocarpro.in/autocarpro/996dac6b-53bb-4019-9ee9-66bad0d38b8d_whatevs-_1_.jpg",
-        "why": "Up from 4–6% after commercial vehicle wholesale grew 29% in Q2 FY27; ICRA expects H2 to slow."
+        "title": "Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/marico-buys-additional-20-stake-in-cosmix-wellness-for-%e2%82%b9114-cr/",
+        "img": "https://asset.inc42.com/2026/11/ftr-7.jpg",
+        "why": "Marico takes its Cosmix stake to 80%, after October's ₹1,012 Cr Plix stake purchase."
       },
       {
-        "title": "MRAI seeks zero duty on aluminium scrap imports in Budget 2027-28",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/mrai-seeks-zero-duty-on-aluminium-scrap-imports-in-budget-2027-28-136224",
-        "img": "https://img.autocarpro.in/autocarpro/f7432361-d14c-45c4-b01a-7eb3d498acc4_Industrial-Scrapyard-of-Compressed-Metal.png",
-        "why": "Recyclers want the 2.5% duty removed; India's secondary aluminium industry gets nearly 85% of its feedstock from imported scrap."
+        "title": "BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/bnp-paribas-millennium-sell-meesho-shares-via-%e2%82%b91782-cr-bulk-deals/",
+        "img": "https://asset.inc42.com/2026/11/meesho-bulk-deal-social-.png",
+        "why": "The sale came the day Meesho entered the MSCI India Index, with the stock up about 50% this year."
       }
     ]
   }
 ];
 
 const CALENDAR = [
-  {
-    "day": "Mon 30 Nov",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
   {
     "day": "Tue 1 Dec",
     "items": [
@@ -233,14 +219,31 @@ const CALENDAR = [
         "title": "Bedtime: be in bed"
       }
     ]
+  },
+  {
+    "day": "Sat 5 Dec",
+    "items": [
+      {
+        "time": "9:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Bedtime: be in bed"
+      }
+    ]
   }
 ];
 
 const RACING = {
   "items": [
     {
-      "when": "1 Dec 2026",
-      "what": "MotoGP: Valencia Test, first official run of the 850cc 2027 bikes"
+      "when": "1 Dec 2026 (today)",
+      "what": "MotoGP: Valencia official test, first running of the 850cc 2027 bikes"
+    },
+    {
+      "when": "31 Jan–1 Feb 2027",
+      "what": "MotoGP: official pre-season test, Sepang"
     },
     {
       "when": "19–21 Feb 2027",
@@ -253,8 +256,8 @@ const RACING = {
   ],
   "note": "Valencia GP (29 Nov): Raul Fernandez (Trackhouse Aprilia) won the season finale, 2.2s ahead of Marc Marquez in his final race, with Pedro Acosta third. Aprilia won the constructors' title.",
   "source": {
-    "name": "Autosport: Valencia GP report",
-    "url": "https://www.autosport.com/motogp/news/motogp-valencia-gp-fernandez-wins-finale-with-marquez-second-on-farewell/10879044/"
+    "name": "motogp.com: 2027 pre-season dates",
+    "url": "https://www.motogp.com/en/news/2026/09/02/confirmadas-las-fechas-de-la-pretemporada-de-motogp-2027/1088122"
   }
 };
 
@@ -271,10 +274,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Loud Places",
-    "artist": "Jamie xx",
-    "id": "1jy7SkRcmBCTcv4ZMtwz29",
-    "why": "From Jamie xx's 2015 album In Colour, with Romy of The xx singing; a slow-building house track that fits the melodic dance music in your recent plays."
+    "title": "Grey",
+    "artist": "Kölsch",
+    "id": "4rjA5kJJWbwU1prXCvg6Fk",
+    "why": "From the Danish producer's 2015 Kompakt album 1989; melodic, slow-building techno that sits between the progressive trance and house in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -282,63 +285,67 @@ const MUSIC = {
     "date": "2026-11-30"
   },
   "lately": [
-    "Kolter",
-    "CHRIS STASSY",
-    "dentist",
-    "SELKER",
-    "Nick Curly",
-    "Dennis Ferrer"
+    "Three Drives On A Vinyl",
+    "KETTAMA",
+    "Fred again..",
+    "Oasis",
+    "Tourist",
+    "deadmau5"
   ]
 };
 
 const LEARN = {
-  "term": "Dash-to-axle ratio and stance",
-  "body": "Dash-to-axle is the horizontal distance between the base of the windscreen (where the A-pillar meets the cowl) and the centre of the front wheel, and car designers treat it as the strongest single cue to a vehicle's layout. A long dash-to-axle tells the eye the engine sits longitudinally behind the front axle, as on rear-drive BMWs or Jaguars, which is why it reads as premium and powerful. Transverse front-wheel-drive packages push the cabin forward over the wheels, giving a short dash-to-axle and a longer front overhang that reads as practical rather than sporting. The proportion is fixed largely by package hard points: engine, crash structure, pedestrian-protection space and wheel size, so a designer can exaggerate it with a rearward cowl point, a long bonnet shut line or dark lower panels, but cannot fake it entirely. It is often treated as purely aesthetic, yet on EV skateboards there is no engine to package, and many still imitate a long dash-to-axle simply because buyers have learned to read it as quality.",
+  "term": "Developable surfaces and single curvature",
+  "body": "A developable surface can be unrolled onto a flat plane without stretching, tearing or compressing, which mathematically means its Gaussian curvature is zero at every point. Apart from the plane, only three families qualify: generalised cylinders, cones and tangent surfaces of space curves; all are ruled by straight lines, but not every ruled surface is developable (a hyperbolic paraboloid is ruled yet has negative curvature). This matters because sheet metal, plywood, paper, leather and glass bend cheaply into developable forms, while double curvature (non-zero Gaussian curvature) has to be stretch-formed, pressed, moulded or blown, which adds tooling cost and springback. 'Single curvature' is useful shorthand, but the reliable check is a Gaussian curvature map in CAD: any region that is not zero will need material to stretch. That is why boatbuilders, sheet-metal enclosures and many architectural cladding systems rationalise free forms into developable panels.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Cowl",
-        "note": "Base of windscreen, A-pillar root"
+        "label": "Plane",
+        "note": "K = 0, flat: no forming needed"
       },
       {
-        "label": "Axle",
-        "note": "Centre of the front wheel"
+        "label": "Cylinder",
+        "note": "K = 0, bends from flat sheet"
       },
       {
-        "label": "Long",
-        "note": "Engine behind axle: reads as premium",
+        "label": "Cone",
+        "note": "K = 0, unrolls to a sector",
         "hl": true
       },
       {
-        "label": "Short",
-        "note": "Transverse FWD: cabin pushed forward"
+        "label": "Sphere",
+        "note": "K > 0, must stretch: press or mould"
       }
     ],
-    "caption": "The gap between windscreen and wheel sets the stance."
+    "caption": "Zero Gaussian curvature means it unrolls flat."
+  },
+  "source": {
+    "name": "Wikipedia: Developable surface",
+    "url": "https://en.wikipedia.org/wiki/Developable_surface"
   },
   "past": [
+    "Dash-to-axle ratio and stance",
     "Optical correction: designing for the eye",
     "Tolerance stack-up: worst case vs RSS",
     "Fitts's law for physical controls",
-    "Form hierarchy: primary, secondary, tertiary",
-    "Natural mapping: controls that explain themselves"
+    "Form hierarchy: primary, secondary, tertiary"
   ]
 };
 
 const DESIGN = {
-  "name": "Land Rover Series I",
-  "designer": "Maurice Wilks",
-  "year": "1948",
-  "why": "With steel rationed after the war, Wilks built the body from flat aluminium-alloy panels that needed only simple tooling and never rusted, on a separate ladder chassis with four-wheel drive. Every surface was shaped by how it could be made and repaired, and that honest, utilitarian form became the template for the Defender line.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Land_Rover_Series_I_1948_(HUE_166).jpg?width=1200",
+  "name": "Jaguar E-Type (Series 1)",
+  "designer": "Malcolm Sayer",
+  "year": "1961",
+  "why": "Sayer, an aerodynamicist from the Bristol Aeroplane Company, shaped the body mathematically from the D-Type racer, so the long bonnet and tapering tail come from airflow rather than styling. Its monocoque centre section and few, continuous surfaces gave a form that reads as one gesture from nose to tail.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1961_Jaguar_E-Type_S1_3.8.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Series_I_1948_(HUE_166).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:1961_Jaguar_E-Type_S1_3.8.jpg"
   },
   "source": {
-    "name": "Wikipedia: Land Rover Series",
-    "url": "https://en.wikipedia.org/wiki/Land_Rover_Series"
+    "name": "Wikipedia: Jaguar E-Type",
+    "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type"
   }
 };
 
@@ -391,24 +398,24 @@ const FUNDING = {
 const LAUNCHES = {
   "items": [
     {
-      "model": "Honda Alpha EV (debut)",
+      "model": "Honda Alpha EV (global debut)",
       "when": "2 Dec 2026",
-      "price": "~₹16 lakh (expected)"
+      "price": "TBA"
     },
     {
-      "model": "JSW Combat SUV (unveil)",
-      "when": "Early Dec 2026",
-      "price": "₹30–50 lakh (reported est.)"
+      "model": "JSW Combat PHEV (unveil)",
+      "when": "3 Dec 2026 (expected)",
+      "price": "TBA"
     },
     {
-      "model": "Italjet Dragster 300",
-      "when": "4–5 Dec 2026 (India Bike Week)",
+      "model": "Italjet Dragster 300 (India Bike Week)",
+      "when": "4 Dec 2026",
       "price": "TBA"
     },
     {
       "model": "Volkswagen Virtus facelift",
-      "when": "11 Dec 2026",
-      "price": "₹10.7–19.2 lakh (current range)"
+      "when": "11 Dec 2026 (expected)",
+      "price": "TBA"
     },
     {
       "model": "Hyundai Ioniq P",
@@ -416,14 +423,14 @@ const LAUNCHES = {
       "price": "₹9.8–13 lakh (est.)"
     },
     {
-      "model": "Hero Xpulse 450",
-      "when": "Early 2027",
-      "price": "~₹3 lakh (est.)"
+      "model": "Harley-Davidson X350T",
+      "when": "Jan 2027 (expected)",
+      "price": "~₹2 lakh (est.)"
     }
   ],
   "source": {
-    "name": "Business Today / Autocar India",
-    "url": "https://businesstoday.in/latest/trends/photo/december-car-launches-new-fortuner-honda-alpha-ev-jsw-combat-and-the-one-you-can-actually-buy-567675-2026-11-17"
+    "name": "Autocar India: upcoming cars",
+    "url": "https://www.autocarindia.com/upcoming-cars"
   }
 };
 
