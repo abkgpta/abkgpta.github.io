@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "1 Dec 2026, 6:55 AM IST";
+const UPDATED = "2 Dec 2026, 6:52 AM IST";
 
 const QUOTE = {
-  "text": "A chair is a very difficult object. A skyscraper is almost easier. That is why Chippendale is famous.",
-  "author": "Ludwig Mies van der Rohe"
+  "text": "Don't try to be original, just try to be good.",
+  "author": "Paul Rand"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Marc Marquez confirmed for Valencia Test",
+        "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
         "source": "motogp.com",
-        "url": "https://www.motogp.com/en/news/2026/11/30/marc-marquez-confirmed-for-valencia-test/1269410",
-        "img": "https://resources.motogp.pulselive.com/photo-resources/2026/11/30/971568f4-78f8-43e1-9b62-543fb1eadec9/LG9_4930.jpg?width=1200&height=630",
-        "why": "Recently retired Marquez makes a one-day return on Ducati's 850cc bike at today's test, sharing the box with Pedro Acosta."
+        "url": "https://www.motogp.com/en/news/2026/12/01/valencia-test-end-of-day-report/1269553",
+        "img": "https://resources.motogp.pulselive.com/photo-resources/2026/12/01/c198062f-6a99-43b9-b63f-96c6f50482fd/Report-TEST-VAL-TOP.jpg?width=1200&height=630",
+        "why": "First test of the 850cc 2027 bikes: Quartararo topped it on his Honda debut, 0.125s clear of Aldeguer, with Acosta third."
       },
       {
-        "title": "Honda 2W Sales Breakup Oct 2026 – Activa, Shine, Unicorn, Dio, Hornet, CB350, SP160",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/honda-2w-sales-breakup-oct-2026-activa-shine-unicorn-dio-12561884.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/08/new-honda-activa-scooter-sales.jpg",
-        "why": "Honda sold 734,472 two-wheelers in October, up 12.89%; the Activa alone sold 386,029 units domestically."
+        "title": "TVS Motor sales rise 12% year-on-year to 581,000 units in November",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/amp/companies/news/tvs-motor-sales-rise-12-year-on-year-to-581-000-units-in-november-126120100578_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2023-04/04/thumb/featurecrop/1200X628/1680617914-6605.jpg",
+        "why": "Electric two-wheeler sales jumped 54% to 58,950 units; exports rose 16% to 172,522."
       },
       {
-        "title": "New Electric Scooter Patented In India – Next From Keeway?",
+        "title": "Suzuki Sells 1.16 Lakh Two-Wheelers in November 2026, Exports Lag",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/new-electric-scooter-patented-in-india-next-from-keeway-12562395.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/ezi-tecojet-patented-in-india.jpg",
-        "why": "EZI TecoJet e-scooter design patented in India: 4,000W motor, 120+ km claimed range, optional ADAS radar; launch unconfirmed."
+        "url": "https://www.rushlane.com/suzuki-november-2026-sales-down-domestic-exports-12562555.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/Metallic-Mat-Bordeaux-Red-colour-Suzuki-Access.jpeg",
+        "why": "Total sales fell 4.82% as exports dropped 20.83%; domestic was flat at 95,871 units."
       }
     ]
   },
@@ -66,24 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Bharat NCAP 2.0 Rollout Planned for October 2027: Report",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/bharat-ncap-20-rollout-planned-for-october-2027-report-136244",
-        "why": "Adds accident avoidance and vulnerable road-user protection; 12 of about 18 carmakers have volunteered."
-      },
-      {
-        "title": "JLR India Expects to Beat Projected 8–10% Luxury Car Market Growth in FY27",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/jlr-india-expects-to-beat-projected-810-percent-luxury-car-market-growth-in-fy27-136241",
-        "img": "https://img.autocarpro.in/autocarpro/b652c453-cb65-43a6-abf6-9ac222daa658_landrover.avif",
-        "why": "JLR cut UK-import prices about 18–23% after the India–UK trade deal; local assembly brought the Defender 110 to Rs 99 lakh."
-      },
-      {
-        "title": "Upcoming car launches and debuts in December 2026",
+        "title": "November 2026 car sales: PV sales grow 10.5 percent YoY",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438",
-        "img": "https://asset.autocarindia.com/static/news/images/20261127_122008_d85251bb.jpg",
-        "why": "Honda Alpha EV debuts on 2 Dec, the JSW Combat PHEV on 3 Dec, and the VW Virtus facelift launches 11 Dec."
+        "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
+        "img": "https://asset.autocarindia.com/static/news/images/20261201_134847_66bc1058.jpg",
+        "why": "Wholesales topped 4.6 lakh units; Maruti sold 1,92,021, ahead of Tata (60,358) and Mahindra (56,424)."
+      },
+      {
+        "title": "Mahindra sales rise 14% to 105k units in Nov, SUV sales reach 56,424 units",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/mahindra-sales-rise-14-to-105k-units-in-nov-suv-sales-reach-56-424-units-126120100398_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/05/thumb/featurecrop/1200X628/1793902339-8302.jpg",
+        "why": "SUV sales were flat year on year; three-wheelers more than doubled and exports rose 55%."
+      },
+      {
+        "title": "Hyundai's US sales down 11% in Nov.; Kia posts record sales",
+        "source": "The Korea Times",
+        "url": "https://www.koreatimes.co.kr/business/20261202/hyundais-us-sales-down-11-in-nov-kia-posts-record-sales",
+        "img": "https://newsimg.koreatimes.co.kr/2026/12/02/ac335db7-d2bc-4ce2-b1fa-ba4b8de3d40a.jpg",
+        "why": "Kia sold a November-record 72,727 US vehicles with electrified sales up 51%; Hyundai fell to 66,226."
       }
     ]
   },
@@ -91,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "South Korea November exports double to record on chip boom",
-        "source": "Reuters (via Investing.com)",
-        "url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202",
-        "img": "https://content-media.investing.com/trkd-images/LYNXMPEMB021J_L.jpg",
-        "why": "Korean chip exports rose 264.9% to a record $62.98B, driven by high-bandwidth memory and data-centre demand."
+        "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computing-groq-3-lpx.jpg",
+        "why": "NVIDIA says its inference-built Groq 3 LPX could cut physical qubits needed by over 20%; claims are unverified."
       },
       {
-        "title": "Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/two-research-teams-achieve-beyond-break-even-autonomous-quantum-error-correction-in-3d-microwave-cavities/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-224.png",
-        "why": "Logical qubits outlived the best physical qubits (1.04x and 1.18x) without measurement feedback, per two Nature Physics papers."
+        "title": "New study improves error correction in quantum systems",
+        "source": "MIT News",
+        "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+        "img": "https://news.mit.edu/sites/default/files/images/202611/MIT-QuantumCodes-01-press.jpg",
+        "why": "A decoder borrowed from wireless comms cut unfixable errors by over two orders of magnitude in simulation."
       },
       {
-        "title": "QuTech Demonstrates Coherent Control of a Majorana-Based Qubit in Coupled Kitaev Chains",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/qutech-demonstrates-coherent-control-of-a-majorana-based-qubit-in-coupled-kitaev-chains/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/11/image-200.png",
-        "why": "Coherent Rabi control of a Majorana qubit reported in Nature, though coherence lasts only tens of nanoseconds."
+        "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_18-02.png",
+        "why": "Pairs fault-tolerant compilation software with silicon spin qubits, starting with surface-code error correction."
       }
     ]
   },
@@ -117,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Ripik.ai Raises $14 Mn To Bring AI Intelligence To Factory Floors",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/ripik-ai-raises-14-mn-to-bring-ai-intelligence-to-factory-floors/",
-        "img": "https://asset.inc42.com/2026/11/IMG_0456.JPG-1.jpg",
-        "why": "Gaja Capital led the Series B for the industrial vision-AI startup, which says six of the ten largest steelmakers use it."
+        "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg",
+        "why": "About $21M is IndiaAI Mission support, mostly compute; Soket's open 26.3B-parameter Eka-1 targets 22 Indian languages."
       },
       {
-        "title": "Accel-Backed Vibe Coding Startup Rocket To Shut Down On December 31",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/accel-backed-vibe-coding-startup-rocket-to-shut-down-on-december-31/",
-        "img": "https://asset.inc42.com/2025/09/Untitled-design-48.png",
-        "why": "Shutting after a $40-50 Mn round collapsed amid alleged ARR overstatement, which the company denies."
+        "title": "Indian startup funding rebounds 26% to $857 Mn in November",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/01/feature-image-2026-12-01-09-34-45.png",
+        "why": "73 disclosed deals; AI led sectors with $227M, and Bengaluru took 55.7% of the total."
       },
       {
-        "title": "ED Searches Aspora, Dodo Payments Over Alleged FEMA Violations",
+        "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ed-searches-aspora-dodo-payments-over-alleged-fema-violations/",
-        "img": "https://asset.inc42.com/2026/11/crypto-scam-social-.png",
-        "why": "ED alleges about ₹4,000 Cr of remittances were routed via stablecoins outside banking channels."
+        "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
+        "img": "https://asset.inc42.com/2026/12/Social-NeuralGarage.png",
+        "why": "Its VisualDub lip-sync model was used on War 2; Navam Capital led the Series A."
       }
     ]
   },
@@ -143,44 +144,31 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "7.9% Q2 GDP growth reinforces India's position as a global bright spot: PM",
+        "title": "Net GST mopup rises 17% to ₹1.78 trillion in Nov despite record refunds",
         "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/momentous-7-9-q2-gdp-growth-shows-india-scaling-new-heights-pm-modi-126113000856_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/17/thumb/fitandfill/1200X628/1789626495-8535.jpg",
-        "why": "Q2 FY27 GDP grew 7.9%, up from 7.8% in Q1, with manufacturing GVA at 9.3% and nominal GDP up 12.5%."
+        "url": "https://www.business-standard.com/amp/finance/news/net-gst-mop-up-rises-16-8-in-november-despite-doubling-of-refunds-126120100285_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/22/thumb/featurecrop/1200X628/1790087016-6214.jpg",
+        "why": "Gross GST hit ₹2.17 trillion, up 27.2%, on a weak base; refunds more than doubled to ₹38,865 crore."
       },
       {
-        "title": "Marico Buys Additional 20% Stake In Cosmix Wellness For ₹114 Cr",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/marico-buys-additional-20-stake-in-cosmix-wellness-for-%e2%82%b9114-cr/",
-        "img": "https://asset.inc42.com/2026/11/ftr-7.jpg",
-        "why": "Marico takes its Cosmix stake to 80%, after October's ₹1,012 Cr Plix stake purchase."
+        "title": "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-07/01/thumb/featurecrop/1200X628/1751393402-6509.jpg",
+        "why": "New orders grew fastest since February while input cost inflation slowed to an 11-month low."
       },
       {
-        "title": "BNP Paribas & Millennium Sell Meesho Shares Via ₹1,782 Cr Bulk Deals",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/bnp-paribas-millennium-sell-meesho-shares-via-%e2%82%b91782-cr-bulk-deals/",
-        "img": "https://asset.inc42.com/2026/11/meesho-bulk-deal-social-.png",
-        "why": "The sale came the day Meesho entered the MSCI India Index, with the stock up about 50% this year."
+        "title": "A ₹30,250 crore IPO? Tata Sons begins talks with banks ahead of December 11 RBI deadline",
+        "source": "Business Today",
+        "url": "https://www.businesstoday.in/markets/ipo-corner/story/a-rs30250-crore-ipo-tata-sons-begins-talks-with-banks-ahead-of-december-11-rbi-deadline-570568-2026-12-01",
+        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0ebeb1dc7ae-on-monday--the-tata-sons-board-approved-the-listing-proposal-by-a-51-vote--with-chairman-n-chandras-013352594-16x9.jpeg",
+        "why": "The board approved a listing 5:1; Tata Trusts, holding about 66%, has opposed going public."
       }
     ]
   }
 ];
 
 const CALENDAR = [
-  {
-    "day": "Tue 1 Dec",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
   {
     "day": "Wed 2 Dec",
     "items": [
@@ -232,15 +220,24 @@ const CALENDAR = [
         "title": "Bedtime: be in bed"
       }
     ]
+  },
+  {
+    "day": "Sun 6 Dec",
+    "items": [
+      {
+        "time": "9:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Bedtime: be in bed"
+      }
+    ]
   }
 ];
 
 const RACING = {
   "items": [
-    {
-      "when": "1 Dec 2026 (today)",
-      "what": "MotoGP: Valencia official test, first running of the 850cc 2027 bikes"
-    },
     {
       "when": "31 Jan–1 Feb 2027",
       "what": "MotoGP: official pre-season test, Sepang"
@@ -254,7 +251,7 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Valencia GP (29 Nov): Raul Fernandez (Trackhouse Aprilia) won the season finale, 2.2s ahead of Marc Marquez in his final race, with Pedro Acosta third. Aprilia won the constructors' title.",
+  "note": "Valencia GP (29 Nov): Raul Fernandez (Trackhouse Aprilia) won the finale. At the first 850cc test on 1 Dec, Fabio Quartararo was fastest on his Honda debut, ahead of Fermin Aldeguer and Pedro Acosta.",
   "source": {
     "name": "motogp.com: 2027 pre-season dates",
     "url": "https://www.motogp.com/en/news/2026/09/02/confirmadas-las-fechas-de-la-pretemporada-de-motogp-2027/1088122"
@@ -274,10 +271,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Grey",
-    "artist": "Kölsch",
-    "id": "4rjA5kJJWbwU1prXCvg6Fk",
-    "why": "From the Danish producer's 2015 Kompakt album 1989; melodic, slow-building techno that sits between the progressive trance and house in your recent plays."
+    "title": "Phat Planet",
+    "artist": "Leftfield",
+    "id": "3cR4v4R9tl8vZkOAgqiMQh",
+    "why": "From Leftfield's 1999 album Rhythm and Stealth: heavy, rolling UK electronica from the same big-beat era as the Prodigy tracks filling your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -285,67 +282,67 @@ const MUSIC = {
     "date": "2026-11-30"
   },
   "lately": [
-    "Three Drives On A Vinyl",
-    "KETTAMA",
-    "Fred again..",
-    "Oasis",
-    "Tourist",
-    "deadmau5"
+    "The Prodigy",
+    "Pink Floyd",
+    "Phil Collins",
+    "Armin van Buuren",
+    "ATB",
+    "Pendulum"
   ]
 };
 
 const LEARN = {
-  "term": "Developable surfaces and single curvature",
-  "body": "A developable surface can be unrolled onto a flat plane without stretching, tearing or compressing, which mathematically means its Gaussian curvature is zero at every point. Apart from the plane, only three families qualify: generalised cylinders, cones and tangent surfaces of space curves; all are ruled by straight lines, but not every ruled surface is developable (a hyperbolic paraboloid is ruled yet has negative curvature). This matters because sheet metal, plywood, paper, leather and glass bend cheaply into developable forms, while double curvature (non-zero Gaussian curvature) has to be stretch-formed, pressed, moulded or blown, which adds tooling cost and springback. 'Single curvature' is useful shorthand, but the reliable check is a Gaussian curvature map in CAD: any region that is not zero will need material to stretch. That is why boatbuilders, sheet-metal enclosures and many architectural cladding systems rationalise free forms into developable panels.",
+  "term": "Power vs precision grip (Napier)",
+  "body": "In 1956 the anatomist John Napier split prehensile hand movements into two patterns: the power grip, where the object is clamped by the flexed fingers against the palm with the thumb as a buttress, and the precision grip, where it is pinched between the pads of the thumb and fingers. His key point, often missed, is that the intended task rather than the object's shape decides the grip: the same pen is held in power to stab and in precision to write. Later taxonomies (Cutkosky's 1989 grasp hierarchy for robotics is the best known) add hook, lateral (key) and tripod grips, but most still sit on Napier's force-versus-control axis. For a designer this means a handle should be shaped for the dominant task and the transitions between grips, with power zones sized to the closed hand and precision zones placed where the thumb and finger pads can find them without looking. Handle diameter tables help, but they are averages from specific tasks and populations, so test with real users across hand sizes rather than designing for a single 'ideal' number.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Plane",
-        "note": "K = 0, flat: no forming needed"
+        "label": "Power",
+        "note": "Fingers clamp object against palm"
       },
       {
-        "label": "Cylinder",
-        "note": "K = 0, bends from flat sheet"
+        "label": "Hook",
+        "note": "Fingers only, thumb idle: bags, handles"
       },
       {
-        "label": "Cone",
-        "note": "K = 0, unrolls to a sector",
+        "label": "Lateral",
+        "note": "Thumb on side of index: key grip"
+      },
+      {
+        "label": "Precision",
+        "note": "Thumb and finger pads: fine control",
         "hl": true
-      },
-      {
-        "label": "Sphere",
-        "note": "K > 0, must stretch: press or mould"
       }
     ],
-    "caption": "Zero Gaussian curvature means it unrolls flat."
+    "caption": "Task, not object shape, decides the grip."
   },
   "source": {
-    "name": "Wikipedia: Developable surface",
-    "url": "https://en.wikipedia.org/wiki/Developable_surface"
+    "name": "Napier (1956), J Bone Joint Surg",
+    "url": "https://boneandjoint.org.uk/Article/10.1302/0301-620X.38B4.902/pdf"
   },
   "past": [
+    "Developable surfaces and single curvature",
     "Dash-to-axle ratio and stance",
     "Optical correction: designing for the eye",
     "Tolerance stack-up: worst case vs RSS",
-    "Fitts's law for physical controls",
-    "Form hierarchy: primary, secondary, tertiary"
+    "Fitts's law for physical controls"
   ]
 };
 
 const DESIGN = {
-  "name": "Jaguar E-Type (Series 1)",
-  "designer": "Malcolm Sayer",
-  "year": "1961",
-  "why": "Sayer, an aerodynamicist from the Bristol Aeroplane Company, shaped the body mathematically from the D-Type racer, so the long bonnet and tapering tail come from airflow rather than styling. Its monocoque centre section and few, continuous surfaces gave a form that reads as one gesture from nose to tail.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1961_Jaguar_E-Type_S1_3.8.jpg?width=1200",
+  "name": "Western Electric Model 500 telephone",
+  "designer": "Henry Dreyfuss (with Bell Labs)",
+  "year": "1949",
+  "why": "Dreyfuss shaped it around anthropometric study of how people hold a handset and dial, giving the handset a square-section grip and a balanced, low-slung body that would not tip when the cord was pulled. Built for decades of rental use, it became the standard US desk phone and shows ergonomics and durability driving form.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/WE500dialphone.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:1961_Jaguar_E-Type_S1_3.8.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:WE500dialphone.jpg"
   },
   "source": {
-    "name": "Wikipedia: Jaguar E-Type",
-    "url": "https://en.wikipedia.org/wiki/Jaguar_E-Type"
+    "name": "Wikipedia: Model 500 telephone",
+    "url": "https://en.wikipedia.org/wiki/Model_500_telephone"
   }
 };
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "note": "Topics that drive the daily news. 'stated' came from Abhik directly; 'inferred' were picked up from his notes and chats and can be removed anytime.",
   "interests": [
     {
@@ -65,8 +65,8 @@
     {
       "topic": "Handheld device ergonomics",
       "source": "inferred",
-      "weight": 0.5,
-      "why": "recent grip-atlas and palmable-device research"
+      "weight": 0.6,
+      "why": "recent grip-atlas and palmable-device research, continued through late November"
     }
   ]
 }
