@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "2 Dec 2026, 6:52 AM IST";
+const UPDATED = "3 Dec 2026, 7:09 AM IST";
 
 const QUOTE = {
-  "text": "Don't try to be original, just try to be good.",
-  "author": "Paul Rand"
+  "text": "Between two products equal in price, function and quality, the better looking will outsell the other.",
+  "author": "Raymond Loewy"
 };
 
 const NOW = [
@@ -37,54 +37,54 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Motorcycles",
+    "topic": "Automotive",
     "stories": [
       {
-        "title": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
-        "source": "motogp.com",
-        "url": "https://www.motogp.com/en/news/2026/12/01/valencia-test-end-of-day-report/1269553",
-        "img": "https://resources.motogp.pulselive.com/photo-resources/2026/12/01/c198062f-6a99-43b9-b63f-96c6f50482fd/Report-TEST-VAL-TOP.jpg?width=1200&height=630",
-        "why": "First test of the 850cc 2027 bikes: Quartararo topped it on his Honda debut, 0.125s clear of Aldeguer, with Acosta third."
+        "title": "Honda Alpha launched at Rs 18.99 lakh",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
+        "img": "https://asset.autocarindia.com/static/news/images/20261202_074854_2300c71f.jpg",
+        "why": "Honda's first India EV: 51.3kWh LFP, 502km ARAI range, built in Rajasthan for export; deliveries from January."
       },
       {
-        "title": "TVS Motor sales rise 12% year-on-year to 581,000 units in November",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/amp/companies/news/tvs-motor-sales-rise-12-year-on-year-to-581-000-units-in-november-126120100578_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2023-04/04/thumb/featurecrop/1200X628/1680617914-6605.jpg",
-        "why": "Electric two-wheeler sales jumped 54% to 58,950 units; exports rose 16% to 172,522."
+        "title": "Tata to hike prices from December",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/tata-to-hike-prices-from-december-441408",
+        "img": "https://asset.autocarindia.com/static/news/images/20261124_112442_64e866b6.jpg",
+        "why": "Up to 0.5% on ICE and EV models from 1 Dec, citing input costs; Tata's third hike this year."
       },
       {
-        "title": "Suzuki Sells 1.16 Lakh Two-Wheelers in November 2026, Exports Lag",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/suzuki-november-2026-sales-down-domestic-exports-12562555.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/Metallic-Mat-Bordeaux-Red-colour-Suzuki-Access.jpeg",
-        "why": "Total sales fell 4.82% as exports dropped 20.83%; domestic was flat at 95,871 units."
+        "title": "Spinny Lays Off 50 Employees Amid Automation Push",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
+        "img": "https://asset.inc42.com/2026/12/Spinny-Financials-social.png",
+        "why": "The used-car marketplace shrank product and tech teams from 225 to 175 as AI agents write most code, ahead of a planned IPO."
       }
     ]
   },
   {
-    "topic": "Automotive",
+    "topic": "Motorcycles",
     "stories": [
       {
-        "title": "November 2026 car sales: PV sales grow 10.5 percent YoY",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
-        "img": "https://asset.autocarindia.com/static/news/images/20261201_134847_66bc1058.jpg",
-        "why": "Wholesales topped 4.6 lakh units; Maruti sold 1,92,021, ahead of Tata (60,358) and Mahindra (56,424)."
+        "title": "New Bajaj Dominar 400 Launched At Rs 2.14 Lakh – TFT, Google Maps",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/new-bajaj-dominar-400-launched-at-rs-2-14-lakh-tft-google-maps-12562653.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-bajaj-dominar-400-tft-display-launch-price-4.jpg",
+        "why": "A 5-inch TFT with Google Maps mirroring and USB-C replaces the old LCD; the engine is unchanged."
       },
       {
-        "title": "Mahindra sales rise 14% to 105k units in Nov, SUV sales reach 56,424 units",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/mahindra-sales-rise-14-to-105k-units-in-nov-suv-sales-reach-56-424-units-126120100398_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/05/thumb/featurecrop/1200X628/1793902339-8302.jpg",
-        "why": "SUV sales were flat year on year; three-wheelers more than doubled and exports rose 55%."
+        "title": "TVS iQube ST With Android Auto Launch Price Rs 1.90 Lakh – 212 Km Range",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/tvs-iqube-st-with-android-auto-launch-price-rs-1-90-lakh-12562648.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-iqube-android-auto-launch-price-1.jpg",
+        "why": "Top iQube gets Android Auto and Gemini on an 8-inch touchscreen, with a 5.3 kWh battery; first shown at EICMA."
       },
       {
-        "title": "Hyundai's US sales down 11% in Nov.; Kia posts record sales",
-        "source": "The Korea Times",
-        "url": "https://www.koreatimes.co.kr/business/20261202/hyundais-us-sales-down-11-in-nov-kia-posts-record-sales",
-        "img": "https://newsimg.koreatimes.co.kr/2026/12/02/ac335db7-d2bc-4ce2-b1fa-ba4b8de3d40a.jpg",
-        "why": "Kia sold a November-record 72,727 US vehicles with electrified sales up 51%; Hyundai fell to 66,226."
+        "title": "Royal Enfield 2026 November Numbers: More Bikes Sold at Home",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/royal-enfield-november-2026-sales-up-12562533.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg",
+        "why": "Sales rose 10% to 1,10,769; domestic up 12.7% while exports fell 13.9% to 8,843 units."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "NVIDIA Reports Nearly 14-Fold Speedup in Quantum Error-Correction Decoding",
+        "title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/01/nvidia-reports-nearly-14-fold-speedup-in-quantum-error-correction-decoding/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/quantum-computing-groq-3-lpx.jpg",
-        "why": "NVIDIA says its inference-built Groq 3 LPX could cut physical qubits needed by over 20%; claims are unverified."
+        "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-02_18-27.png",
+        "why": "On Helios, GPU decoding cut the logical error rate about 15-fold, from 10.79% to 0.719% per layer."
       },
       {
-        "title": "New study improves error correction in quantum systems",
-        "source": "MIT News",
-        "url": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
-        "img": "https://news.mit.edu/sites/default/files/images/202611/MIT-QuantumCodes-01-press.jpg",
-        "why": "A decoder borrowed from wireless comms cut unfixable errors by over two orders of magnitude in simulation."
+        "title": "NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-02_22-07.png",
+        "why": "Flags firmware signatures and hardware roots of trust as hard to update, so PQC must be built in at purchase."
       },
       {
-        "title": "Classiq and Diraq Partner on Fault-Tolerant Silicon Quantum Computing",
+        "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/01/classiq-diraq-fault-tolerant-silicon-quantum-computing/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_18-02.png",
-        "why": "Pairs fault-tolerant compilation software with silicon spin qubits, starting with surface-code error correction."
+        "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/x2cooe_mag8.jpg",
+        "why": "The Paris-founded firm, with about 60 staff and seven in-house programs, announced its closure on LinkedIn."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "India leads Soket's $27M round after VCs balked at its AI model ambitions",
+        "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg",
-        "why": "About $21M is IndiaAI Mission support, mostly compute; Soket's open 26.3B-parameter Eka-1 targets 22 Indian languages."
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
+        "why": "Led by Radical and Khosla, the 43-person public benefit corp plans to use AI to run research experiments."
       },
       {
-        "title": "Indian startup funding rebounds 26% to $857 Mn in November",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/01/feature-image-2026-12-01-09-34-45.png",
-        "why": "73 disclosed deals; AI led sectors with $227M, and Bengaluru took 55.7% of the total."
-      },
-      {
-        "title": "NeuralGarage Raises $3 Mn To Take Its AI Video Models To Global Studios",
+        "title": "FarMart Nets $35 Mn To Scale AI Stack",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/neuralgarage-raises-3-mn-to-take-its-ai-video-models-to-global-studios/",
-        "img": "https://asset.inc42.com/2026/12/Social-NeuralGarage.png",
-        "why": "Its VisualDub lip-sync model was used on War 2; Navam Capital led the Series A."
+        "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
+        "img": "https://asset.inc42.com/2026/12/farmart-ftr.png",
+        "why": "Series C for the agritech sourcing platform, which says it is EBITDA profitable with about $500M GOV run rate."
+      },
+      {
+        "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/",
+        "img": "https://asset.inc42.com/2026/12/Secret-Alchemist-Cofounders-SM.png",
+        "why": "Unilever Ventures and DSG led; over half its sales still come from its own website."
       }
     ]
   },
@@ -144,44 +144,31 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Net GST mopup rises 17% to ₹1.78 trillion in Nov despite record refunds",
+        "title": "Industry, exports power 7.9% GDP growth in Q2, beating expectations again",
         "source": "Business Standard",
-        "url": "https://www.business-standard.com/amp/finance/news/net-gst-mop-up-rises-16-8-in-november-despite-doubling-of-refunds-126120100285_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/22/thumb/featurecrop/1200X628/1790087016-6214.jpg",
-        "why": "Gross GST hit ₹2.17 trillion, up 27.2%, on a weak base; refunds more than doubled to ₹38,865 crore."
+        "url": "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/19/thumb/fitandfill/1200X628/1771521927-9579.jpg",
+        "why": "Manufacturing grew 9.3% and exports 15.3%, while government spending fell for the first time in 11 quarters."
       },
       {
-        "title": "Manufacturing PMI rises to 9-month high of 55.7 in Nov on strong orders",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/india-manufacturing-pmi-november-2026-orders-output-hiring-126120100230_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-07/01/thumb/featurecrop/1200X628/1751393402-6509.jpg",
-        "why": "New orders grew fastest since February while input cost inflation slowed to an 11-month low."
+        "title": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg",
+        "why": "A 50/50 joint venture to build enterprise AI products, tested first inside Reliance businesses; operations from mid-to-late 2027."
       },
       {
-        "title": "A ₹30,250 crore IPO? Tata Sons begins talks with banks ahead of December 11 RBI deadline",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/markets/ipo-corner/story/a-rs30250-crore-ipo-tata-sons-begins-talks-with-banks-ahead-of-december-11-rbi-deadline-570568-2026-12-01",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b0ebeb1dc7ae-on-monday--the-tata-sons-board-approved-the-listing-proposal-by-a-51-vote--with-chairman-n-chandras-013352594-16x9.jpeg",
-        "why": "The board approved a listing 5:1; Tata Trusts, holding about 66%, has opposed going public."
+        "title": "Indian rupee hits near two-week low on index rebalancing outflows, oil firms return",
+        "source": "Reuters (via Business Recorder)",
+        "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return",
+        "img": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
+        "why": "Rupee closed at 92.98 per dollar ahead of Friday's RBI decision; markets price a 50 bps hike."
       }
     ]
   }
 ];
 
 const CALENDAR = [
-  {
-    "day": "Wed 2 Dec",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
   {
     "day": "Thu 3 Dec",
     "items": [
@@ -233,6 +220,19 @@ const CALENDAR = [
         "title": "Bedtime: be in bed"
       }
     ]
+  },
+  {
+    "day": "Mon 7 Dec",
+    "items": [
+      {
+        "time": "9:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Bedtime: be in bed"
+      }
+    ]
   }
 ];
 
@@ -251,7 +251,7 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Valencia GP (29 Nov): Raul Fernandez (Trackhouse Aprilia) won the finale. At the first 850cc test on 1 Dec, Fabio Quartararo was fastest on his Honda debut, ahead of Fermin Aldeguer and Pedro Acosta.",
+  "note": "Off-season. At the first 850cc test on 1 Dec, Fabio Quartararo was fastest on his Honda debut, ahead of Fermin Aldeguer and Pedro Acosta.",
   "source": {
     "name": "motogp.com: 2027 pre-season dates",
     "url": "https://www.motogp.com/en/news/2026/09/02/confirmadas-las-fechas-de-la-pretemporada-de-motogp-2027/1088122"
@@ -271,10 +271,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Phat Planet",
-    "artist": "Leftfield",
-    "id": "3cR4v4R9tl8vZkOAgqiMQh",
-    "why": "From Leftfield's 1999 album Rhythm and Stealth: heavy, rolling UK electronica from the same big-beat era as the Prodigy tracks filling your recent plays."
+    "title": "Says",
+    "artist": "Nils Frahm",
+    "id": "5626KdflSKfeDK7RJQfSrE",
+    "why": "An eight-minute synth arpeggio that slowly opens into piano, from his 2013 live album Spaces: a bridge between the film scores and Aphex Twin in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -282,67 +282,67 @@ const MUSIC = {
     "date": "2026-11-30"
   },
   "lately": [
-    "The Prodigy",
-    "Pink Floyd",
-    "Phil Collins",
-    "Armin van Buuren",
-    "ATB",
-    "Pendulum"
+    "Aphex Twin",
+    "Jonny Greenwood",
+    "Jon Brion",
+    "Stephen Rennicks",
+    "Air",
+    "Emile Mosseri"
   ]
 };
 
 const LEARN = {
-  "term": "Power vs precision grip (Napier)",
-  "body": "In 1956 the anatomist John Napier split prehensile hand movements into two patterns: the power grip, where the object is clamped by the flexed fingers against the palm with the thumb as a buttress, and the precision grip, where it is pinched between the pads of the thumb and fingers. His key point, often missed, is that the intended task rather than the object's shape decides the grip: the same pen is held in power to stab and in precision to write. Later taxonomies (Cutkosky's 1989 grasp hierarchy for robotics is the best known) add hook, lateral (key) and tripod grips, but most still sit on Napier's force-versus-control axis. For a designer this means a handle should be shaped for the dominant task and the transitions between grips, with power zones sized to the closed hand and precision zones placed where the thumb and finger pads can find them without looking. Handle diameter tables help, but they are averages from specific tasks and populations, so test with real users across hand sizes rather than designing for a single 'ideal' number.",
+  "term": "MAYA: Most Advanced Yet Acceptable",
+  "body": "Raymond Loewy's MAYA principle says people are pulled two ways by new products: drawn to novelty but wary of the unfamiliar, so the best design is the most advanced form the public will still recognise and accept. In 2003 Hekkert, Snelders and van Wieringen tested it, rating product designs for typicality (how well they fit their category) and novelty: both independently raised aesthetic preference, but because the two pull against each other, the winners balanced them. That makes MAYA a statement about trade-offs, not a formula, and it is often overstated as 'always be slightly ahead'; acceptance depends on the audience, the category and how often people have seen the new cues. In practice it means keeping the archetype's key signals (proportion, stance, the way a handle or lens reads) while pushing surface, material or detail, then letting each generation shift the baseline of what feels familiar.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Power",
-        "note": "Fingers clamp object against palm"
+        "label": "Typical",
+        "note": "Fits the category: easy to read, can bore"
       },
       {
-        "label": "Hook",
-        "note": "Fingers only, thumb idle: bags, handles"
-      },
-      {
-        "label": "Lateral",
-        "note": "Thumb on side of index: key grip"
-      },
-      {
-        "label": "Precision",
-        "note": "Thumb and finger pads: fine control",
+        "label": "MAYA",
+        "note": "New details on a recognisable archetype",
         "hl": true
+      },
+      {
+        "label": "Novel",
+        "note": "Fresh but hard to place: can alienate"
+      },
+      {
+        "label": "Exposure",
+        "note": "Familiarity grows and the baseline moves"
       }
     ],
-    "caption": "Task, not object shape, decides the grip."
+    "caption": "Typicality and novelty both lift preference."
   },
   "source": {
-    "name": "Napier (1956), J Bone Joint Surg",
-    "url": "https://boneandjoint.org.uk/Article/10.1302/0301-620X.38B4.902/pdf"
+    "name": "Hekkert et al. (2003), Br J Psychol",
+    "url": "https://doi.org/10.1348/000712603762842147"
   },
   "past": [
+    "Power vs precision grip (Napier)",
     "Developable surfaces and single curvature",
     "Dash-to-axle ratio and stance",
     "Optical correction: designing for the eye",
-    "Tolerance stack-up: worst case vs RSS",
-    "Fitts's law for physical controls"
+    "Tolerance stack-up: worst case vs RSS"
   ]
 };
 
 const DESIGN = {
-  "name": "Western Electric Model 500 telephone",
-  "designer": "Henry Dreyfuss (with Bell Labs)",
-  "year": "1949",
-  "why": "Dreyfuss shaped it around anthropometric study of how people hold a handset and dial, giving the handset a square-section grip and a balanced, low-slung body that would not tip when the cord was pulled. Built for decades of rental use, it became the standard US desk phone and shows ergonomics and durability driving form.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/WE500dialphone.jpg?width=1200",
+  "name": "Volkswagen Golf Mk1",
+  "designer": "Giorgetto Giugiaro (Italdesign)",
+  "year": "1974",
+  "why": "Giugiaro replaced the Beetle's curves with crisp flat planes, a near-vertical tailgate and a thick C-pillar, packaging front-wheel drive and a hatchback into a short, upright box that still looked confident. The folded-paper surfaces were cheap to stamp and easy to read, and that two-box template defined the modern hatchback for decades.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/VW_Golf_I_-_photographed_in_2013.JPG?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:WE500dialphone.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:VW_Golf_I_-_photographed_in_2013.JPG"
   },
   "source": {
-    "name": "Wikipedia: Model 500 telephone",
-    "url": "https://en.wikipedia.org/wiki/Model_500_telephone"
+    "name": "Wikipedia: Volkswagen Golf Mk1",
+    "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1"
   }
 };
 
@@ -395,14 +395,9 @@ const FUNDING = {
 const LAUNCHES = {
   "items": [
     {
-      "model": "Honda Alpha EV (global debut)",
-      "when": "2 Dec 2026",
-      "price": "TBA"
-    },
-    {
-      "model": "JSW Combat PHEV (unveil)",
-      "when": "3 Dec 2026 (expected)",
-      "price": "TBA"
+      "model": "JSW Combat PHEV (debut)",
+      "when": "3 Dec 2026",
+      "price": "~₹40 lakh (est.)"
     },
     {
       "model": "Italjet Dragster 300 (India Bike Week)",
@@ -426,8 +421,8 @@ const LAUNCHES = {
     }
   ],
   "source": {
-    "name": "Autocar India: upcoming cars",
-    "url": "https://www.autocarindia.com/upcoming-cars"
+    "name": "Autocar India: upcoming car launches in December 2026",
+    "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
 
