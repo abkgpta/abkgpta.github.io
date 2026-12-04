@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "3 Dec 2026, 7:09 AM IST";
+const UPDATED = "4 Dec 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "Between two products equal in price, function and quality, the better looking will outsell the other.",
-  "author": "Raymond Loewy"
+  "text": "When I am working on a problem, I never think about beauty. I think only how to solve the problem. But when I have finished, if the solution is not beautiful, I know it is wrong.",
+  "author": "R. Buckminster Fuller"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Honda Alpha launched at Rs 18.99 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
-        "img": "https://asset.autocarindia.com/static/news/images/20261202_074854_2300c71f.jpg",
-        "why": "Honda's first India EV: 51.3kWh LFP, 502km ARAI range, built in Rajasthan for export; deliveries from January."
+        "title": "JSW Combat PHEV Launch Price Rs 40.99 L – 359 HP, 89 Km EV Range",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/jsw-combat-phev-launch-price-rs-40-99-l-359-hp-89-km-ev-range-12562744.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-launch-price-india-48.jpg",
+        "why": "JSW Motors' first SUV: Jetour T2-based plug-in hybrid with an 18.4 kWh LFP pack; deliveries from mid-January."
       },
       {
-        "title": "Tata to hike prices from December",
+        "title": "November 2026 car sales: PV sales grow 10.5 percent YoY",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/tata-to-hike-prices-from-december-441408",
-        "img": "https://asset.autocarindia.com/static/news/images/20261124_112442_64e866b6.jpg",
-        "why": "Up to 0.5% on ICE and EV models from 1 Dec, citing input costs; Tata's third hike this year."
+        "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
+        "img": "https://asset.autocarindia.com/static/news/images/20261201_134847_66bc1058.jpg",
+        "why": "Wholesales topped 4.6 lakh; MG was the only carmaker up month-on-month, Toyota fell on both measures."
       },
       {
-        "title": "Spinny Lays Off 50 Employees Amid Automation Push",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/spinny-lays-off-50-employees-amid-automation-push/",
-        "img": "https://asset.inc42.com/2026/12/Spinny-Financials-social.png",
-        "why": "The used-car marketplace shrank product and tech teams from 225 to 175 as AI agents write most code, ahead of a planned IPO."
+        "title": "New Volkswagen Virtus E25 Ready Production Starts – 1st Car Rolls Out, Up To 95% Localisation",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/new-volkswagen-virtus-e25-ready-production-starts-12562696.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/Virtus-Facelift-Production-Starts-1.jpg",
+        "why": "The sedan's first major update since 2022 is built at Chakan on MQB-A0-IN; launch set for 11 December."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "New Bajaj Dominar 400 Launched At Rs 2.14 Lakh – TFT, Google Maps",
+        "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh – 52 PS, LCD Display",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/new-bajaj-dominar-400-launched-at-rs-2-14-lakh-tft-google-maps-12562653.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-bajaj-dominar-400-tft-display-launch-price-4.jpg",
-        "why": "A 5-inch TFT with Google Maps mirroring and USB-C replaces the old LCD; the engine is unchanged."
+        "url": "https://www.rushlane.com/kawasaki-kle500-s-launch-price-rs-6-70-lakh-52-ps-lcd-display-12562728.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg",
+        "why": "Ninja 500's 451cc twin in a 21/17-inch spoked adventure bike, priced Rs 1.8 lakh above the Himalayan 750."
       },
       {
-        "title": "TVS iQube ST With Android Auto Launch Price Rs 1.90 Lakh – 212 Km Range",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/tvs-iqube-st-with-android-auto-launch-price-rs-1-90-lakh-12562648.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-iqube-android-auto-launch-price-1.jpg",
-        "why": "Top iQube gets Android Auto and Gemini on an 8-inch touchscreen, with a 5.3 kWh battery; first shown at EICMA."
+        "title": "TVS Motor Sales Rise 12% To 5.81 Lakh Units In November",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/tvs-motor-sales-rise-12-percent-to-581-lakh-units-in-november-136270",
+        "img": "https://img.autocarpro.in/autocarpro/9a7c2682-145e-4f47-8986-56af8f2b2f50_image.png",
+        "why": "Electric two-wheelers jumped 54% to 58,950 units and exports rose 16%, though sales fell 17% from October."
       },
       {
-        "title": "Royal Enfield 2026 November Numbers: More Bikes Sold at Home",
+        "title": "Hero MotoCorp Sales Nov 2026 – 5.29 Lakh Domestic, VIDA Retail Up 106%",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/royal-enfield-november-2026-sales-up-12562533.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/Himalayan-750.jpeg",
-        "why": "Sales rose 10% to 1,10,769; domestic up 12.7% while exports fell 13.9% to 8,843 units."
+        "url": "https://www.rushlane.com/hero-motocorp-sales-nov-2026-5-29-lakh-domestic-vida-retail-up-106-12562530.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/india-two-wheeler-sales-exports-splendor-top-1.jpg",
+        "why": "Total sales fell 7.8% YoY as motorcycles dropped, while scooters grew and VIDA reached a 12.6% e2W share."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Quantinuum Demonstrates Real-Time GPU Decoding During Quantum Computation",
+        "title": "IonQ and C-DAC Sign MoU to Explore Quantum Computing in India",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/02/quantinuum-real-time-gpu-decoding-quantum-computation/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-02_18-27.png",
-        "why": "On Helios, GPU decoding cut the logical error rate about 15-fold, from 10.79% to 0.719% per layer."
+        "url": "https://thequantuminsider.com/2026/12/03/ionq-cdac-mou-quantum-computing-india/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-03_17-39.png",
+        "why": "Could put IonQ trapped-ion systems on C-DAC's Qniverse platform, used by 15,000+ people at 300+ institutions."
       },
       {
-        "title": "NSA Urges National Security Systems to Accelerate Post-Quantum Cryptography Migration",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/02/nsa-faster-post-quantum-cryptography-migration/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-02_22-07.png",
-        "why": "Flags firmware signatures and hardware roots of trust as hard to update, so PQC must be built in at purchase."
+        "title": "Nvidia Partners With SpaceX To Launch Datacenters Into Space",
+        "source": "The Next Platform",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "img": "https://image.nextplatform.com/5313884.jpg?imageId=5313884&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "why": "Kyber Galaxy, a rack a third the size of NVL72 with 72 Rubin GPUs, is due to fly on SpaceX satellites next year."
       },
       {
-        "title": "Qubit Pharmaceuticals to Close After Six Years in Quantum Drug Discovery",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/02/qubit-pharmaceuticals-to-close-after-six-years-in-quantum-drug-discovery/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/x2cooe_mag8.jpg",
-        "why": "The Paris-founded firm, with about 60 staff and seven in-house programs, announced its closure on LinkedIn."
+        "title": "Olivaw raises seed funding to coordinate commercial robot fleets and building infrastructure",
+        "source": "Robotics & Automation News",
+        "url": "https://roboticsandautomationnews.com/2026/12/03/olivaw-raises-seed-funding-to-coordinate-commercial-robot-fleets-and-building-infrastructure/107853/",
+        "img": "https://roboticsandautomationnews.com/wp-content/uploads/2026/12/olivaw-robotics-1.png",
+        "why": "Munich startup links robots from 20+ makers with elevators and doors; a customer runs 30+ cleaning robots at an airport."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+        "title": "Inference startup Baseten raises $3B at $30B valuation",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
-        "why": "Led by Radical and Khosla, the 43-person public benefit corp plans to use AI to run research experiments."
+        "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+        "img": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg",
+        "why": "Series G led by Sands and Altimeter more than doubles June's valuation; Baseten says its revenue run rate tripled."
       },
       {
-        "title": "FarMart Nets $35 Mn To Scale AI Stack",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/farmart-nets-35-mn-to-scale-ai-stack/",
-        "img": "https://asset.inc42.com/2026/12/farmart-ftr.png",
-        "why": "Series C for the agritech sourcing platform, which says it is EBITDA profitable with about $500M GOV run rate."
+        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
+        "why": "The Devin maker raised over $3B as its annualised revenue run rate passed $1.4B, up from about $900M in September."
       },
       {
-        "title": "D2C Perfume Brand Secret Alchemist Raises $6 Mn To Expand Distribution",
+        "title": "Eternal Launches Enterprise AI Platform Ether",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/d2c-perfume-brand-secret-alchemist-raises-6-mn-to-expand-distribution/",
-        "img": "https://asset.inc42.com/2026/12/Secret-Alchemist-Cofounders-SM.png",
-        "why": "Unilever Ventures and DSG led; over half its sales still come from its own website."
+        "url": "https://inc42.com/buzz/eternal-launches-enterprise-ai-platform-ether/",
+        "img": "https://asset.inc42.com/2026/12/Ref-Image-2.png",
+        "why": "Built inside Zomato and used by 15,000+ Eternal staff, the no-code app and agent builder is now open to all enterprises."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Industry, exports power 7.9% GDP growth in Q2, beating expectations again",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/india-gdp-gross-domestic-product-q2-fy27-rate-economy-growth-west-asia-crisis-126113000710_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-02/19/thumb/fitandfill/1200X628/1771521927-9579.jpg",
-        "why": "Manufacturing grew 9.3% and exports 15.3%, while government spending fell for the first time in 11 quarters."
-      },
-      {
-        "title": "Ambani's Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/accenture-ceo-julie-sweet-jio-platforms-md-akash-ambani.jpg",
-        "why": "A 50/50 joint venture to build enterprise AI products, tested first inside Reliance businesses; operations from mid-to-late 2027."
-      },
-      {
-        "title": "Indian rupee hits near two-week low on index rebalancing outflows, oil firms return",
+        "title": "Indian shares extend losses on caution ahead of RBI policy; rate-sensitives drag",
         "source": "Reuters (via Business Recorder)",
-        "url": "https://www.brecorder.com/news/40451743/indian-rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return",
+        "url": "https://www.brecorder.com/news/40451918/indian-shares-extend-losses-on-caution-ahead-of-rbi-policy-rate-sensitives-drag",
+        "img": "https://i.brecorder.com/large/2026/10/23073943b1eaca5.jpg",
+        "why": "Third straight fall, with Sensex at 83,367; most analysts expect a 25 bps hike at today's 10 AM decision."
+      },
+      {
+        "title": "Hyundai Crosses 1 Crore Car Sales – Bayon Marks Milestone, i10 Leads With 21.6 Lakh, Creta 15.4 Lakh",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/hyundai-1-crore-car-sales-bayon-becomes-milestone-car-i10-leads-overall-12562709.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/new-hyundai-bayon-13.jpg",
+        "why": "Ten million domestic sales in about 30 years; a Rs 45,000 crore plan brings 26 launches and updates by 2030."
+      },
+      {
+        "title": "Indian rupee ends choppy day flat, all eyes turn to RBI policy outcome",
+        "source": "Reuters (via Business Recorder)",
+        "url": "https://www.brecorder.com/news/40451919/indian-rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome",
         "img": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
-        "why": "Rupee closed at 92.98 per dollar ahead of Friday's RBI decision; markets price a 50 bps hike."
+        "why": "Closed at 92.96 per dollar as the dollar index hit a 21-month high; swaps fully price a 50 bps hike."
       }
     ]
   }
@@ -170,28 +170,43 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Thu 3 Dec",
-    "items": [
-      {
-        "time": "9:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Bedtime: be in bed"
-      }
-    ]
-  },
-  {
     "day": "Fri 4 Dec",
     "items": [
       {
-        "time": "9:00 PM",
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
         "title": "Leave office"
       },
       {
-        "time": "10:00 PM",
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
         "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
       }
     ]
   },
@@ -199,12 +214,44 @@ const CALENDAR = [
     "day": "Sat 5 Dec",
     "items": [
       {
-        "time": "9:00 PM",
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
         "title": "Leave office"
       },
       {
-        "time": "10:00 PM",
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
         "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
       }
     ]
   },
@@ -212,12 +259,44 @@ const CALENDAR = [
     "day": "Sun 6 Dec",
     "items": [
       {
-        "time": "9:00 PM",
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
         "title": "Leave office"
       },
       {
-        "time": "10:00 PM",
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
         "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
       }
     ]
   },
@@ -225,12 +304,89 @@ const CALENDAR = [
     "day": "Mon 7 Dec",
     "items": [
       {
-        "time": "9:00 PM",
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
         "title": "Leave office"
       },
       {
-        "time": "10:00 PM",
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
         "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
+  },
+  {
+    "day": "Tue 8 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
       }
     ]
   }
@@ -271,10 +427,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Says",
-    "artist": "Nils Frahm",
-    "id": "5626KdflSKfeDK7RJQfSrE",
-    "why": "An eight-minute synth arpeggio that slowly opens into piano, from his 2013 live album Spaces: a bridge between the film scores and Aphex Twin in your recent plays."
+    "title": "Midnight on Rainbow Road",
+    "artist": "Leon Vynehall",
+    "id": "3j63zGG3rkxxJ0cBmQF6Op",
+    "why": "A slow-building six-minute track from the English house producer, in the same warm, melodic lane as the Fred again.. and Caribou plays this week."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -282,67 +438,63 @@ const MUSIC = {
     "date": "2026-11-30"
   },
   "lately": [
-    "Aphex Twin",
-    "Jonny Greenwood",
-    "Jon Brion",
-    "Stephen Rennicks",
-    "Air",
-    "Emile Mosseri"
+    "Fred again..",
+    "Daft Punk",
+    "Caribou",
+    "Floating Points",
+    "FC Kahuna",
+    "Aphex Twin"
   ]
 };
 
 const LEARN = {
-  "term": "MAYA: Most Advanced Yet Acceptable",
-  "body": "Raymond Loewy's MAYA principle says people are pulled two ways by new products: drawn to novelty but wary of the unfamiliar, so the best design is the most advanced form the public will still recognise and accept. In 2003 Hekkert, Snelders and van Wieringen tested it, rating product designs for typicality (how well they fit their category) and novelty: both independently raised aesthetic preference, but because the two pull against each other, the winners balanced them. That makes MAYA a statement about trade-offs, not a formula, and it is often overstated as 'always be slightly ahead'; acceptance depends on the audience, the category and how often people have seen the new cues. In practice it means keeping the archetype's key signals (proportion, stance, the way a handle or lens reads) while pushing surface, material or detail, then letting each generation shift the baseline of what feels familiar.",
+  "term": "Rolling-ball fillets vs curvature-continuous blends",
+  "body": "A constant-radius (rolling-ball) fillet meets its neighbouring faces with tangent (G1) continuity, so curvature jumps abruptly from zero on a flat face to 1/r the moment the fillet begins. The eye reads that jump in reflections: highlight lines kink at the fillet boundary and the edge looks like a hard, separately applied band rather than part of the form. A curvature-continuous (G2) blend, built as a variable-section, conic or 'softened' blend, ramps curvature up gradually from the face, so highlights bend smoothly round the corner and the volume reads as one continuous piece. The cost is that a G2 blend needs more set-back to reach the same tightest radius, is harder to specify on drawings and to check with radius gauges, and can make CAD features less robust. The popular rule that 'G2 is always better' is overstated: on small, matte, textured or bead-blasted parts the difference is barely visible, and G1 fillets remain the sensible default where reflections do not matter.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Typical",
-        "note": "Fits the category: easy to read, can bore"
+        "label": "G1 fillet",
+        "note": "Tangent only: curvature jumps 0 to 1/r"
       },
       {
-        "label": "MAYA",
-        "note": "New details on a recognisable archetype",
+        "label": "Kink",
+        "note": "Highlight lines break at the boundary"
+      },
+      {
+        "label": "G2 blend",
+        "note": "Curvature ramps in, highlights flow round",
         "hl": true
       },
       {
-        "label": "Novel",
-        "note": "Fresh but hard to place: can alienate"
-      },
-      {
-        "label": "Exposure",
-        "note": "Familiarity grows and the baseline moves"
+        "label": "Trade-off",
+        "note": "More set-back, harder to spec and check"
       }
     ],
-    "caption": "Typicality and novelty both lift preference."
-  },
-  "source": {
-    "name": "Hekkert et al. (2003), Br J Psychol",
-    "url": "https://doi.org/10.1348/000712603762842147"
+    "caption": "Where curvature jumps, reflections break."
   },
   "past": [
+    "MAYA: Most Advanced Yet Acceptable",
     "Power vs precision grip (Napier)",
     "Developable surfaces and single curvature",
     "Dash-to-axle ratio and stance",
-    "Optical correction: designing for the eye",
-    "Tolerance stack-up: worst case vs RSS"
+    "Optical correction: designing for the eye"
   ]
 };
 
 const DESIGN = {
-  "name": "Volkswagen Golf Mk1",
-  "designer": "Giorgetto Giugiaro (Italdesign)",
-  "year": "1974",
-  "why": "Giugiaro replaced the Beetle's curves with crisp flat planes, a near-vertical tailgate and a thick C-pillar, packaging front-wheel drive and a hatchback into a short, upright box that still looked confident. The folded-paper surfaces were cheap to stamp and easy to read, and that two-box template defined the modern hatchback for decades.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/VW_Golf_I_-_photographed_in_2013.JPG?width=1200",
+  "name": "Range Rover (first generation)",
+  "designer": "Spen King and Gordon Bashford, styling by David Bache",
+  "year": "1970",
+  "why": "It turned a working 4x4 into something refined with a few disciplined moves: a tall, airy glasshouse, a long horizontal waistline, a clamshell bonnet and a floating roof over flat, honest body sides. Aluminium outer panels on a steel chassis kept the surfaces simple to make, and the proportions were so right that the template still defines the brand.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Range_Rover_Classic_(1970)_Classic-Gala_2022_1X7A0287.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:VW_Golf_I_-_photographed_in_2013.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Range_Rover_Classic_(1970)_Classic-Gala_2022_1X7A0287.jpg"
   },
   "source": {
-    "name": "Wikipedia: Volkswagen Golf Mk1",
-    "url": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk1"
+    "name": "Wikipedia: Range Rover Classic",
+    "url": "https://en.wikipedia.org/wiki/Range_Rover_Classic"
   }
 };
 
@@ -395,18 +547,18 @@ const FUNDING = {
 const LAUNCHES = {
   "items": [
     {
-      "model": "JSW Combat PHEV (debut)",
-      "when": "3 Dec 2026",
-      "price": "~₹40 lakh (est.)"
-    },
-    {
       "model": "Italjet Dragster 300 (India Bike Week)",
       "when": "4 Dec 2026",
       "price": "TBA"
     },
     {
+      "model": "Mahindra XEV 9e Stiluxe",
+      "when": "8 Dec 2026",
+      "price": "TBA"
+    },
+    {
       "model": "Volkswagen Virtus facelift",
-      "when": "11 Dec 2026 (expected)",
+      "when": "11 Dec 2026",
       "price": "TBA"
     },
     {
@@ -421,8 +573,8 @@ const LAUNCHES = {
     }
   ],
   "source": {
-    "name": "Autocar India: upcoming car launches in December 2026",
-    "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
+    "name": "RushLane and Autocar India launch reports",
+    "url": "https://www.rushlane.com/mahindra-xev-9e-stiluxe-teased-before-december-8th-launch-12562697.html"
   }
 };
 

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "note": "Topics that drive the daily news. 'stated' came from Abhik directly; 'inferred' were picked up from his notes and chats and can be removed anytime.",
   "interests": [
     {
@@ -63,10 +63,10 @@
       "why": "ongoing white paper, booklet chapters and demonstration-unit proposal on Industry 4.0 for Gujarat MSMEs"
     },
     {
-      "topic": "Handheld device ergonomics",
+      "topic": "Handheld devices and hardware UX",
       "source": "inferred",
-      "weight": 0.6,
-      "why": "recent grip-atlas and palmable-device research, continued through late November"
+      "weight": 0.65,
+      "why": "grip-atlas and palmable-device research in late November, then a Teenage Engineering UX study in early December"
     }
   ]
 }
