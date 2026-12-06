@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "5 Dec 2026, 6:59 AM IST";
+const UPDATED = "6 Dec 2026, 7:03 AM IST";
 
 const QUOTE = {
-  "text": "Indifference towards people and the reality in which they live is actually the one and only cardinal sin in design.",
-  "author": "Dieter Rams"
+  "text": "The life of a designer is a life of fight: fight against the ugliness.",
+  "author": "Massimo Vignelli"
 };
 
 const NOW = [
@@ -37,28 +37,28 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Indian business",
+    "topic": "Deep tech",
     "stories": [
       {
-        "title": "RBI hikes repo rate by 50 bps, maintains 'calibrated tightening' stance",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/latest/economy/story/rbi-hikes-repo-rate-by-50-bps-maintains-calibrated-tightening-stance-571176-2026-12-04",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b1242f36626a-sanjay-malhotra-043457918-16x9.jpg",
-        "why": "Repo goes from 5.5% to 6%, a second hike after October; FY27 inflation forecast raised to 5.3%."
+        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
+        "why": "Both labs separately found weaknesses in the maths behind internet encryption; they're withholding methods and backing post-quantum migration."
       },
       {
-        "title": "Stock Market Today: Sensex, Nifty Settle With Gains Amid Repo Rate Hike",
-        "source": "ETV Bharat",
-        "url": "https://www.etvbharat.com/en/business/stock-market-on-december-4-2026-bse-sensex-nifty-rbi-repo-rate-fii-buying-enn26120401032",
-        "img": "https://imgs.etvbharat.com/etvbharat/prod-images/04-12-2026/1200-675-28262338-thumbnail-16x9-stockmarketnews-aspera.jpg",
-        "why": "Sensex rose 430 points to 83,797, ending a three-day fall, even as Brent held above $92."
+        "title": "VTT launches €500 million Kvanttinova chip and quantum hub in Espoo",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-67.png",
+        "why": "A 5,000 m² cleanroom for semiconductors, photonics and quantum, due 2029, with EU Chips Act money."
       },
       {
-        "title": "InCred Holdings' IPO To Open On December 9, KKR To Offload 4 Cr Shares",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/incred-holdings-ipo-to-open-on-december-9-kkr-to-offload-4-cr-shares/",
-        "img": "https://asset.inc42.com/2025/11/InCred-FT.png",
-        "why": "Fresh issue cut to ₹750 Cr from ₹1,250 Cr in the draft; listing expected on 16 December."
+        "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
+        "img": "https://images.yourstory.com/cs/2/1a70b4f0170611edbdd8b5d28d859895/Image7jvo-1785407080517.jpg",
+        "why": "Bengaluru reusable-rocket startup will fund EVEREST engine hot-fires, its first flight vehicle and a test facility."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Suzuki e-Access Price Cut From Rs 1.88 Lakh To Rs 1.75 Lakh – Down Rs 13k",
+        "title": "Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/suzuki-e-access-price-cut-from-rs-1-88-lakh-to-rs-1-75-lakh-down-rs-13k-12562799.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-suzuki-e-access-price-cut.jpg",
-        "why": "It sold just 534 units in October against the TVS iQube's 50,570, and is still pricier than rivals."
+        "url": "https://www.rushlane.com/italjet-scooters-india-launch-price-rs-5-99-lakh-onwards-12562828.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/italjet-dragster-scooters-launched-in-india.jpg",
+        "why": "Dragster 300, 459 and 700 at India Bike Week; Motohaus will assemble CKD kits, deliveries from Q2 2027."
       },
       {
-        "title": "New Bajaj Dominar 400 Launched At Rs 2.14 Lakh – TFT, Google Maps",
+        "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh – 52 PS, LCD Display",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/new-bajaj-dominar-400-launched-at-rs-2-14-lakh-tft-google-maps-12562653.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-bajaj-dominar-400-tft-display-launch-price-4.jpg",
-        "why": "A 5-inch TFT with Google Maps mirroring and USB-C; engine, gearbox and chassis hardware are unchanged."
+        "url": "https://www.rushlane.com/kawasaki-kle500-s-launch-price-rs-6-70-lakh-52-ps-lcd-display-12562728.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg",
+        "why": "451cc twin dual-sport with a 21-inch front wheel and USD fork, priced Rs 1.8 lakh above the Himalayan 750."
       },
       {
-        "title": "PICTURES: 850cc MotoGP front wing designs revealed at 2026 Valencia test",
+        "title": "The 2026 MotoGP falls list: Who crashed the most?",
         "source": "Crash.net",
-        "url": "https://www.crash.net/motogp/news/1111811/1/pictures-850cc-motogp-front-wing-designs-revealed-2026-valencia-test",
-        "img": "https://www.crash.net/sites/default/files/2026-12/gng_1369203_hires_1600x900.jpg",
-        "why": "First public look at the 850cc bikes; KTM hid its fairing in zebra stripes, and 2027 aero is homologated in March."
+        "url": "https://www.crash.net/motogp/news/1111949/1/2026-motogp-falls-list-who-crashed-most",
+        "img": "https://www.crash.net/sites/default/files/2026-12/gng_1350154_hires_1600x900.jpg",
+        "why": "Alex Marquez topped it with 24 falls; Acosta and Miller had 20 each, Quartararo just 5."
       }
     ]
   },
@@ -92,51 +92,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Honda Alpha launched at Rs 18.99 lakh",
+        "title": "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/honda-alpha-launched-at-rs-19-lakh-441472",
-        "img": "https://asset.autocarindia.com/static/news/images/20261202_074854_2300c71f.jpg",
-        "why": "Honda's first India-built EV: 51.3 kWh LFP pack, 502 km ARAI range, from Rs 10.89 lakh with battery rental."
+        "url": "https://www.autocarindia.com/car-news/honda-india-developing-new-15-litre-flex-fuel-hybrid-for-upcoming-midsize-suv-441515",
+        "img": "https://asset.autocarindia.com/static/news/images/20261204_134111_db0d433a.jpeg",
+        "why": "An in-house 1.5-litre flex-fuel engine for an over-4m SUV due from 2028, on a platform that can also take CNG or EV."
       },
       {
-        "title": "Honda hands over car development to India for domestic market",
+        "title": "BMW iX3 LWB previewed ahead of Auto Expo debut",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/honda-hands-over-car-development-to-india-for-domestic-market-441479",
-        "img": "https://asset.autocarindia.com/static/news/images/20261202_104042_8a81cf3f.jpeg",
-        "why": "Project Ignite aims to cut development from about 49 months to 30, starting with a sub-four-metre SUV."
+        "url": "https://www.autocarindia.com/car-news/bmw-ix3-lwb-previewed-ahead-of-auto-expo-debut-441509",
+        "img": "https://asset.autocarindia.com/static/news/images/20261204_123623_298806b6.jpg",
+        "why": "BMW's first Neue Klasse model for India will be long-wheelbase only and built in Chennai."
       },
       {
-        "title": "Honda ZR-V Price Hiked By Rs 2 Lakh – First Two Batches Sold Out",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/honda-zr-v-price-hiked-by-rs-2-lakh-first-two-batches-sold-out-12562538.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/07/honda-zr-v-review.jpg",
-        "why": "The imported hybrid SUV now costs Rs 50 lakh after both India-bound batches sold out."
-      }
-    ]
-  },
-  {
-    "topic": "Deep tech",
-    "stories": [
-      {
-        "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg",
-        "why": "Its Arizona commitment has grown from $12B in 2020 to $265B, announced at a fifth fab's groundbreaking."
-      },
-      {
-        "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
-        "why": "Led by Radical and Khosla; a 43-person team that built its own version control, file system and scheduler."
-      },
-      {
-        "title": "Atom Computing Expands Boulder Facilities with $200 Million Investment",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/03/atom-computing-boulder-expansion-200-million-investment/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-01_16-27-1.png",
-        "why": "73,000 sq ft for research, microfabrication and manufacturing of neutral-atom quantum hardware, adding 200+ jobs."
+        "title": "Mahindra XEV 9e Stiluxe teased before December 8 launch",
+        "source": "Autocar India",
+        "url": "https://autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484",
+        "img": "https://asset.autocarindia.com/static/news/images/20261203_055636_9eeb7f73.png",
+        "why": "Second special edition after the Cineluxe: tan cabin, powered Boss mode and a music-synced roof light."
       }
     ]
   },
@@ -144,25 +118,48 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Indian startup funding rebounds 26% to $857 Mn in November",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/report/indian-startup-funding-rebounds-26-to-857-mn-in-november-12855566",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/01/feature-image-2026-12-01-09-34-45.png",
-        "why": "73 deals, fewer than October's 108; GIVA's $100M led, and Bengaluru took $477M of the total."
-      },
-      {
-        "title": "FabHotels Parent Travelstack's IPO To Open On December 4, Price Band Set At ₹166–175",
+        "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/fabhotels-parent-travelstacks-ipo-to-open-on-december-4-price-band-set-at-₹166-175/",
-        "img": "https://asset.inc42.com/2025/12/Travel-Plus-social.jpg",
-        "why": "₹662.7 Cr issue, mostly an offer for sale; FY26 revenue rose 35% to ₹968 Cr. Subscription closes 8 December."
+        "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week",
+        "img": "https://asset.inc42.com/2026/12/Funding-Galore_Dec-04-Soc-100.jpg",
+        "why": "Up 49% from $147 Mn the week before; Astrobase's $75 Mn Series A was the biggest round."
       },
       {
-        "title": "OpenAI's annualized revenue reportedly hovers at $50B",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-        "img": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg",
-        "why": "Per the WSJ, roughly flat from two months earlier, suggesting the quarter fell short of projections."
+        "title": "Burn, Bust & Broken Bets: India's Startup Shutdowns In 2026",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
+        "img": "https://asset.inc42.com/2026/12/YIR-Startup-Shutdown-2026_Social.jpg",
+        "why": "16 startups shut this year, including Rocket and Satvacart; Swiggy and Pocket FM also closed verticals."
+      },
+      {
+        "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
+        "source": "Bloomberg",
+        "url": "https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
+        "why": "Two tranches at $26B and $30B valuations, co-led by Sands Capital and Altimeter, about double its last mark."
+      }
+    ]
+  },
+  {
+    "topic": "Indian business",
+    "stories": [
+      {
+        "title": "RBI MPC: Gov Malhotra raises GDP growth projection to 7.5% this year",
+        "source": "Business Today",
+        "url": "https://www.businesstoday.in/india/story/rbi-mpc-gov-malhotra-raises-gdp-growth-projection-to-7-5-percent-this-year-571189-2026-12-04",
+        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b12459f6d197-rbi-governor-sanjay-malhotra-projected-a-higher-gdp-growth-for-the-year-during-the-mpc-announcements-044622135-16x9.jpg",
+        "why": "Up from 7.1% in October, after July–September GDP grew 7.9%; risks described as evenly balanced."
+      },
+      {
+        "title": "Services PMI rises to 5-month high as export demand recovers",
+        "source": "Deccan Herald",
+        "url": "https://www.deccanherald.com/business/services-pmi-rises-to-5-month-high-as-export-demand-recovers-4241226",
+        "why": "Services PMI hit 56 in November and manufacturing a nine-month high, but services hiring stalled."
+      },
+      {
+        "title": "India's Gross GST Collection Rises 27.2% to ₹2.16 Lakh Crore in November",
+        "source": "Moneylife",
+        "url": "https://www.moneylife.in/article/indias-gross-gst-collection-rises-272-percentage-to-216-lakh-crore-in-november-refunds-more-than-double/82327.html",
+        "why": "Import GST rose 40.7%; refunds more than doubled, so net collections grew 16.8% to ₹1.78 lakh crore."
       }
     ]
   }
@@ -170,53 +167,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sat 5 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Sun 6 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +341,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Thu 10 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +428,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Blue Monday",
-    "artist": "New Order",
-    "id": "6hHc7Pks7wtBIW8Z6A0iFq",
-    "why": "The 1983 Manchester track that fused synth-pop with club music, a natural next step from this week's Bronski Beat and Daft Punk plays."
+    "title": "Music Sounds Better With You",
+    "artist": "Stardust",
+    "id": "303ccTay2FiDTZ9fZ2AdBt",
+    "why": "Thomas Bangalter's 1998 side project with Alan Braxe and Benjamin Diamond: filtered French house in the same vein as the Daft Punk and Modjo in this week's plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -442,118 +439,118 @@ const MUSIC = {
     "date": "2026-11-30"
   },
   "lately": [
-    "Bronski Beat",
-    "Daft Punk",
-    "a-ha",
-    "M83",
+    "Fleetwood Mac",
     "Phil Collins",
-    "Duran Duran"
+    "Depeche Mode",
+    "Modjo",
+    "Bronski Beat",
+    "Daft Punk"
   ]
 };
 
 const LEARN = {
-  "term": "Living hinges: designing plastic to fold",
-  "body": "A living hinge is a thin web of the same moulded plastic that joins two rigid parts, and it only survives repeated flexing in a few semi-crystalline polymers, chiefly polypropylene (and to a lesser degree polyethylene); in ABS, PC or nylon the same geometry cracks within a few cycles. The web is typically about 0.2 to 0.5 mm thick, with generous radii where it meets the thicker walls, so strain is spread along the hinge instead of concentrating at a sharp corner. Gate position matters as much as geometry: melt must flow across the hinge in one direction, not along it, so the polymer chains line up perpendicular to the fold line, and a weld line in the hinge will fail early. Flexing the hinge a few times straight out of the mould, while it is still warm, further orients the chains and greatly improves its life. The popular claim that a living hinge lasts 'forever' is overstated: well-designed PP hinges reach very high cycle counts, but thickness errors, poor gating, UV exposure or cold temperatures shorten that dramatically.",
+  "term": "Surface degree and control-point economy",
+  "body": "A NURBS or Bézier surface is defined by its degree and its control points (CVs), and Class-A modellers try to describe each patch with the lowest point count that can hold the shape, often as a single-span Bézier of degree 5 to 7 rather than a dense multi-span surface. Every extra CV is another place for the highlight to wobble: two neighbouring points nudged slightly out of line produce a ripple that zebra stripes and reflection lines expose instantly, even when the surface looks fine in shaded view. Degree sets how smooth things can be inside the patch: a degree-3 B-spline with simple knots is only curvature-continuous (C2) across its internal knots, so higher-degree, single-span patches give cleaner, more controllable curvature. The control net should also flow with the form, with CV rows roughly following the main feature lines and evenly spaced, because a skewed or crowded net produces uneven parameterisation and lumpy blends. The popular idea that more control points means more control is overstated: past the minimum needed, extra CVs mostly add noise and make the surface harder to keep fair.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "PP",
-        "note": "Semi-crystalline; ABS or PC will crack"
+        "label": "Degree",
+        "note": "Single span, degree 5–7 for Class-A"
       },
       {
-        "label": "Thin web",
-        "note": "About 0.2–0.5 mm, with radiused shoulders"
-      },
-      {
-        "label": "Flow across",
-        "note": "Gate so melt crosses the fold line",
+        "label": "Few CVs",
+        "note": "Minimum points that can hold the shape",
         "hl": true
       },
       {
-        "label": "Flex warm",
-        "note": "Bend right after moulding to orient chains"
+        "label": "Net flow",
+        "note": "CV rows follow feature lines, evenly spaced"
+      },
+      {
+        "label": "Zebra",
+        "note": "Check stripes for ripples and kinks"
       }
     ],
-    "caption": "Geometry, material and flow decide hinge life."
+    "caption": "Fewer, well-placed CVs give calmer highlights."
   },
   "source": {
-    "name": "Wikipedia: Living hinge",
-    "url": "https://en.wikipedia.org/wiki/Living_hinge"
+    "name": "Wikipedia: Non-uniform rational B-spline",
+    "url": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline"
   },
   "past": [
+    "Living hinges: designing plastic to fold",
     "Rolling-ball fillets vs curvature-continuous blends",
     "MAYA: Most Advanced Yet Acceptable",
     "Power vs precision grip (Napier)",
-    "Developable surfaces and single curvature",
-    "Dash-to-axle ratio and stance"
+    "Developable surfaces and single curvature"
   ]
 };
 
 const DESIGN = {
-  "name": "Braun Sixtant SM 31 shaver",
-  "designer": "Hans Gugelot and Gerd Alfred Müller",
-  "year": "1962",
-  "why": "It paired a matte black, textured body with a bright, finely perforated metal shaving foil, so the colour and finish alone tell you which end does the work and where to hold it. The plain, slightly tapered block fits the hand without fuss, and it set the visual language for Braun shavers for decades.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Braun_Sixtant.jpg?width=1200",
+  "name": "Teenage Engineering OP-1 synthesizer",
+  "designer": "Teenage Engineering (Jesper Kouthoofd)",
+  "year": "2011",
+  "why": "It packs a synth, sampler and four-track tape recorder into a thin aluminium slab, with four colour-coded encoders that map directly to matching colours on the screen, so the interface explains itself. The playful graphics and toy-like keys hide a dense, carefully machined instrument, and its language shaped a decade of portable music hardware.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Teenage_Engineering_OP-1_%26_Casio_SK-1.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Braun_Sixtant.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1_%26_Casio_SK-1.jpg"
   }
 };
 
 const FUNDING = {
-  "summary": "$190.18M across 15 Indian startup deals, 23–28 Nov, down over 34% from $290M the week before.",
+  "summary": "About $219 Mn raised by Indian startups, 30 Nov–4 Dec, up 49% from $147 Mn the week before.",
   "rounds": [
     {
-      "company": "Bloom",
-      "amount": "$75 million",
-      "stage": "",
-      "sector": "Travel and hospitality"
-    },
-    {
-      "company": "Finnable",
-      "amount": "Rs 405 crore",
-      "stage": "Series C",
-      "sector": "Lending"
-    },
-    {
-      "company": "Ionic Wealth",
-      "amount": "Rs 177 crore",
-      "stage": "",
-      "sector": "Wealth-tech"
-    },
-    {
-      "company": "Green Aero",
-      "amount": "$14 million",
+      "company": "Astrobase",
+      "amount": "$75 Mn",
       "stage": "Series A",
-      "sector": "Aerospace"
+      "sector": "Advanced hardware & technology"
     },
     {
-      "company": "Vegapay",
-      "amount": "$10 million",
+      "company": "FarMart",
+      "amount": "$35 Mn",
+      "stage": "Series C",
+      "sector": "Agritech"
+    },
+    {
+      "company": "Soket AI",
+      "amount": "$23 Mn",
+      "stage": "Seed",
+      "sector": "AI"
+    },
+    {
+      "company": "Ixana",
+      "amount": "$16 Mn",
+      "stage": "",
+      "sector": "Advanced hardware & technology"
+    },
+    {
+      "company": "Ambak",
+      "amount": "$15 Mn",
       "stage": "Series A",
       "sector": "Fintech"
     },
     {
-      "company": "GIVA",
-      "amount": "Rs 90 crore",
-      "stage": "Debt",
-      "sector": "Jewellery"
+      "company": "Ripik.ai",
+      "amount": "$14 Mn",
+      "stage": "Series B",
+      "sector": "AI"
     }
   ],
   "source": {
-    "name": "Entrackr weekly funding report",
-    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-nov-23-nov-28-12848137"
+    "name": "Inc42 weekly funding report",
+    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week"
   }
 };
 
 const LAUNCHES = {
   "items": [
     {
-      "model": "Mahindra XEV 9e (new variant)",
+      "model": "Mahindra XEV 9e Stiluxe",
       "when": "8 Dec 2026",
-      "price": "TBA"
+      "price": "Above ₹29.35 lakh (est.)"
     },
     {
       "model": "Volkswagen Virtus facelift",
@@ -576,4 +573,3 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
-

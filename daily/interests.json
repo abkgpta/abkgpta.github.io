@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "note": "Topics that drive the daily news. 'stated' came from Abhik directly; 'inferred' were picked up from his notes and chats and can be removed anytime.",
   "interests": [
     {
@@ -45,10 +45,10 @@
       "why": "portfolio: EEG/fNIRS athlete project, Dash MP3 player for runners, recent cortX coach app work"
     },
     {
-      "topic": "3D and CAD tools for designers",
+      "topic": "3D, CAD and 3D printing for designers",
       "source": "inferred",
-      "weight": 0.5,
-      "why": "CAD and render sprint for portfolio projects, Blender render work, 3D logo in Plasticity"
+      "weight": 0.55,
+      "why": "CAD and render sprint for portfolio projects, Blender renders, 3D logo in Plasticity, and a snap-fit phone case to 3D print in PLA"
     },
     {
       "topic": "Industrial design studios and hiring",
