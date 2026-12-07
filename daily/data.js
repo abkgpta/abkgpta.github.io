@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "6 Dec 2026, 7:03 AM IST";
+const UPDATED = "7 Dec 2026, 7:08 AM IST";
 
 const QUOTE = {
-  "text": "The life of a designer is a life of fight: fight against the ugliness.",
-  "author": "Massimo Vignelli"
+  "text": "Plan to throw one away; you will, anyhow.",
+  "author": "Fred Brooks"
 };
 
 const NOW = [
@@ -37,54 +37,28 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Deep tech",
-    "stories": [
-      {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities 'aren't an immediate threat'",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2268988414.jpg",
-        "why": "Both labs separately found weaknesses in the maths behind internet encryption; they're withholding methods and backing post-quantum migration."
-      },
-      {
-        "title": "VTT launches €500 million Kvanttinova chip and quantum hub in Espoo",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/vtt-launches-e500-million-541-4-million-usd-kvanttinova-chip-and-quantum-hub-in-espoo-alongside-finnish-eu-semiconductor-push/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-67.png",
-        "why": "A 5,000 m² cleanroom for semiconductors, photonics and quantum, due 2029, with EU Chips Act money."
-      },
-      {
-        "title": "Astrobase Space Technologies raises $75M in Series A led by Peak XV",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
-        "img": "https://images.yourstory.com/cs/2/1a70b4f0170611edbdd8b5d28d859895/Image7jvo-1785407080517.jpg",
-        "why": "Bengaluru reusable-rocket startup will fund EVEREST engine hot-fires, its first flight vehicle and a test facility."
-      }
-    ]
-  },
-  {
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/italjet-scooters-india-launch-price-rs-5-99-lakh-onwards-12562828.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/italjet-dragster-scooters-launched-in-india.jpg",
-        "why": "Dragster 300, 459 and 700 at India Bike Week; Motohaus will assemble CKD kits, deliveries from Q2 2027."
+        "title": "Honda pips Hero for top spot in November 2026 ICE two-wheeler sales",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/industry/honda-pips-hero-for-top-spot-in-november-2026-ice-two-wheeler-sales-441474",
+        "img": "https://asset.autocarindia.com/static/news/images/20261202_071133_b9470eb9.jpeg",
+        "why": "Honda sold 530,197 units to Hero's 529,066; all six big brands fell month-on-month as festive demand faded."
       },
       {
-        "title": "Kawasaki KLE500 S Launch Price Rs 6.70 Lakh – 52 PS, LCD Display",
+        "title": "Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/kawasaki-kle500-s-launch-price-rs-6-70-lakh-52-ps-lcd-display-12562728.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-Kawasaki-KLE500-S-Launch-price-india-7.jpg",
-        "why": "451cc twin dual-sport with a 21-inch front wheel and USD fork, priced Rs 1.8 lakh above the Himalayan 750."
+        "url": "https://www.rushlane.com/honda-adv160-arrives-at-dealer-showroom-deliveries-to-start-soon-12562878.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-adv160-scooter-dealer-showroom-first-delivery.jpg",
+        "why": "Marketed as India's first E85 flex-fuel scooter, launched at Rs 1.70 lakh in August; handover date still unannounced."
       },
       {
-        "title": "The 2026 MotoGP falls list: Who crashed the most?",
-        "source": "Crash.net",
-        "url": "https://www.crash.net/motogp/news/1111949/1/2026-motogp-falls-list-who-crashed-most",
-        "img": "https://www.crash.net/sites/default/files/2026-12/gng_1350154_hires_1600x900.jpg",
-        "why": "Alex Marquez topped it with 24 falls; Acosta and Miller had 20 each, Quartararo just 5."
+        "title": "Indian Motorcycle boosts PowerPlus engine for 2027, adds new 12.3-inch touchscreen",
+        "source": "Visordown",
+        "url": "https://visordown.com/news/indian-motorcycle-boosts-powerplus-engine-2027-adds-new-123-inch-touchscreen",
+        "img": "https://www.visordown.com/sites/default/files/2026-12/imc_my27_heavyweight_family_0042.jpg",
+        "why": "PowerPlus 112 now makes 131bhp using King of the Baggers intake work; all production moves to Spirit Lake, Iowa."
       }
     ]
   },
@@ -92,25 +66,51 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Honda India developing new 1.5 flex fuel hybrid for upcoming midsize SUV",
+        "title": "SCOOP! Honda Avancier India-bound in 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/honda-india-developing-new-15-litre-flex-fuel-hybrid-for-upcoming-midsize-suv-441515",
-        "img": "https://asset.autocarindia.com/static/news/images/20261204_134111_db0d433a.jpeg",
-        "why": "An in-house 1.5-litre flex-fuel engine for an over-4m SUV due from 2028, on a platform that can also take CNG or EV."
+        "url": "https://www.autocarindia.com/car-news/scoop-honda-avancier-india-bound-in-2027-441510",
+        "img": "https://asset.autocarindia.com/static/news/images/20261204_112900_29dd10fa.jpg",
+        "why": "Three-row SUV expected as a limited full import, priced above the ZR-V; local Honda models not due until 2028."
       },
       {
-        "title": "BMW iX3 LWB previewed ahead of Auto Expo debut",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/bmw-ix3-lwb-previewed-ahead-of-auto-expo-debut-441509",
-        "img": "https://asset.autocarindia.com/static/news/images/20261204_123623_298806b6.jpg",
-        "why": "BMW's first Neue Klasse model for India will be long-wheelbase only and built in Chennai."
+        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg",
+        "why": "Motional launched driverless rides on Uber in Las Vegas after rebuilding its system around an AI-first approach."
       },
       {
-        "title": "Mahindra XEV 9e Stiluxe teased before December 8 launch",
+        "title": "November 2026 car sales: PV sales grow 10.5 percent YoY",
         "source": "Autocar India",
-        "url": "https://autocarindia.com/car-news/mahindra-xev-9e-stiluxe-teased-before-december-8-launch-441484",
-        "img": "https://asset.autocarindia.com/static/news/images/20261203_055636_9eeb7f73.png",
-        "why": "Second special edition after the Cineluxe: tan cabin, powered Boss mode and a music-synced roof light."
+        "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
+        "img": "https://asset.autocarindia.com/static/news/images/20261201_134847_66bc1058.jpg",
+        "why": "Wholesales topped 4.6 lakh; Tata's EV sales doubled to 15,892 and MG was the only brand up month-on-month."
+      }
+    ]
+  },
+  {
+    "topic": "Deep tech",
+    "stories": [
+      {
+        "title": "UK Government Awards Over £140 Million Across 11 Quantum Computing Firms Under ProQure Phase 1",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-81.png",
+        "why": "Funds prototypes across five qubit types; Phase 2 offers up to £75 million per company."
+      },
+      {
+        "title": "Infleqtion Wins £14 Million UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
+        "source": "Quantum Computing Report",
+        "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
+        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-96.png",
+        "why": "Scales its 100-qubit NQCC system tenfold, using two atom species to speed readout and error correction."
+      },
+      {
+        "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
+        "why": "A 43-person public benefit corporation aiming to speed up science, led by Radical Ventures and Khosla."
       }
     ]
   },
@@ -118,24 +118,24 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "From Astrobase To Secret Alchemist — Indian Startups Raised About $219 Mn This Week",
+        "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week",
-        "img": "https://asset.inc42.com/2026/12/Funding-Galore_Dec-04-Soc-100.jpg",
-        "why": "Up 49% from $147 Mn the week before; Astrobase's $75 Mn Series A was the biggest round."
+        "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10",
+        "img": "https://asset.inc42.com/2026/06/Fibe-ftr-ipo.jpg",
+        "why": "Up to ₹750 Cr fresh issue; H1 FY27 profit rose 78.5% to ₹224.6 Cr, listing expected December 17."
       },
       {
-        "title": "Burn, Bust & Broken Bets: India's Startup Shutdowns In 2026",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/burn-bust-broken-bets-indias-startup-shutdowns-in-2026/",
-        "img": "https://asset.inc42.com/2026/12/YIR-Startup-Shutdown-2026_Social.jpg",
-        "why": "16 startups shut this year, including Rocket and Satvacart; Swiggy and Pocket FM also closed verticals."
+        "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+        "why": "Bengaluru AI-inference infrastructure startup's valuation rises 2.6X from its Series B."
       },
       {
-        "title": "Nvidia-Backed Baseten Raises $3 Billion to Help Firms Run AI",
-        "source": "Bloomberg",
-        "url": "https://news.bloombergtax.com/payroll/nvidia-backed-baseten-raises-3-billion-to-help-firms-run-ai",
-        "why": "Two tranches at $26B and $30B valuations, co-led by Sands Capital and Altimeter, about double its last mark."
+        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
+        "why": "The Devin maker raised over $3 billion; run-rate revenue grew from about $900 million to over $1.4 billion."
       }
     ]
   },
@@ -143,23 +143,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "RBI MPC: Gov Malhotra raises GDP growth projection to 7.5% this year",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/india/story/rbi-mpc-gov-malhotra-raises-gdp-growth-projection-to-7-5-percent-this-year-571189-2026-12-04",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b12459f6d197-rbi-governor-sanjay-malhotra-projected-a-higher-gdp-growth-for-the-year-during-the-mpc-announcements-044622135-16x9.jpg",
-        "why": "Up from 7.1% in October, after July–September GDP grew 7.9%; risks described as evenly balanced."
+        "title": "InCred's H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%E2%82%B9320-cr-eyes-secured-lending-expansion",
+        "img": "https://asset.inc42.com/2026/12/soc-1-1.jpg",
+        "why": "Results land ahead of its ₹1,494 Cr IPO, open December 9–11 at ₹123–130 a share."
       },
       {
-        "title": "Services PMI rises to 5-month high as export demand recovers",
-        "source": "Deccan Herald",
-        "url": "https://www.deccanherald.com/business/services-pmi-rises-to-5-month-high-as-export-demand-recovers-4241226",
-        "why": "Services PMI hit 56 in November and manufacturing a nine-month high, but services hiring stalled."
+        "title": "OYO parent PRISM fast-tracks IPO, to file RHP next week",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/06/03/prism-2026-06-03-12-23-40.png",
+        "why": "Fresh issue likely trimmed to about Rs 3,350 crore, half the June plan; FY26 profit was Rs 994 crore."
       },
       {
-        "title": "India's Gross GST Collection Rises 27.2% to ₹2.16 Lakh Crore in November",
-        "source": "Moneylife",
-        "url": "https://www.moneylife.in/article/indias-gross-gst-collection-rises-272-percentage-to-216-lakh-crore-in-november-refunds-more-than-double/82327.html",
-        "why": "Import GST rose 40.7%; refunds more than doubled, so net collections grew 16.8% to ₹1.78 lakh crore."
+        "title": "Walmart to buy back Flipkart employees' shares under ESOP liquidity programme",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/04/flipkart-esop-2026-12-04-09-48-19.png",
+        "why": "Staff can sell up to about 14% of vested shares, planned as annual, as Flipkart moves toward an IPO."
       }
     ]
   }
@@ -167,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sun 6 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Mon 7 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -386,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Fri 11 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -428,74 +430,70 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Music Sounds Better With You",
-    "artist": "Stardust",
-    "id": "303ccTay2FiDTZ9fZ2AdBt",
-    "why": "Thomas Bangalter's 1998 side project with Alan Braxe and Benjamin Diamond: filtered French house in the same vein as the Daft Punk and Modjo in this week's plays."
+    "title": "Sunsleeper",
+    "artist": "Barry Can't Swim",
+    "id": "35lxsi9U65JKT03Voj2Dl5",
+    "why": "From the Scottish producer's debut album When Will We Land?: warm, piano-led house in the melodic lane of Overmono and Bicep."
   },
   "playlist": {
-    "name": "Weekly Discovery Mix",
-    "url": "https://open.spotify.com/playlist/22x2MMJpxobbJRbLDY42ar",
-    "date": "2026-11-30"
+    "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
+    "url": "https://open.spotify.com/playlist/3WE0sxCqmsfKL3UIVrB7Pd",
+    "date": "2026-12-07"
   },
   "lately": [
-    "Fleetwood Mac",
-    "Phil Collins",
-    "Depeche Mode",
-    "Modjo",
-    "Bronski Beat",
-    "Daft Punk"
+    "Fred again..",
+    "KETTAMA",
+    "Overmono",
+    "Ian Asher",
+    "Nathan Micay",
+    "Armand Van Helden"
   ]
 };
 
 const LEARN = {
-  "term": "Surface degree and control-point economy",
-  "body": "A NURBS or Bézier surface is defined by its degree and its control points (CVs), and Class-A modellers try to describe each patch with the lowest point count that can hold the shape, often as a single-span Bézier of degree 5 to 7 rather than a dense multi-span surface. Every extra CV is another place for the highlight to wobble: two neighbouring points nudged slightly out of line produce a ripple that zebra stripes and reflection lines expose instantly, even when the surface looks fine in shaded view. Degree sets how smooth things can be inside the patch: a degree-3 B-spline with simple knots is only curvature-continuous (C2) across its internal knots, so higher-degree, single-span patches give cleaner, more controllable curvature. The control net should also flow with the form, with CV rows roughly following the main feature lines and evenly spaced, because a skewed or crowded net produces uneven parameterisation and lumpy blends. The popular idea that more control points means more control is overstated: past the minimum needed, extra CVs mostly add noise and make the surface harder to keep fair.",
+  "term": "Feedforward and feedback: the Interaction Frogger",
+  "body": "Wensveen, Djajadiningrat and Overbeeke's Interaction Frogger framework (2004) splits the information a product gives into what comes before an action (feedforward) and what comes after it (feedback). Each can be inherent, arising directly from the physical action itself (a key's travel, a detent's click, a dial's resistance), augmented, added from elsewhere (an LED, a beep, a screen message), or functional, the actual result of the function. The framework judges how tightly action and information are coupled across six aspects: time, location, direction, dynamics, modality and expression; a knob whose indicator moves where, when and as fast as your hand turns it is strongly coupled. Strong inherent coupling lets people learn a device by handling it, which is why good hardware feels self-explanatory before you read anything. The popular idea that a light or a screen can fix any unclear control is overstated: augmented feedback is weakly coupled by nature, so it patches a confusing interaction rather than making it intuitive.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Degree",
-        "note": "Single span, degree 5–7 for Class-A"
+        "label": "Before",
+        "note": "Feedforward: what will this action do?"
       },
       {
-        "label": "Few CVs",
-        "note": "Minimum points that can hold the shape",
+        "label": "Action",
+        "note": "Inherent: travel, detent, resistance",
         "hl": true
       },
       {
-        "label": "Net flow",
-        "note": "CV rows follow feature lines, evenly spaced"
+        "label": "Result",
+        "note": "Functional: the outcome itself"
       },
       {
-        "label": "Zebra",
-        "note": "Check stripes for ripples and kinks"
+        "label": "Augmented",
+        "note": "Added cues: light, beep, screen text"
       }
     ],
-    "caption": "Fewer, well-placed CVs give calmer highlights."
-  },
-  "source": {
-    "name": "Wikipedia: Non-uniform rational B-spline",
-    "url": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline"
+    "caption": "Couple action and response in time, place and direction."
   },
   "past": [
+    "Surface degree and control-point economy",
     "Living hinges: designing plastic to fold",
     "Rolling-ball fillets vs curvature-continuous blends",
     "MAYA: Most Advanced Yet Acceptable",
-    "Power vs precision grip (Napier)",
-    "Developable surfaces and single curvature"
+    "Power vs precision grip (Napier)"
   ]
 };
 
 const DESIGN = {
-  "name": "Teenage Engineering OP-1 synthesizer",
-  "designer": "Teenage Engineering (Jesper Kouthoofd)",
-  "year": "2011",
-  "why": "It packs a synth, sampler and four-track tape recorder into a thin aluminium slab, with four colour-coded encoders that map directly to matching colours on the screen, so the interface explains itself. The playful graphics and toy-like keys hide a dense, carefully machined instrument, and its language shaped a decade of portable music hardware.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Teenage_Engineering_OP-1_%26_Casio_SK-1.jpg?width=1200",
+  "name": "Olivetti Divisumma 18 calculator",
+  "designer": "Mario Bellini (Olivetti)",
+  "year": "1973",
+  "why": "Bellini wrapped the printing calculator in a continuous, soft rubber skin with nipple-like keys that rise out of the same surface, so the whole object reads as one tactile body rather than a box with buttons. It shows how a single material decision can set both the form and the feel of an interface, and it made office electronics feel personal and touchable.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Divisumma_18_calculator,_designed_by_Mario_Bellini_%26_A._De_Gregori,_Olivetti_%26_Co.,_Milan,_1973,_plastic_case_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09676.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Teenage_Engineering_OP-1_%26_Casio_SK-1.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Divisumma_18_calculator,_designed_by_Mario_Bellini_%26_A._De_Gregori,_Olivetti_%26_Co.,_Milan,_1973,_plastic_case_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09676.jpg"
   }
 };
 
@@ -573,3 +571,4 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
+
