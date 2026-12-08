@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "7 Dec 2026, 7:08 AM IST";
+const UPDATED = "8 Dec 2026, 6:58 AM IST";
 
 const QUOTE = {
-  "text": "Plan to throw one away; you will, anyhow.",
-  "author": "Fred Brooks"
+  "text": "A house is a machine for living in.",
+  "author": "Le Corbusier"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Honda pips Hero for top spot in November 2026 ICE two-wheeler sales",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/honda-pips-hero-for-top-spot-in-november-2026-ice-two-wheeler-sales-441474",
-        "img": "https://asset.autocarindia.com/static/news/images/20261202_071133_b9470eb9.jpeg",
-        "why": "Honda sold 530,197 units to Hero's 529,066; all six big brands fell month-on-month as festive demand faded."
-      },
-      {
-        "title": "Honda ADV160 Arrives At Dealer Showroom – Deliveries To Start Soon",
+        "title": "Italjet Scooters India Launch Price Rs 5.99 Lakh Onwards",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/honda-adv160-arrives-at-dealer-showroom-deliveries-to-start-soon-12562878.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-adv160-scooter-dealer-showroom-first-delivery.jpg",
-        "why": "Marketed as India's first E85 flex-fuel scooter, launched at Rs 1.70 lakh in August; handover date still unannounced."
+        "url": "https://www.rushlane.com/italjet-scooters-india-launch-price-rs-5-99-lakh-onwards-12562828.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/italjet-dragster-scooters-launched-in-india.jpg",
+        "why": "Dragster 300, 459 and 700 to be assembled locally by Motohaus from CKD kits; deliveries expected Q2 2027."
       },
       {
-        "title": "Indian Motorcycle boosts PowerPlus engine for 2027, adds new 12.3-inch touchscreen",
-        "source": "Visordown",
-        "url": "https://visordown.com/news/indian-motorcycle-boosts-powerplus-engine-2027-adds-new-123-inch-touchscreen",
-        "img": "https://www.visordown.com/sites/default/files/2026-12/imc_my27_heavyweight_family_0042.jpg",
-        "why": "PowerPlus 112 now makes 131bhp using King of the Baggers intake work; all production moves to Spirit Lake, Iowa."
+        "title": "2027 Bajaj Pulsar NS125 UG TFT Reach Dealers – Launch Soon",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/2027-bajaj-pulsar-ns125-ug-tft-reach-dealers-launch-soon-12562990.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-bajaj-pulsar-ns125-ug-tft-reach-dealers.jpg",
+        "why": "A TFT dash with Google Maps mirroring and a lap timer reaches the 125cc class; prices not yet announced."
+      },
+      {
+        "title": "MotoGP hopeful in \"advanced discussions\" with Trackhouse amid Ducati dilemma",
+        "source": "Crash.net",
+        "url": "https://crash.net/motogp/news/1112102/1/motogp-hopeful-advanced-discussions-trackhouse-amid-ducati-dilemma",
+        "img": "https://www.crash.net/sites/default/files/2026-12/gng_1368685_hires.jpg",
+        "why": "Marc Marquez's retirement leaves a Ducati seat open for 2027, setting off a rider reshuffle."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "SCOOP! Honda Avancier India-bound in 2027",
+        "title": "Honda India developing new 1.5-litre flex fuel hybrid for upcoming midsize SUV",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/scoop-honda-avancier-india-bound-in-2027-441510",
-        "img": "https://asset.autocarindia.com/static/news/images/20261204_112900_29dd10fa.jpg",
-        "why": "Three-row SUV expected as a limited full import, priced above the ZR-V; local Honda models not due until 2028."
+        "url": "https://www.autocarindia.com/car-news/honda-india-developing-new-15-litre-flex-fuel-hybrid-for-upcoming-midsize-suv-441515",
+        "img": "https://asset.autocarindia.com/static/news/images/20261204_134111_db0d433a.jpeg",
+        "why": "In-house AP2i engine on a platform built for hybrid and possibly CNG; part of Project Reignite, from 2028."
       },
       {
-        "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai's role in scaling robotaxis",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/laura-major-motional.jpg",
-        "why": "Motional launched driverless rides on Uber in Las Vegas after rebuilding its system around an AI-first approach."
+        "title": "BMW iX3 LWB previewed ahead of Auto Expo debut",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/bmw-ix3-lwb-previewed-ahead-of-auto-expo-debut-441509",
+        "img": "https://asset.autocarindia.com/static/news/images/20261204_123623_298806b6.jpg",
+        "why": "First Neue Klasse model for India, built in Chennai with a 108mm longer wheelbase and dual motors."
       },
       {
-        "title": "November 2026 car sales: PV sales grow 10.5 percent YoY",
+        "title": "JSW Combat PHEV SUV launched at Rs 40.99 lakh",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/november-2026-car-sales-pv-sales-grow-105-percent-yoy-441469",
-        "img": "https://asset.autocarindia.com/static/news/images/20261201_134847_66bc1058.jpg",
-        "why": "Wholesales topped 4.6 lakh; Tata's EV sales doubled to 15,892 and MG was the only brand up month-on-month."
+        "url": "https://www.autocarindia.com/car-news/jsw-combat-launched-at-rs-4099-lakh-441491",
+        "img": "https://asset.autocarindia.com/static/news/images/20261203_155136_d3ca389b.jpg",
+        "why": "Jetour T2-based plug-in hybrid makes 359hp with 89km electric range; deliveries from mid-January."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "UK Government Awards Over £140 Million Across 11 Quantum Computing Firms Under ProQure Phase 1",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/uk-government-awards-over-140-million-181-8-million-usd-across-11-quantum-computing-firms-under-proqure-phase-1/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-81.png",
-        "why": "Funds prototypes across five qubit types; Phase 2 offers up to £75 million per company."
+        "title": "Quantum Motion Wins £14 Million UK Contract for Silicon Quantum Computer",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/07/quantum-motion-14-million-uk-contract-silicon-quantum-computer",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_13-44.png",
+        "why": "Its second silicon spin system for the UK's NQCC, betting on standard CMOS chipmaking to scale qubits."
       },
       {
-        "title": "Infleqtion Wins £14 Million UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
-        "source": "Quantum Computing Report",
-        "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/",
-        "img": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-96.png",
-        "why": "Scales its 100-qubit NQCC system tenfold, using two atom species to speed readout and error correction."
+        "title": "Quandela Announces $140 Million Funding Round",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/01/quandela-announced-140-million-funding-round/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-12.12.27-PM.png",
+        "why": "Photonic quantum maker targets error-corrected prototypes by 2028 and runs a 1,000 m² factory near Paris."
       },
       {
-        "title": "Jeff Dean's new startup Discovery Loop raises whopping $1.2B seed",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg",
-        "why": "A 43-person public benefit corporation aiming to speed up science, led by Radical Ventures and Khosla."
+        "title": "Cenotian raises $48M to make industrial robotics a new asset class and power the West's industrial automation ambitions",
+        "source": "Tech.eu",
+        "url": "https://tech.eu/2026/12/01/cenotian-raises-48m-to-make-industrial-robotics-a-new-asset-class-and-power-the-west-s-industrial-automation-ambitions/",
+        "img": "https://cdn.tech.eu/uploads/2026/11/untitled-design-51-485.png",
+        "why": "Equity-and-debt pre-seed led by Plural; China installed 290,000 industrial robots in 2024 vs the EU's 86,000."
       }
     ]
   },
@@ -118,24 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Fibe Joins Year-End IPO Rush, Issue To Open On December 10",
+        "title": "Fibe Sets ₹170–₹179 IPO Price Band, Eyes ₹6,800 Cr Valuation",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/lending-tech-startup-fibes-ipo-to-open-on-december-10",
-        "img": "https://asset.inc42.com/2026/06/Fibe-ftr-ipo.jpg",
-        "why": "Up to ₹750 Cr fresh issue; H1 FY27 profit rose 78.5% to ₹224.6 Cr, listing expected December 17."
+        "url": "https://inc42.com/buzz/fibe-sets-%e2%82%b9170-%e2%82%b9179-ipo-price-band-eyes-%e2%82%b96800-cr-valuation/",
+        "img": "https://asset.inc42.com/2026/06/Fibe-IPO-social.jpg",
+        "why": "₹1,418.4 Cr IPO; ₹562.6 Cr of fresh proceeds goes into its NBFC arm, EarlySalary Services."
       },
       {
-        "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
-        "why": "Bengaluru AI-inference infrastructure startup's valuation rises 2.6X from its Series B."
+        "title": "Trackk Bags $8 Mn From Z47, Samay Raina, Others To Tap Gen Z Investors",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/invest-tech-trackk-raises-8-mn-to-fuel-expansion/",
+        "img": "https://asset.inc42.com/2026/12/Trackk-soc.png",
+        "why": "Series A led by Z47 with Lightspeed; first-time investors make up 75–80% of its new users."
       },
       {
-        "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+        "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png",
-        "why": "The Devin maker raised over $3 billion; run-rate revenue grew from about $900 million to over $1.4 billion."
+        "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg",
+        "why": "Editor closes December 11 despite a $2 million run rate within two weeks of launch."
       }
     ]
   },
@@ -143,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "InCred's H1 FY27 Profit Jumps 65% YoY To ₹320 Cr, Eyes Secured Lending Expansion",
+        "title": "OYO Parent PRISM Sets ₹12-13 IPO Price Band, Eyes ₹23,000 Cr Valuation",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/increds-h1-fy27-profit-jumps-65-yoy-to-%E2%82%B9320-cr-eyes-secured-lending-expansion",
-        "img": "https://asset.inc42.com/2026/12/soc-1-1.jpg",
-        "why": "Results land ahead of its ₹1,494 Cr IPO, open December 9–11 at ₹123–130 a share."
+        "url": "https://inc42.com/buzz/oyo-parent-prism-sets-%e2%82%b912-13-ipo-price-band-eyes-%e2%82%b923000-cr-valuation/",
+        "img": "https://asset.inc42.com/2025/09/OYO-FY25-social.jpg",
+        "why": "₹3,350 Cr issue, nearly half the June plan; ₹2,512.5 Cr goes to repaying Singapore-arm borrowings."
       },
       {
-        "title": "OYO parent PRISM fast-tracks IPO, to file RHP next week",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/oyo-parent-prism-fast-tracks-ipo-to-file-rhp-next-week-12866028",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/06/03/prism-2026-06-03-12-23-40.png",
-        "why": "Fresh issue likely trimmed to about Rs 3,350 crore, half the June plan; FY26 profit was Rs 994 crore."
+        "title": "Atomberg's IPO To Open On December 11, Fresh Issue Cut To ₹425 Cr",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/atombergs-ipo-to-open-on-december-11-fresh-issue-cut-to-%e2%82%b9425-cr/",
+        "img": "https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
+        "why": "The BLDC fan maker trimmed both fresh issue and OFS; bidding closes December 15."
       },
       {
-        "title": "Walmart to buy back Flipkart employees' shares under ESOP liquidity programme",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/snippets/walmart-to-buy-back-flipkart-employees-shares-under-esop-liquidity-programme-12864752",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/04/flipkart-esop-2026-12-04-09-48-19.png",
-        "why": "Staff can sell up to about 14% of vested shares, planned as annual, as Flipkart moves toward an IPO."
+        "title": "FirstCry Subsidiary Swara Baby Cuts IPO Size To ₹632 Cr After Undersubscription",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/firstcry-subsidiary-swara-baby-cuts-ipo-size-to-%e2%82%b9632-cr-after-undersubscription/",
+        "img": "https://asset.inc42.com/2026/10/soc-firstcry.jpg",
+        "why": "Issue closed at 0.66X, cut 21% from ₹800 Cr: a sign of uneven appetite in the year-end IPO rush."
       }
     ]
   }
@@ -169,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Mon 7 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Tue 8 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sat 12 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -430,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Sunsleeper",
-    "artist": "Barry Can't Swim",
-    "id": "35lxsi9U65JKT03Voj2Dl5",
-    "why": "From the Scottish producer's debut album When Will We Land?: warm, piano-led house in the melodic lane of Overmono and Bicep."
+    "title": "A Moment Apart",
+    "artist": "ODESZA",
+    "id": "59wlTaYOL5tDUgXnbBQ3my",
+    "why": "Title track of the Seattle duo's 2017 album: slow-building, cinematic electronica that bridges film scores and melodic house."
   },
   "playlist": {
     "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
@@ -451,49 +452,68 @@ const MUSIC = {
 };
 
 const LEARN = {
-  "term": "Feedforward and feedback: the Interaction Frogger",
-  "body": "Wensveen, Djajadiningrat and Overbeeke's Interaction Frogger framework (2004) splits the information a product gives into what comes before an action (feedforward) and what comes after it (feedback). Each can be inherent, arising directly from the physical action itself (a key's travel, a detent's click, a dial's resistance), augmented, added from elsewhere (an LED, a beep, a screen message), or functional, the actual result of the function. The framework judges how tightly action and information are coupled across six aspects: time, location, direction, dynamics, modality and expression; a knob whose indicator moves where, when and as fast as your hand turns it is strongly coupled. Strong inherent coupling lets people learn a device by handling it, which is why good hardware feels self-explanatory before you read anything. The popular idea that a light or a screen can fix any unclear control is overstated: augmented feedback is weakly coupled by nature, so it patches a confusing interaction rather than making it intuitive.",
+  "term": "Itten's seven colour contrasts",
+  "body": "Johannes Itten, who ran the Bauhaus preliminary course, set out seven kinds of colour contrast in The Art of Color (1961): hue, light–dark, cold–warm, complementary, simultaneous, saturation and extension. Each is a separate lever, so a CMF palette can share one hue family yet read as lively through light–dark and saturation contrast alone. Contrast of extension deals with area: Itten borrowed Goethe's light values (yellow 9, orange 8, red and green 6, blue 4, violet 3) and proposed balancing areas inversely, so a small yellow accent can hold its own against a large violet field. For product work this explains why an accent colour on a button or trim strip should cover a small area, and why the same orange looks louder on a large housing than on a swatch. Treat the system with care: it is built on the painter's red–yellow–blue wheel and Itten's own judgements, not on measured perception, so modern CMF specifies and checks colour in CIELAB and under real lighting.",
   "diagram": {
-    "type": "flow",
-    "steps": [
+    "type": "layers",
+    "panels": [
       {
-        "label": "Before",
-        "note": "Feedforward: what will this action do?"
+        "title": "Colour itself",
+        "layers": [
+          {
+            "label": "Hue"
+          },
+          {
+            "label": "Light–dark"
+          },
+          {
+            "label": "Cold–warm"
+          },
+          {
+            "label": "Complementary"
+          }
+        ]
       },
       {
-        "label": "Action",
-        "note": "Inherent: travel, detent, resistance",
-        "hl": true
-      },
-      {
-        "label": "Result",
-        "note": "Functional: the outcome itself"
-      },
-      {
-        "label": "Augmented",
-        "note": "Added cues: light, beep, screen text"
+        "title": "Colour in context",
+        "layers": [
+          {
+            "label": "Simultaneous"
+          },
+          {
+            "label": "Saturation"
+          },
+          {
+            "label": "Extension (area)",
+            "hl": true
+          }
+        ]
       }
     ],
-    "caption": "Couple action and response in time, place and direction."
+    "caption": "Seven separate levers; area balances strength."
+  },
+  "source": {
+    "name": "Wikipedia: Johannes Itten",
+    "url": "https://en.wikipedia.org/wiki/Johannes_Itten"
   },
   "past": [
+    "Feedforward and feedback: the Interaction Frogger",
     "Surface degree and control-point economy",
     "Living hinges: designing plastic to fold",
     "Rolling-ball fillets vs curvature-continuous blends",
-    "MAYA: Most Advanced Yet Acceptable",
-    "Power vs precision grip (Napier)"
+    "MAYA: Most Advanced Yet Acceptable"
   ]
 };
 
 const DESIGN = {
-  "name": "Olivetti Divisumma 18 calculator",
-  "designer": "Mario Bellini (Olivetti)",
-  "year": "1973",
-  "why": "Bellini wrapped the printing calculator in a continuous, soft rubber skin with nipple-like keys that rise out of the same surface, so the whole object reads as one tactile body rather than a box with buttons. It shows how a single material decision can set both the form and the feel of an interface, and it made office electronics feel personal and touchable.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Divisumma_18_calculator,_designed_by_Mario_Bellini_%26_A._De_Gregori,_Olivetti_%26_Co.,_Milan,_1973,_plastic_case_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09676.jpg?width=1200",
+  "name": "Apple iMac G3 (Bondi Blue)",
+  "designer": "Jonathan Ive and Apple's industrial design team",
+  "year": "1998",
+  "why": "Its translucent, tinted polycarbonate shell turned the computer's insides into part of the form, and the integrated handle and single-cable setup made it feel approachable rather than technical. It proved that colour and material, not just specs, could reposition a whole product category.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/IMac_G3_Bondi_Blue,_three-quarters_view.png?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Divisumma_18_calculator,_designed_by_Mario_Bellini_%26_A._De_Gregori,_Olivetti_%26_Co.,_Milan,_1973,_plastic_case_-_Museum_f%C3%BCr_Angewandte_Kunst_K%C3%B6ln_-_Cologne,_Germany_-_DSC09676.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:IMac_G3_Bondi_Blue,_three-quarters_view.png"
   }
 };
 
