@@ -1,6 +1,11 @@
 {
   "recent": [
     {
+      "date": "2026-12-10",
+      "text": "Simple things should be simple, complex things should be possible.",
+      "author": "Alan Kay"
+    },
+    {
       "date": "2026-12-09",
       "text": "Premature optimization is the root of all evil.",
       "author": "Donald Knuth"

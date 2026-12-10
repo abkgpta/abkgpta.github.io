@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "9 Dec 2026, 6:58 AM IST";
+const UPDATED = "10 Dec 2026, 6:57 AM IST";
 
 const QUOTE = {
-  "text": "Premature optimization is the root of all evil.",
-  "author": "Donald Knuth"
+  "text": "Simple things should be simple, complex things should be possible.",
+  "author": "Alan Kay"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "2W Retail Sales Nov 2026 – Hero, Honda, TVS, Bajaj, RE, Suzuki, Yamaha, Ather, Ampere, Ola",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/2w-retail-sales-nov-2026-hero-honda-tvs-bajaj-re-suzuki-yamaha-12562942.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/08/Jupiter-Spectral-Dual-Tone-Top-Variant.jpg",
-        "why": "A record 33.85 lakh two-wheelers retailed in November, up 28% year on year; EVs hit 6.61% share."
+        "title": "Honda QC3 Gets 151 km Range, 3 kWh Fixed Battery, 4 kW Motor",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/honda-qc3-gets-151-km-range-3-kwh-fixed-battery-4-kw-motor-136481",
+        "img": "https://img.autocarpro.in/autocarpro/4a112919-3aa9-4369-8801-ecafbe483a09_Untitled-Design-_3_.png",
+        "why": "About Rs 1.35 lakh, with a fixed 3 kWh pack instead of the Activa e's swappable batteries; 68 km/h top speed."
       },
       {
-        "title": "2027 Triumph Bonneville T100 India Launch Price Rs 9.69 L – Cheaper By Rs 1.16 L",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/2027-triumph-bonneville-t100-india-launch-price-rs-9-69-l-cheaper-by-rs-1-16-l-12563005.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-triumph-bonneville-t100-india-launch.jpg",
-        "why": "Price drops despite new IMU-based cornering ABS and traction control; India-assembled from Thai CKD kits."
+        "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/",
+        "img": "https://cdn-1.motorsport.com/images/amp/0JXR5QOY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
+        "why": "Four RS-GP setups at Valencia; the F-duct is gone as the 850cc engine runs cooler, and diffusers are being trialled."
       },
       {
-        "title": "Four Australians on the 2027 WorldSBK entry lists but only two will be at Phillip Island",
-        "source": "MCNews",
-        "url": "https://www.mcnews.com.au/2027-worldsbk-entry-lists/",
-        "img": "https://www.mcnews.com.au/wp-content/uploads/2026/10/2026-WSBK-WorldSBK-Rnd11-Estoril-Sun-Alex-Lowes-2.jpg",
-        "why": "112 entries from 13 makers; Michelin replaces Pirelli as control tyre and Ducati fields nine Superbikes."
+        "title": "Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/steiner-reveals-tech3-still-needs-a-new-title-sponsor-to-replace-red-bull/10881705/",
+        "img": "https://cdn-1.motorsport.com/images/amp/YBVj7oMY/s6/pol-espargaro-red-bull-ktm-tec.jpg",
+        "why": "Red Bull leaves for 2027 and the KTM satellite team may start the season without a title sponsor."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Mahindra XEV 9e STILUXE Launch Price Rs 22.75 L – Features All 4 Packs",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/mahindra-xev-9e-stiluxe-launch-price-rs-22-75-l-baas-13-55-l-12563039.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-xev-9e-stiluxe-launch-price-1.jpg",
-        "why": "Replaces the XEV 9e range at Rs 22.75–30.45 lakh, with 70 or 79 kWh packs; deliveries from January."
-      },
-      {
-        "title": "Electric Car Sales Nov 2026 – Tata, Mahindra, MG, Kia, VinFast, Maruti, BYD, Hyundai, BMW, Tesla",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/electric-car-sales-nov-2026-tata-mahindra-mg-kia-vinfast-maruti-12563071.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/08/mahindra-xev-9s-baas-launch-price.jpg",
-        "why": "34,746 EVs registered, up 97% year on year; Tata, Mahindra and MG hold 78% of the market."
-      },
-      {
-        "title": "India Two-Wheeler Sales Rise 28% to Record 33.85 Lakh: FADA",
+        "title": "Hyundai Motor Breaks Ground on Telangana R&D Center",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/india-two-wheeler-sales-rise-28-percent-to-record-3385-lakh-fada-136400",
-        "img": "https://img.autocarpro.in/autocarpro/076a29ae-4370-42bb-af4d-3351e28e0f2c_Screenshot-20261207-at-10.03.59AM.png",
-        "why": "Rural retail grew 33.8% vs 20.3% urban; Hero and Honda gained share while Bajaj and Royal Enfield slipped."
+        "url": "https://www.autocarpro.in/news/hyundai-motor-breaks-ground-on-telangana-rd-center-136472",
+        "img": "https://img.autocarpro.in/autocarpro/523127c0-6fa6-4a13-a338-447071b0c372_WhatsApp-Image-20261209-at-17.45.16.jpeg",
+        "why": "A 678-acre proving ground with 14 tracks mimicking potholes and monsoon rain; operations due by late 2028."
+      },
+      {
+        "title": "Exclusive: Tata Motors Plans New Sanand Line, Adds Punch at Ranjangaon, Eyes 2027 Avinya Start at Panapakkam",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/exclusive-tata-motors-weighs-new-line-at-sanand-potentially-taking-annual-capacity-to-nearly-9-lakh-vehicles-136459",
+        "img": "https://img.autocarpro.in/autocarpro/8b3ce4a7-e9a3-45d3-911c-d9fc528933fe_image.png",
+        "why": "A new Sanand line could take capacity to nearly 9 lakh a year; Avinya production likely starts in 2027."
+      },
+      {
+        "title": "Kia Sorento Earns Five-Star Bharat NCAP Rating",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/kia-sorento-earns-five-star-bharat-ncap-rating-136477",
+        "img": "https://img.autocarpro.in/autocarpro/b13f685f-25e9-4a82-8b08-942537a7ab87_Kia-Sorento.png",
+        "why": "Scored 30.29/32 adult and 45/49 child protection; Kia India's third five-star car after the Syros and Seltos."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture",
+        "title": "Indian Central Bank Panel Proposes 2029 Target for Quantum-Safe Finance",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/EeroQ-quantum-forms-and-waves.png",
-        "why": "Maple Lake chip controls 16,000+ electrons and will be fabbed at Sandia on standard CMOS processes."
+        "url": "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Indias-Quantum-Safe-Security-Shift-1.png",
+        "why": "RBI panel wants banks on post-quantum cryptography by 2029; only a third of 80 surveyed had a crypto inventory."
       },
       {
-        "title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+        "title": "Two Atomic Layers Reveal a Hidden State With Potential for Quantum Computing",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_16-06.png",
-        "why": "An AI agent brings up unseen quantum chips to calibrated gates with no human input; wider release early 2027."
+        "url": "https://thequantuminsider.com/2026/12/09/two-atomic-layers-reveal-a-hidden-state-with-potential-for-quantum-computing/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Low-Res_Interlayer-2p-exciton.jpg",
+        "why": "UC Riverside team made a hidden 2p exciton state visible in bilayer MoS2, a possible new way to encode quantum information."
       },
       {
-        "title": "Munich's Olivaw raises b2venture-led seed round to unify robot fleets",
-        "source": "Tech.eu",
-        "url": "https://tech.eu/2026/12/03/munichs-olivaw-raises-b2venture-led-seed-round-to-unify-robot-fleets",
-        "img": "https://cdn.tech.eu/uploads/2026/12/olivaw-featured-992.png",
-        "why": "Vendor-neutral software runs robots from 20+ makers and links them to lifts, doors and alarms."
+        "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+        "img": "https://asset.inc42.com/2026/11/neogeo-funding-social-.jpg",
+        "why": "Bengaluru heat-battery maker stores surplus industrial heat; Transition VC led and it already holds US DOE and NSF grants."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Exclusive: Firstclub Eyes $100 Mn Round, Doubles Valuation To $500 Mn-Plus; Naver To Join",
+        "title": "Ex-Zetwerk Executive's Startup CBCatalyst Acquired By Xometry",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/exclusive-firstclub-eyes-100-mn-round-doubles-valuation-to-500-mn-plus-naver-to-join/",
-        "img": "https://asset.inc42.com/2025/09/firstclub-funding-featured.png",
-        "why": "Premium quick-commerce startup would double its valuation in six months; Naver's first India bet."
+        "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
+        "img": "https://asset.inc42.com/2026/12/cbcatalyst_xometry_soc.png",
+        "why": "US manufacturing marketplace buys a Bengaluru AI startup that matches buyers with custom-parts makers."
       },
       {
-        "title": "ARKLE Energy Nets ₹20 Cr To Expand Battery Production",
+        "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/arkle-energy-nets-%e2%82%b920-cr-to-expand-battery-production/",
-        "img": "https://asset.inc42.com/2026/12/ARKLE-Energy-Founders-SM.png",
-        "why": "Hyderabad vanadium flow battery maker builds 88% in-house and plans to grow capacity from 10 to 100 MWh."
+        "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
+        "img": "https://asset.inc42.com/2026/12/Basil-Founders-SM.png",
+        "why": "Vertex-led Series A for a kids' product brand claiming 5X growth to an ₹80 Cr run-rate; US expansion next."
       },
       {
-        "title": "Mela Ventures Announces First Close Of Fund II At ₹440 Cr",
+        "title": "Ladakh Launches ₹100 Cr Startup Fund To Support Local Entrepreneurship Ecosystem",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/mela-ventures-announces-first-close-of-fund-ii-at-%e2%82%b9440-cr/",
-        "img": "https://asset.inc42.com/2026/12/Mela-Ventures-Team-SM.png",
-        "why": "Deeptech fund targets ₹1,000 Cr to back 16–20 pre-Series A and Series A startups; 90% domestic LPs."
+        "url": "https://inc42.com/buzz/ladakh-launches-%E2%82%B9100-cr-startup-fund-to-support-local-entrepreneurship-ecosystem/",
+        "img": "https://asset.inc42.com/2026/12/download-1-1.jpg",
+        "why": "Up to ₹10 lakh for prototypes and ₹5 lakh seed support; aims for 200+ startups a year, 30% women-led."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Cortex To Invest ₹60,000 Cr To Build AI Data Centres In Maharashtra",
+        "title": "PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/cortex-to-invest-%e2%82%b960000-cr-to-build-ai-data-centres-in-maharashtra/",
-        "img": "https://asset.inc42.com/2026/12/soc-26.jpg",
-        "why": "TCG's data centre arm plans 510 MW+ across Mumbai region and Pune; first phase due September 2028."
+        "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/",
+        "img": "https://asset.inc42.com/2026/09/phonepe-outage-social-.png",
+        "why": "First consolidated profit, versus a ₹1,249.7 Cr loss a year ago; lending revenue grew 142.7%."
       },
       {
-        "title": "Amid Starlink Launch Delay, US Regulator Flags India's Satcom Barriers",
+        "title": "Swiggy Jumps Nearly 10% Amid Instamart's Plans To Exit 10 Cities",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/amid-starlink-launch-delay-us-regulator-flags-indias-satcom-barriers/",
-        "img": "https://asset.inc42.com/2026/12/Satcom-social.png",
-        "why": "FCC draft on satellite reciprocity cites Indian entry barriers; Starlink still awaits approvals and spectrum."
+        "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/",
+        "img": "https://asset.inc42.com/2026/12/swiggy-Bolt-social-1.jpg",
+        "why": "Shares bounced off a 52-week low but remain about 51% below the ₹390 IPO price as Instamart losses grow."
       },
       {
-        "title": "Atomberg Sets ₹120-₹127 IPO Price Band, Eyes $752 Mn Valuation",
+        "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/atomberg-sets-%e2%82%b9120-%e2%82%b9127-ipo-price-band-eyes-752-mn-valuation/",
-        "img": "https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-        "why": "₹1,329 Cr issue for the BLDC fan maker; ₹100 Cr of fresh capital is earmarked for R&D."
+        "url": "https://inc42.com/buzz/incred-raises-%E2%82%B9445-cr-from-anchor-investors-ahead-of-ipo/",
+        "img": "https://asset.inc42.com/2024/12/InCred-IPO-social-.png",
+        "why": "₹1,494 Cr IPO opened 9 December at a roughly $1 Bn valuation; BlackRock took about 12.8% of the anchor book."
       }
     ]
   }
@@ -170,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Wed 9 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Thu 10 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Mon 14 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Archangel",
-    "artist": "Burial",
-    "id": "5kadOt1O3LrIV46dns9v7u",
-    "why": "From the London producer's 2007 album Untrue: pitched vocal fragments over shuffling UK garage, a root of today's UK club sound."
+    "title": "Sister",
+    "artist": "TSHA",
+    "id": "0OQehQY5sa24kxGOOB1Uuu",
+    "why": "Warm, vocal-led UK house from the London producer's Ninja Tune album Capricorn Sun, in the same emotional lane as Fred again.."
   },
   "playlist": {
     "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
@@ -443,58 +443,62 @@ const MUSIC = {
   },
   "lately": [
     "Fred again..",
-    "KETTAMA",
-    "BEAM",
     "Overmono",
-    "BICEP",
-    "Nathan Micay"
+    "Daft Punk",
+    "Lil Yachty",
+    "Joy Orbison",
+    "Caribou"
   ]
 };
 
 const LEARN = {
-  "term": "Design for disassembly",
-  "body": "Design for disassembly (DfD) plans how a product comes apart for repair, upgrade or recycling, not just how it goes together. Its levers are fewer and more uniform fastener types, joints that are visible and reachable, reversible joining (screws, releasable snap-fits) instead of permanent joining (adhesives, ultrasonic welds, overmoulding), and parts made of one material so plastics, metals and electronics can be separated cleanly. A useful measure is disassembly depth: how many parts must come off before you reach the high-value or failure-prone part, such as the battery, display or main board. DfD often pulls against DFMA, because a glued, sealed housing is cheaper, thinner and easier to waterproof than a screwed one; products like the Fairphone and the Framework laptop make the opposite trade, accepting some bulk for user-replaceable modules. Marking plastics with resin codes helps recyclers only if the parts can be split apart economically in the first place.",
+  "term": "The Kano model: must-bes, performance and delight",
+  "body": "Noriaki Kano's 1984 model sorts product attributes by how satisfaction responds to them, not by how important users say they are. Must-be attributes (a phone that holds a call, a lid that seals) cause anger when missing but earn no credit when present; performance attributes (battery life, range) raise satisfaction roughly in proportion to how much you give; attractive attributes, or delighters, are unexpected, so their absence costs nothing while their presence creates outsized satisfaction. Categories are found with a paired questionnaire that asks how users feel if a feature is present and if it is absent, which also exposes indifferent and reverse attributes that some users actively dislike. The model is dynamic: delighters decay into performance and then must-be attributes as competitors copy them, which is why yesterday's surprise becomes today's baseline. It is often overstated as a ranking tool; without the questionnaire it is just guesswork with labels, and the same feature can sit in different categories for different user segments.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Access",
-        "note": "Joints visible and reachable from outside"
+        "label": "Must-be",
+        "note": "Absence angers; presence goes unnoticed"
       },
       {
-        "label": "Release",
-        "note": "Screws or releasable clips, not glue"
+        "label": "Linear",
+        "note": "More performance, more satisfaction"
       },
       {
-        "label": "Separate",
-        "note": "One material per part, no co-moulding"
-      },
-      {
-        "label": "Recover",
-        "note": "Battery and board out in few steps",
+        "label": "Delighter",
+        "note": "Unexpected; big lift, no penalty if absent",
         "hl": true
+      },
+      {
+        "label": "Decay",
+        "note": "Delighters sink to must-bes over time"
       }
     ],
-    "caption": "Plan the way out, not just the way in."
+    "caption": "Satisfaction is asymmetric, and it drifts."
+  },
+  "source": {
+    "name": "Wikipedia: Kano model",
+    "url": "https://en.wikipedia.org/wiki/Kano_model"
   },
   "past": [
+    "Design for disassembly",
     "Itten's seven colour contrasts",
     "Feedforward and feedback: the Interaction Frogger",
     "Surface degree and control-point economy",
-    "Living hinges: designing plastic to fold",
-    "Rolling-ball fillets vs curvature-continuous blends"
+    "Living hinges: designing plastic to fold"
   ]
 };
 
 const DESIGN = {
-  "name": "Apple Macintosh 128K",
-  "designer": "Jerry Manock and Terry Oyama",
-  "year": "1984",
-  "why": "Its compact upright case stacked the screen, floppy drive and logic board into a small desk footprint, and the drive slot under the screen gave the machine an almost friendly face. A recessed handle moulded into the top and a single-piece front made a computer feel like an appliance you could pick up and live with, not equipment to hide.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Macintosh_128k_transparency.png?width=1200",
+  "name": "Flos Arco floor lamp",
+  "designer": "Achille and Pier Giacomo Castiglioni",
+  "year": "1962",
+  "why": "A single stainless-steel arc throws the light about two metres out from a heavy marble counterweight, giving a dining table an overhead pendant without any ceiling fixing. The base is drilled through so a broom handle can be slotted in and two people can carry it, a typical Castiglioni move of solving a real-life problem with one plain detail.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%27_11_-_ITALY_-_Arco_Lamp_-_Lampada_Arco_di_Achille_Castiglioni_e_Pier_Giacomo_-_1962_-_Flos_-_Triennale_Design_Museum_-_Milan_2.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Macintosh_128k_transparency.png"
+    "url": "https://commons.wikimedia.org/wiki/File:%27_11_-_ITALY_-_Arco_Lamp_-_Lampada_Arco_di_Achille_Castiglioni_e_Pier_Giacomo_-_1962_-_Flos_-_Triennale_Design_Museum_-_Milan_2.jpg"
   }
 };
 
@@ -567,4 +571,3 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
-
