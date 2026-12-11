@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "10 Dec 2026, 6:57 AM IST";
+const UPDATED = "11 Dec 2026, 6:59 AM IST";
 
 const QUOTE = {
-  "text": "Simple things should be simple, complex things should be possible.",
-  "author": "Alan Kay"
+  "text": "If you think good design is expensive, you should look at the cost of bad design.",
+  "author": "Ralf Speth"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Honda QC3 Gets 151 km Range, 3 kWh Fixed Battery, 4 kW Motor",
+        "title": "India Two-Wheeler Sales Rise 28% to Record 33.85 Lakh: FADA",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/honda-qc3-gets-151-km-range-3-kwh-fixed-battery-4-kw-motor-136481",
-        "img": "https://img.autocarpro.in/autocarpro/4a112919-3aa9-4369-8801-ecafbe483a09_Untitled-Design-_3_.png",
-        "why": "About Rs 1.35 lakh, with a fixed 3 kWh pack instead of the Activa e's swappable batteries; 68 km/h top speed."
+        "url": "https://autocarpro.in/news/india-two-wheeler-sales-rise-28-percent-to-record-3385-lakh-fada-136400",
+        "img": "https://img.autocarpro.in/autocarpro/076a29ae-4370-42bb-af4d-3351e28e0f2c_Screenshot-20261207-at-10.03.59AM.png",
+        "why": "November retail hit 33,85,408 units; Hero led with a 35.28% share and EVs rose to 6.61% of sales."
       },
       {
-        "title": "Aprilia tests different aero solutions on 2027 MotoGP bike",
-        "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/",
-        "img": "https://cdn-1.motorsport.com/images/amp/0JXR5QOY/s6/marco-bezzecchi-aprilia-racing-2.jpg",
-        "why": "Four RS-GP setups at Valencia; the F-duct is gone as the 850cc engine runs cooler, and diffusers are being trialled."
+        "title": "Updated Bajaj Pulsar NS160 reached dealerships ahead of launch",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/updated-bajaj-pulsar-ns160-reached-dealerships-ahead-of-launch-441544",
+        "img": "https://asset.autocarindia.com/static/news/images/20261210_082650_c6db9334.jpg",
+        "why": "Adds a 5-inch TFT, electronic throttle and ride modes; the 17hp 160cc engine is expected to stay unchanged."
       },
       {
-        "title": "Steiner reveals Tech3 still needs a new title sponsor to replace Red Bull",
+        "title": "Agostini responds to Rossi and his \"vulgar remarks\" about Marquez",
         "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/steiner-reveals-tech3-still-needs-a-new-title-sponsor-to-replace-red-bull/10881705/",
-        "img": "https://cdn-1.motorsport.com/images/amp/YBVj7oMY/s6/pol-espargaro-red-bull-ktm-tec.jpg",
-        "why": "Red Bull leaves for 2027 and the KTM satellite team may start the season without a title sponsor."
+        "url": "https://www.autosport.com/motogp/news/agostini-responds-to-rossi-and-his-vulgar-statements-about-marquez/10881688/",
+        "img": "https://cdn-1.motorsport.com/images/amp/2y3NmGn6/s6/giacomo-agostini.jpg",
+        "why": "The off-season row over Marquez's tenth title rumbles on after Agostini's suggested peace dinner was rebuffed by Rossi."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Hyundai Motor Breaks Ground on Telangana R&D Center",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/hyundai-motor-breaks-ground-on-telangana-rd-center-136472",
-        "img": "https://img.autocarpro.in/autocarpro/523127c0-6fa6-4a13-a338-447071b0c372_WhatsApp-Image-20261209-at-17.45.16.jpeg",
-        "why": "A 678-acre proving ground with 14 tracks mimicking potholes and monsoon rain; operations due by late 2028."
+        "title": "Tata Targets 1 Lakh Car Production Per Month – Punch 28k",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/tata-targets-1-lakh-car-production-per-month-punch-28k-12563178.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/01/2026-tata-punch-facelift.jpg",
+        "why": "Tata sold 67,252 cars in November and aims for 1 lakh units a month by FY28; Punch output rises to about 28,000."
       },
       {
-        "title": "Exclusive: Tata Motors Plans New Sanand Line, Adds Punch at Ranjangaon, Eyes 2027 Avinya Start at Panapakkam",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/exclusive-tata-motors-weighs-new-line-at-sanand-potentially-taking-annual-capacity-to-nearly-9-lakh-vehicles-136459",
-        "img": "https://img.autocarpro.in/autocarpro/8b3ce4a7-e9a3-45d3-911c-d9fc528933fe_image.png",
-        "why": "A new Sanand line could take capacity to nearly 9 lakh a year; Avinya production likely starts in 2027."
+        "title": "2027 Hyundai Santa Fe Facelift Debuts – New Exteriors, Interiors",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/2027-hyundai-santa-fe-facelift-debuts-new-exteriors-interiors-12563144.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-2027-hyundai-sata-fe-facelift-debuts.jpg",
+        "why": "Vertical LED signatures and a full-width light bar front and rear, while the boxy profile and flared arches carry over."
       },
       {
-        "title": "Kia Sorento Earns Five-Star Bharat NCAP Rating",
+        "title": "Honda Motor to Appoint Mahito Shikama as President",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/kia-sorento-earns-five-star-bharat-ncap-rating-136477",
-        "img": "https://img.autocarpro.in/autocarpro/b13f685f-25e9-4a82-8b08-942537a7ab87_Kia-Sorento.png",
-        "why": "Scored 30.29/32 adult and 45/49 child protection; Kia India's third five-star car after the Syros and Seltos."
+        "url": "https://www.autocarpro.in/news/honda-motor-to-appoint-mahito-shikama-as-president-136395",
+        "img": "https://img.autocarpro.in/autocarpro/cc2a661b-6732-438a-a4b0-8d18d6ae0b4f_Untitled-Design-_2_.png",
+        "why": "A 49-year-old software and autonomy lead takes over from April 2027 after Honda scaled back its all-EV 2040 goal."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Indian Central Bank Panel Proposes 2029 Target for Quantum-Safe Finance",
+        "title": "IBM Showcases Scale of its Quantum Business; Projects Annual Revenue Potential of $30 Billion Within a Decade",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/09/indian-central-bank-panel-proposes-2029-target-for-quantum-safe-finance/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Indias-Quantum-Safe-Security-Shift-1.png",
-        "why": "RBI panel wants banks on post-quantum cryptography by 2029; only a third of 80 surveyed had a crypto inventory."
+        "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/IBM-Modular-Cryogenics-1-1920x720-1.jpg",
+        "why": "IBM expects close to $5 Bn a year by 2030 and plans to link two Nighthawk chips into a 1,000+ qubit system in 2027."
       },
       {
-        "title": "Two Atomic Layers Reveal a Hidden State With Potential for Quantum Computing",
+        "title": "JPMorganChase and Infleqtion Test Logical Qubits on a Mortgage Pooling Problem",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/09/two-atomic-layers-reveal-a-hidden-state-with-potential-for-quantum-computing/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Low-Res_Interlayer-2p-exciton.jpg",
-        "why": "UC Riverside team made a hidden 2p exciton state visible in bilayer MoS2, a possible new way to encode quantum information."
+        "url": "https://thequantuminsider.com/2026/12/10/jpmorganchase-infleqtion-30-logical-qubits-mortgage-pooling/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-07_13-39-2.png",
+        "why": "All 30 logical qubits on Infleqtion's Sqale ran a finance problem; error detection lifted valid results by about 69%."
       },
       {
-        "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
-        "img": "https://asset.inc42.com/2026/11/neogeo-funding-social-.jpg",
-        "why": "Bengaluru heat-battery maker stores surplus industrial heat; Transition VC led and it already holds US DOE and NSF grants."
+        "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_20-22.png",
+        "why": "A three-year extension; PsiQuantum expects to spend about $360 Mn on the programme by the end of 2029."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Ex-Zetwerk Executive's Startup CBCatalyst Acquired By Xometry",
+        "title": "Oolka Secures $45 Mn To Expand AI-Led Credit And Personal Finance Services",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ex-zetwerk-executives-startup-cbcatalyst-acquired-by-xometry/",
-        "img": "https://asset.inc42.com/2026/12/cbcatalyst_xometry_soc.png",
-        "why": "US manufacturing marketplace buys a Bengaluru AI startup that matches buyers with custom-parts makers."
+        "url": "https://inc42.com/buzz/oolka-secures-45-mn-to-expand-ai-led-credit-and-personal-finance-services/",
+        "img": "https://asset.inc42.com/2026/12/Oolka-Founder-Photo-socials.jpg",
+        "why": "Bessemer-led Series B; users grew to 1.5 Cr from 60 lakh in April, and its AI agent handled 6 Cr messages in November."
       },
       {
-        "title": "D2C Lunchbox Brand Basil Raises ₹60 Cr To Expand Into New Categories",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/d2c-lunchbox-brand-basil-raises-%e2%82%b960-cr-to-expand-into-new-categories/",
-        "img": "https://asset.inc42.com/2026/12/Basil-Founders-SM.png",
-        "why": "Vertex-led Series A for a kids' product brand claiming 5X growth to an ₹80 Cr run-rate; US expansion next."
+        "title": "Exclusive: Simplismart set to raise $42 Mn led by Peak XV at $243 Mn valuation",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/exclusive/exclusive-simplismart-set-to-raise-42-mn-led-by-peak-xv-at-243-mn-valuation-12862115",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/10/27/simplismart-2026-10-27-18-04-55.png",
+        "why": "AI inference startup's valuation rises 2.6X from its Series B, on FY26 revenue of just ₹3.5 Cr."
       },
       {
-        "title": "Ladakh Launches ₹100 Cr Startup Fund To Support Local Entrepreneurship Ecosystem",
+        "title": "Anubal Fusion Bags ₹25 Cr To Advance Nuclear Fusion R&D",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ladakh-launches-%E2%82%B9100-cr-startup-fund-to-support-local-entrepreneurship-ecosystem/",
-        "img": "https://asset.inc42.com/2026/12/download-1-1.jpg",
-        "why": "Up to ₹10 lakh for prototypes and ₹5 lakh seed support; aims for 200+ startups a year, 30% women-led."
+        "url": "https://inc42.com/buzz/anubal-fusion-bags-₹25-cr-to-advance-nuclear-fusion-rd/",
+        "img": "https://asset.inc42.com/2026/12/soc-101.jpg",
+        "why": "Rainmatter and Speciale Invest back a laser-driven fusion startup that will also build Indian high-energy lasers and diode chips."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "PhonePe Turns Profitable, Posts Profit Of ₹201 Cr In H1 FY27",
+        "title": "Govt Withdraws SIM Binding Mandate Amid Industry Outcry",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-%e2%82%b9201-cr-in-h1-fy27/",
-        "img": "https://asset.inc42.com/2026/09/phonepe-outage-social-.png",
-        "why": "First consolidated profit, versus a ₹1,249.7 Cr loss a year ago; lending revenue grew 142.7%."
+        "url": "https://inc42.com/buzz/govt-withdraws-sim-binding-mandate-amid-industry-outcry/",
+        "img": "https://asset.inc42.com/2026/12/SIM-Binding-social.jpg",
+        "why": "Messaging apps get a graded approach instead, such as warning users when a contact's account is not SIM-bound."
       },
       {
-        "title": "Swiggy Jumps Nearly 10% Amid Instamart's Plans To Exit 10 Cities",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/swiggy-jumps-nearly-10-amid-instamarts-plans-to-exit-10-cities/",
-        "img": "https://asset.inc42.com/2026/12/swiggy-Bolt-social-1.jpg",
-        "why": "Shares bounced off a 52-week low but remain about 51% below the ₹390 IPO price as Instamart losses grow."
+        "title": "Atomberg raises Rs 596 Cr from anchor investors ahead of IPO",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/atomberg-raises-rs-596-cr-from-anchor-investors-ahead-of-ipo-12896916",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/10/30/atomberg-ipo-2026-10-30-16-33-07.png",
+        "why": "The BLDC fan maker's ₹1,329.56 Cr IPO opens today at ₹120–127 a share; anchors were allotted at the top of the band."
       },
       {
-        "title": "InCred Raises ₹445 Cr From Anchor Investors Ahead Of IPO",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/incred-raises-%E2%82%B9445-cr-from-anchor-investors-ahead-of-ipo/",
-        "img": "https://asset.inc42.com/2024/12/InCred-IPO-social-.png",
-        "why": "₹1,494 Cr IPO opened 9 December at a roughly $1 Bn valuation; BlackRock took about 12.8% of the anchor book."
+        "title": "OYO parent firm PRISM prices IPO at Rs 12-13 per share",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/oyo-parent-firm-prism-prices-ipo-at-rs-12-13-per-share",
+        "img": "https://images.yourstory.com/cs/7/3fb20ae02dc911e9af58c17e6cc3d915/Imagedj6x-1610122030996.jpg",
+        "why": "Opens 11 December to raise ₹3,350 Cr, about half the earlier target; 84% of FY26 revenue came from outside India."
       }
     ]
   }
@@ -170,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Thu 10 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Fri 11 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Tue 15 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Sister",
-    "artist": "TSHA",
-    "id": "0OQehQY5sa24kxGOOB1Uuu",
-    "why": "Warm, vocal-led UK house from the London producer's Ninja Tune album Capricorn Sun, in the same emotional lane as Fred again.."
+    "title": "Melt!",
+    "artist": "Kelly Lee Owens",
+    "id": "1f4cKwcKfNiLbQr8x2tZ3C",
+    "why": "Driving, melodic techno from the Welsh producer's 2020 album Inner Song, between Overmono's drums and Floating Points' synths."
   },
   "playlist": {
     "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
@@ -442,63 +442,59 @@ const MUSIC = {
     "date": "2026-12-07"
   },
   "lately": [
-    "Fred again..",
+    "Susumu Yokota",
+    "Floating Points",
+    "Leon Vynehall",
     "Overmono",
-    "Daft Punk",
-    "Lil Yachty",
-    "Joy Orbison",
-    "Caribou"
+    "Aphex Twin",
+    "DjRUM"
   ]
 };
 
 const LEARN = {
-  "term": "The Kano model: must-bes, performance and delight",
-  "body": "Noriaki Kano's 1984 model sorts product attributes by how satisfaction responds to them, not by how important users say they are. Must-be attributes (a phone that holds a call, a lid that seals) cause anger when missing but earn no credit when present; performance attributes (battery life, range) raise satisfaction roughly in proportion to how much you give; attractive attributes, or delighters, are unexpected, so their absence costs nothing while their presence creates outsized satisfaction. Categories are found with a paired questionnaire that asks how users feel if a feature is present and if it is absent, which also exposes indifferent and reverse attributes that some users actively dislike. The model is dynamic: delighters decay into performance and then must-be attributes as competitors copy them, which is why yesterday's surprise becomes today's baseline. It is often overstated as a ranking tool; without the questionnaire it is just guesswork with labels, and the same feature can sit in different categories for different user segments.",
+  "term": "Mould texture: VDI 3400 grades and draft",
+  "body": "VDI 3400 grades spark-eroded mould texture with a single number defined as 20·log10(10·Ra), Ra in micrometres, so Ref 12 is about 0.4 µm (a fine satin), Ref 30 about 3.2 µm and Ref 45 about 18 µm (a coarse matt). Chemically etched patterns such as leather grains are specified by the texture house's own codes and depth instead, but the physics is the same: the textured wall is a field of tiny undercuts that must shear past the steel as the part ejects. That is why texture needs extra draft on side walls, a common rule being roughly 1 to 1.5° more per 0.025 mm of texture depth on top of the base draft; skimp and the part drags, leaving bright scuff streaks. Texture also scatters light, so it lowers gloss and makes the same resin read lighter and less saturated, which is why CMF samples must be approved on the actual grain, not on a polished chip. The popular idea that texture hides every moulding flaw is overstated: it masks scratches, flow lines and mild sink, but a gloss shift near gates, over thick ribs or across weld lines often becomes more visible on a fine grain, not less.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Must-be",
-        "note": "Absence angers; presence goes unnoticed"
+        "label": "VDI 12",
+        "note": "Ra ≈ 0.4 µm: fine satin, shows sink"
       },
       {
-        "label": "Linear",
-        "note": "More performance, more satisfaction"
+        "label": "VDI 30",
+        "note": "Ra ≈ 3.2 µm: mid matt, hides flow marks"
       },
       {
-        "label": "Delighter",
-        "note": "Unexpected; big lift, no penalty if absent",
+        "label": "VDI 45",
+        "note": "Ra ≈ 18 µm: coarse, cuts gloss and chroma"
+      },
+      {
+        "label": "+Draft",
+        "note": "≈1–1.5° extra per 0.025 mm of depth",
         "hl": true
-      },
-      {
-        "label": "Decay",
-        "note": "Delighters sink to must-bes over time"
       }
     ],
-    "caption": "Satisfaction is asymmetric, and it drifts."
-  },
-  "source": {
-    "name": "Wikipedia: Kano model",
-    "url": "https://en.wikipedia.org/wiki/Kano_model"
+    "caption": "VDI = 20·log10(10·Ra): one number for roughness"
   },
   "past": [
+    "The Kano model: must-bes, performance and delight",
     "Design for disassembly",
     "Itten's seven colour contrasts",
     "Feedforward and feedback: the Interaction Frogger",
-    "Surface degree and control-point economy",
-    "Living hinges: designing plastic to fold"
+    "Surface degree and control-point economy"
   ]
 };
 
 const DESIGN = {
-  "name": "Flos Arco floor lamp",
-  "designer": "Achille and Pier Giacomo Castiglioni",
-  "year": "1962",
-  "why": "A single stainless-steel arc throws the light about two metres out from a heavy marble counterweight, giving a dining table an overhead pendant without any ceiling fixing. The base is drilled through so a broom handle can be slotted in and two people can carry it, a typical Castiglioni move of solving a real-life problem with one plain detail.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/%27_11_-_ITALY_-_Arco_Lamp_-_Lampada_Arco_di_Achille_Castiglioni_e_Pier_Giacomo_-_1962_-_Flos_-_Triennale_Design_Museum_-_Milan_2.jpg?width=1200",
+  "name": "Lamborghini Countach LP400",
+  "designer": "Marcello Gandini (Bertone)",
+  "year": "1974",
+  "why": "Gandini drew the car as a wedge of flat planes with one unbroken line from nose to tail, turning the mid-engined supercar into a graphic shape that read instantly at any size. The production LP400 then had to add NACA ducts and air boxes for cooling, a useful study in how engineering reshapes a pure concept, while its upward-opening doors became a Lamborghini signature.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Lamborghini_Countach_LP400_IMG_2827b.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:%27_11_-_ITALY_-_Arco_Lamp_-_Lampada_Arco_di_Achille_Castiglioni_e_Pier_Giacomo_-_1962_-_Flos_-_Triennale_Design_Museum_-_Milan_2.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Lamborghini_Countach_LP400_IMG_2827b.jpg"
   }
 };
 
@@ -556,6 +552,11 @@ const LAUNCHES = {
       "price": "Above ₹10.71–19.20 lakh (est.)"
     },
     {
+      "model": "Bajaj Pulsar NS160 (TFT update)",
+      "when": "Dec 2026 (expected)",
+      "price": "Above ₹1.26–1.36 lakh (est.)"
+    },
+    {
       "model": "Hyundai Ioniq P (debut)",
       "when": "16 Jan 2027",
       "price": "₹9.8–13 lakh (est.)"
@@ -567,7 +568,7 @@ const LAUNCHES = {
     }
   ],
   "source": {
-    "name": "Autocar India: upcoming car launches in December 2026",
+    "name": "Autocar India: upcoming launches and bike news",
     "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
