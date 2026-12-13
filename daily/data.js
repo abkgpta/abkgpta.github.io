@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "12 Dec 2026, 6:48 AM IST";
+const UPDATED = "13 Dec 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "A problem well stated is a problem half solved.",
-  "author": "Charles F. Kettering"
+  "text": "Engineering is done with numbers. Analysis without numbers is only an opinion.",
+  "author": "David Akin"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "MotoGP announces major schedule change for 2027",
+        "title": "LiveWire files for bankruptcy",
+        "source": "Autocar India",
+        "url": "https://autocarindia.com/industry/livewire-files-for-bankruptcy-441563",
+        "img": "https://asset.autocarindia.com/static/news/images/20261211_111332_e763b22f.jpg",
+        "why": "Harley-backed LiveWire entered Chapter 11 with up to $9 million in financing; an asset auction is set for January 28."
+      },
+      {
+        "title": "2027 Bajaj Pulsar NS160 UG TFT variant at showroom, launch soon",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/2027-bajaj-pulsar-ns160-ug-tft-variant-at-showroom-launch-soon-12563347.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-bajaj-pulsar-ns160-ug-tft-reach-showrooms-8.jpg",
+        "why": "Adds a 5-inch TFT with Google Maps mirroring and five ride modes via ride-by-wire; expected around Rs 1.44 lakh."
+      },
+      {
+        "title": "Yamaha star beats pre-race favourite to win Valentino Rossi's 100km of Champions",
         "source": "Crash.net",
-        "url": "https://www.crash.net/motogp/news/1112336/1/motogp-announces-major-schedule-change-2027",
-        "img": "https://www.crash.net/sites/default/files/2026-12/gng_1364180_hires.jpg",
-        "why": "Sprints move to 16:00 and Grands Prix to 15:00 local; Sunday warm-up is scrapped and the Hero Walk shifts to Saturday."
-      },
-      {
-        "title": "Production-spec Norton Atlas spotted ahead of India launch",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/production-spec-norton-atlas-spotted-ahead-of-india-launch-441562",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_093337_33ba04b4.jpg",
-        "why": "TVS will build the 585cc, 69hp parallel-twin Atlas and Atlas GT at Hosur; launch expected late 2026 or early 2027."
-      },
-      {
-        "title": "Tormox MC10 launched starting from Rs 2.50 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/tormox-mc10-launched-starting-from-rs-250-lakh-441561",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_090630_15d91fad.jpg",
-        "why": "An off-road-only electric dirt bike with an 11kW motor and up to 140km claimed range; deliveries from January."
+        "url": "https://crash.net/motogp/news/1112368/1/yamaha-star-beats-pre-race-favourite-win-valentino-rossis-100km-champions",
+        "img": "https://www.crash.net/sites/default/files/2026-10/gng_1355470_hires_1600x900.jpg",
+        "why": "Augusto Fernandez and Filippo Farioli won from 12th on the grid at the VR46 ranch; pole-sitter Marini's pair was second."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Volkswagen Virtus facelift revealed in full, bookings commence",
+        "title": "Scoop! Chery Q-based EV among 3 new JSW Motors launches in 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/volkswagen-virtus-facelift-revealed-in-full-bookings-commence-441555",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_055302_50db9c07.jpg",
-        "why": "Adds Level 2 ADAS, a 360-degree camera and an 8-speed automatic for the 1.0 TSI; deliveries begin January 2027."
+        "url": "https://www.autocarindia.com/car-news/chery-q-based-ev-among-3-new-jsw-motors-launches-in-2027-441564",
+        "img": "https://asset.autocarindia.com/static/news/images/20261211_111221_5b019fe6.jpeg",
+        "why": "A 4,195mm compact electric hatch on Chery's T12 platform, expected in the Rs 12–25 lakh segment with 70% localisation targeted."
       },
       {
-        "title": "Mercedes-AMG C-Class goes electric with new 680hp C 53",
+        "title": "Maserati Tridente concept previews upcoming V8-powered GT",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/mercedes-amg-c-class-goes-electric-with-new-680hp-c-53-441542",
-        "img": "https://asset.autocarindia.com/static/news/images/20261209_105926_2432b744.jpg",
-        "why": "Dual motors, 0-100kph in a claimed 3.2s, a 94kWh battery and 330kW charging replace the old combustion C 43."
+        "url": "https://www.autocarindia.com/car-news/maserati-tridente-concept-previews-upcoming-v8-powered-gt-441557",
+        "img": "https://asset.autocarindia.com/static/news/images/20261211_063317_072f9211.jpg",
+        "why": "Gullwing doors, a Kammback tail and a near-screenless 2+2 cabin preview Maserati's 'Emotional Modernity' design direction."
       },
       {
-        "title": "SCOOP! Honda Avancier India-bound in 2027",
+        "title": "MG announces up to 5 percent price hike from January 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/scoop-honda-avancier-india-bound-in-2027-441510",
-        "img": "https://asset.autocarindia.com/static/news/images/20261204_112900_29dd10fa.jpg",
-        "why": "A limited-volume, fully imported three-row SUV priced above the ₹50 lakh ZR-V, sized close to the Fortuner."
+        "url": "https://autocarindia.com/car-news/mg-announces-up-to-5-percent-price-hike-from-january-2027-441559",
+        "img": "https://asset.autocarindia.com/static/news/images/20261211_065509_19a3a409.jpg",
+        "why": "MG's second hike in under six months; Mahindra, Kia, Renault, Audi and others have also announced January increases."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Quantum Machines Launches Quanta AI System for Autonomous Quantum Processor Calibration",
+        "title": "Alice & Bob Selected for Phase 2 of France's PROQCIMA Programme",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/08/quantum-machines-launches-quanta-ai-quantum-processor-calibration/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_16-06.png",
-        "why": "An agentic AI takes raw chips to calibrated gates unaided, hitting 99.9% single-qubit fidelity in early demos."
+        "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-12_00-29.png",
+        "why": "France's defence-led race for a 1,000-logical-qubit machine by 2032; Phase 2 focuses on cat-qubit error correction."
       },
       {
-        "title": "EeroQ Announces 2026 Tapeout of Largest Quantum Computing Architecture",
+        "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/08/eeroq-announces-2026-tapeout-of-largest-quantum-computing-architecture/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/EeroQ-quantum-forms-and-waves.png",
-        "why": "The Maple Lake chip controls over 16,000 electrons and will be made on standard CMOS at Sandia."
+        "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_20-22.png",
+        "why": "A three-year extension; PsiQuantum expects about $360 million invested by 2029 to make millions more photonic chips."
       },
       {
-        "title": "ETH Spin-off Qendra Develops Control Systems for Quantum Computers",
+        "title": "NSF Launches $33 Million Quantum+X Research Challenge",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/10/eth-spin-off-qendra-quantum-computer-control-systems/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-10_15-19.png",
-        "why": "Control hardware for trapped-ion and neutral-atom machines that picks corrective pulses mid-calculation."
+        "url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_14-19-1.png",
+        "why": "A three-year prize for quantum algorithms in energy, biotech and payments, ending in a $5 million first prize."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
+        "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation/",
-        "img": "https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-        "why": "A ₹200 Cr Series C with General Catalyst makes the drone maker India's 144th unicorn."
+        "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
+        "img": "https://asset.inc42.com/2026/08/slice-soc.jpg",
+        "why": "The small finance bank's valuation is about 54% below its last $1.25 Bn mark, though H1 FY27 profit rose almost 10X."
       },
       {
-        "title": "Banking Infrastructure Startup TBX Raises $30 Mn To Expand Into Middle East, US",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/banking-infrastructure-startup-tbx-raises-30-mn-to-expand-into-middle-east-us/",
-        "img": "https://asset.inc42.com/2025/08/transbnk-funding-social-.png",
-        "why": "Unbound leads the Series C for the former TransBnk, taking total funding to about $60 Mn."
+        "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
+        "img": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/AI7-1797080545494.jpg",
+        "why": "About Rs 280 crore committed across 76 deals at Gandhinagar; Kepler Aerospace and Soket AI took the largest cheques."
       },
       {
-        "title": "Wealthtech Startup ZFunds Raises ₹50 Cr To Scale AI Tools, Add Insurance",
+        "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/wealthtech-startup-zfunds-raises-%E2%82%B950-cr-to-scale-ai-tools-add-insurance",
-        "img": "https://asset.inc42.com/2026/12/ZFunds-Founders-.jpg",
-        "why": "Elevation-led Series A; platform assets grew 4X to over ₹3,000 Cr since its 2024 seed round."
+        "url": "https://inc42.com/buzz/frido-raises-%E2%82%B9250-cr-to-expand-product-portfolio-retail-footprint",
+        "img": "https://asset.inc42.com/2026/12/Frido-SM.png",
+        "why": "The ergonomic furniture and footwear brand says its revenue run rate grew 10X to ₹600 Cr in under three years."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Atomberg's IPO Oversubscribed 1.51X Within Hours On Day 1",
+        "title": "Inside IPO-Bound Navi's Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listings",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/atombergs-ipo-oversubscribed-1-51x-within-hours-on-day-1/",
-        "img": "https://asset.inc42.com/2026/10/Atomberg-Financials-social-1.png",
-        "why": "Retail bid 3.8X its quota on the ₹1,329 Cr issue, which closes on December 15."
+        "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
+        "img": "https://asset.inc42.com/2026/12/Navi-social-2.jpg",
+        "why": "Navi filed for a ₹3,000 Cr all-fresh-issue IPO; Prosus now holds 12.26% after its $100 Mn investment."
       },
       {
-        "title": "PRISM IPO: Issue Subscribed 20% On Day 1 So Far",
+        "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/",
-        "img": "https://asset.inc42.com/2025/10/oyo-featured-.jpg",
-        "why": "OYO's parent seeks a near ₹23,000 Cr valuation and is expected to list on December 18."
+        "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
+        "img": "https://asset.inc42.com/2026/12/Tech-Stocks_Dec-12-Soc-100.jpg",
+        "why": "Swiggy rallied after reports Instamart will exit about 10 smaller cities; AI-infra stocks E2E and ESDS fell about 9%."
       },
       {
-        "title": "Fibe IPO Subscribed 33% On Day 2 So Far, QIB Quota Fully Booked",
+        "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/fibe-ipo-subscribed-33-on-day-2-so-far-qib-quota-fully-booked/",
-        "img": "https://asset.inc42.com/2026/12/Fibe-WTF-soc-1.jpg",
-        "why": "Institutions filled their quota but retail and NII demand stayed weak on the ₹1,418 Cr issue."
+        "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
+        "img": "https://asset.inc42.com/2026/12/sim-binding-social-.png",
+        "why": "WhatsApp, Telegram and others must tie new accounts to a SIM from January 1, a day after reports it was dropped."
       }
     ]
   }
@@ -170,7 +170,7 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sat 12 Dec",
+    "day": "Sun 13 Dec",
     "items": [
       {
         "time": "6:30 AM",
@@ -191,51 +191,6 @@ const CALENDAR = [
       {
         "time": "2:00 PM",
         "title": "Meeting"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
-    "day": "Sun 13 Dec",
-    "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
       },
       {
         "time": "8:00 PM",
@@ -393,6 +348,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Thu 17 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -424,8 +424,8 @@ const RACING = {
 
 const STRAVA = {
   "period": "last 30 days",
-  "runs": 4,
-  "km": "18.0",
+  "runs": 3,
+  "km": "14.9",
   "latest": {
     "date": "22 Nov",
     "km": "11.0",
@@ -435,10 +435,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Beyond Beliefs",
-    "artist": "Ben Böhmer",
-    "id": "0SbDNXZYqfsMarINcb72X5",
-    "why": "Slow-building melodic house that sits between Bicep's synth lines and the warmth of RÜFÜS DU SOL's Innerbloom."
+    "title": "Open Eye Signal (George FitzGerald Remix)",
+    "artist": "Jon Hopkins",
+    "id": "7uYCH3AQN52oZWOK43lksx",
+    "why": "A British producer's club-ready rework of a Jon Hopkins classic, bridging your recent ambient plays and UK electronic."
   },
   "playlist": {
     "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
@@ -446,109 +446,108 @@ const MUSIC = {
     "date": "2026-12-07"
   },
   "lately": [
-    "Daft Punk",
     "Susumu Yokota",
-    "CAMELPHAT",
-    "Fred again..",
-    "AVAION",
-    "BUNT."
+    "Domenique Dumont",
+    "Aphex Twin",
+    "Hiroshi Yoshimura",
+    "The Kyoto Connection",
+    "Gigi Masin"
   ]
 };
 
 const LEARN = {
-  "term": "Munsell colour: hue, value and chroma",
-  "body": "Albert Munsell's system (1905, refined as the 1943 Munsell Renotation) describes any colour by three perceptual dimensions: hue (ten principal hues such as 5R or 5PB), value (lightness from 0 black to 10 white) and chroma (distance from a neutral grey of the same value, with no fixed maximum). A notation like 5R 4/14 reads hue, then value/chroma, so designers can specify a colour without relying on a screen or a vague name. Because each hue reaches its strongest chroma at a different value, the colour solid is an irregular 'tree' rather than a sphere: vivid yellows peak near value 8, vivid purple-blues much lower, which is why a strong yellow can never be dark. For product form the key lesson is to separate value from hue: shape is read mostly through value contrast, so a two-tone split in colours of equal value flattens in greyscale, shadow and low light. The idea that Munsell steps are perfectly uniform is overstated: they were scaled by eye and are only roughly equal, and production colour tolerances are now set in CIELAB using ΔE formulas such as CIEDE2000, with Munsell, NCS or Pantone kept for communication.",
+  "term": "Gaussian curvature: synclastic, anticlastic, developable",
+  "body": "At any point a surface has two principal curvatures, k1 and k2; Gaussian curvature K is their product and mean curvature H is their average. Where both bend the same way (K > 0) the surface is synclastic, like a dome or a crowned roof; where they bend opposite ways (K < 0) it is anticlastic, a saddle, such as the waist between a fender and a door; where one is zero (K = 0) it is developable, like a cylinder or cone. Gauss's Theorema Egregium shows K is intrinsic, unchanged by bending without stretching, which is why flat sheet metal, leather, veneer or fabric can wrap a cylinder freely but must stretch, be drawn in a die, or be cut with darts and seams to cover a dome. In CAD, a Gaussian curvature colour map exposes flat spots, accidental saddles and sign changes that zebra stripes only hint at, while mean curvature helps find local dents. The idea that more double curvature always reads as more premium is overstated: crown adds stiffness and catches highlights, but uncontrolled K looks bloated and adds tooling and material cost.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Hue",
-        "note": "Ten principal hues, e.g. 5R, 5PB"
+        "label": "K = k1·k2",
+        "note": "Product of the two principal curvatures"
       },
       {
-        "label": "Value",
-        "note": "Lightness: 0 black to 10 white",
+        "label": "K > 0",
+        "note": "Synclastic: dome, crowned roof"
+      },
+      {
+        "label": "K = 0",
+        "note": "Developable: unrolls flat, no stretch",
         "hl": true
       },
       {
-        "label": "Chroma",
-        "note": "Distance from grey; peak varies by hue"
-      },
-      {
-        "label": "5R 4/14",
-        "note": "Notation: hue value/chroma"
+        "label": "K < 0",
+        "note": "Anticlastic: saddle, body-side waist"
       }
     ],
-    "caption": "Value carries form; chroma's limit depends on hue"
+    "caption": "Flat sheet bends freely only to K = 0"
   },
   "source": {
-    "name": "Munsell Color: hue, value and chroma",
-    "url": "https://munsell.com/color-blog/manual-color-defining-fundamental-characteristics-color/diagram-hue-value-chroma-relationship/"
+    "name": "Wikipedia: Gaussian curvature",
+    "url": "https://en.wikipedia.org/wiki/Gaussian_curvature"
   },
   "past": [
+    "Munsell colour: hue, value and chroma",
     "Mould texture: VDI 3400 grades and draft",
     "The Kano model: must-bes, performance and delight",
     "Design for disassembly",
-    "Itten's seven colour contrasts",
-    "Feedforward and feedback: the Interaction Frogger"
+    "Itten's seven colour contrasts"
   ]
 };
 
 const DESIGN = {
-  "name": "Polaroid SX-70 Land Camera",
-  "designer": "Henry Dreyfuss Associates (for Edwin Land, Polaroid)",
-  "year": "1972",
-  "why": "A full single-lens-reflex instant camera that folds flat into a pocketable slab of brushed chrome and tan leather, with the mirror path designed into the collapsing body itself. Press the button and the print ejects and develops in your hand, so the whole product experience, from unfolding to the picture appearing, was choreographed as one object.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Polaroid_SX-70_Land_Camera,_designed_by_Henry_Dreyfuss,_manufactured_by_Polaroid,_1972_-_Design_Museum,_Kensington_-_London_-_DSC01627.jpg?width=1200",
-  "imgCredit": {
-    "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Polaroid_SX-70_Land_Camera,_designed_by_Henry_Dreyfuss,_manufactured_by_Polaroid,_1972_-_Design_Museum,_Kensington_-_London_-_DSC01627.jpg"
+  "name": "Herman Miller Aeron chair",
+  "designer": "Bill Stumpf and Don Chadwick (for Herman Miller)",
+  "year": "1994",
+  "why": "Stumpf and Chadwick replaced foam and upholstery with a suspended Pellicle mesh held in glass-fibre reinforced plastic frames, so the seat breathes and spreads pressure, and the open structure became the chair's visual identity. Offering it in three sizes (A, B and C) rather than one adjustable average treated body-size variation as a design input, and its skeletal, technical look changed what an office chair was expected to be.",
+  "source": {
+    "name": "Wikipedia: Aeron chair",
+    "url": "https://en.wikipedia.org/wiki/Aeron_chair"
   }
 };
 
 const FUNDING = {
-  "summary": "About $219 Mn raised by Indian startups, 30 Nov–4 Dec, up 49% from $147 Mn the week before.",
+  "summary": "About $410 Mn raised by Indian startups across 28 deals, 7–11 Dec, up 87% from $219 Mn the week before.",
   "rounds": [
     {
-      "company": "Astrobase",
-      "amount": "$75 Mn",
-      "stage": "Series A",
-      "sector": "Advanced hardware & technology"
-    },
-    {
-      "company": "FarMart",
-      "amount": "$35 Mn",
-      "stage": "Series C",
-      "sector": "Agritech"
-    },
-    {
-      "company": "Soket AI",
-      "amount": "$23 Mn",
-      "stage": "Seed",
-      "sector": "AI"
-    },
-    {
-      "company": "Ixana",
-      "amount": "$16 Mn",
+      "company": "Navi",
+      "amount": "$100 Mn",
       "stage": "",
-      "sector": "Advanced hardware & technology"
-    },
-    {
-      "company": "Ambak",
-      "amount": "$15 Mn",
-      "stage": "Series A",
       "sector": "Fintech"
     },
     {
-      "company": "Ripik.ai",
-      "amount": "$14 Mn",
+      "company": "slice",
+      "amount": "$100 Mn",
+      "stage": "",
+      "sector": "Fintech"
+    },
+    {
+      "company": "Oolka",
+      "amount": "$45 Mn",
       "stage": "Series B",
-      "sector": "AI"
+      "sector": "Fintech"
+    },
+    {
+      "company": "TBX",
+      "amount": "$30 Mn",
+      "stage": "Series C",
+      "sector": "Fintech"
+    },
+    {
+      "company": "Frido",
+      "amount": "$26.9 Mn",
+      "stage": "",
+      "sector": "Ecommerce"
+    },
+    {
+      "company": "Raphe mPhibr",
+      "amount": "$21.6 Mn",
+      "stage": "Series C",
+      "sector": "Advanced hardware & technology"
     }
   ],
   "source": {
     "name": "Inc42 weekly funding report",
-    "url": "https://inc42.com/buzz/from-astrobase-to-secret-alchemist-indian-startups-raised-about-219-mn-this-week"
+    "url": "https://inc42.com/buzz/from-navi-to-raphe-mphibr-indian-startups-raised-about-410-mn-this-week/"
   }
 };
 
@@ -567,7 +566,7 @@ const LAUNCHES = {
     {
       "model": "Bajaj Pulsar NS160 (TFT update)",
       "when": "Dec 2026 (expected)",
-      "price": "Above ₹1.26–1.36 lakh (est.)"
+      "price": "~₹1.44 lakh (est.)"
     },
     {
       "model": "Hyundai Ioniq P (debut)",
