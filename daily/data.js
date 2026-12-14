@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "13 Dec 2026, 6:53 AM IST";
+const UPDATED = "14 Dec 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "Engineering is done with numbers. Analysis without numbers is only an opinion.",
-  "author": "David Akin"
+  "text": "To complicate is easy, to simplify is difficult.",
+  "author": "Bruno Munari"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "LiveWire files for bankruptcy",
-        "source": "Autocar India",
-        "url": "https://autocarindia.com/industry/livewire-files-for-bankruptcy-441563",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_111332_e763b22f.jpg",
-        "why": "Harley-backed LiveWire entered Chapter 11 with up to $9 million in financing; an asset auction is set for January 28."
-      },
-      {
-        "title": "2027 Bajaj Pulsar NS160 UG TFT variant at showroom, launch soon",
+        "title": "TVS First Indian Manufacturer To Race Under Its Own Name In Moto2",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/2027-bajaj-pulsar-ns160-ug-tft-variant-at-showroom-launch-soon-12563347.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-bajaj-pulsar-ns160-ug-tft-reach-showrooms-8.jpg",
-        "why": "Adds a 5-inch TFT with Google Maps mirroring and five ride modes via ride-by-wire; expected around Rs 1.44 lakh."
+        "url": "https://www.rushlane.com/tvs-first-indian-manufacturer-to-race-under-its-own-name-in-moto2-12563238.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-moto2-racing-first-indian.jpg",
+        "why": "TVS bought 50% of the 2025 Moto2 teams' champion; it races as TVS REDS Racing from 2027 with Baltus and Canet."
       },
       {
-        "title": "Yamaha star beats pre-race favourite to win Valentino Rossi's 100km of Champions",
-        "source": "Crash.net",
-        "url": "https://crash.net/motogp/news/1112368/1/yamaha-star-beats-pre-race-favourite-win-valentino-rossis-100km-champions",
-        "img": "https://www.crash.net/sites/default/files/2026-10/gng_1355470_hires_1600x900.jpg",
-        "why": "Augusto Fernandez and Filippo Farioli won from 12th on the grid at the VR46 ranch; pole-sitter Marini's pair was second."
+        "title": "Electric 2W Sales Nov 2026: TVS, Bajaj, Ather, Hero Vida, Ampere, Ola and more",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/electric-2w-sales-nov-2026-tvs-bajaj-ather-hero-vida-ampere-12563099.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/tvs-orbiter-ev-road-test-review-9.jpg",
+        "why": "Retail sales hit 2,23,858 units, up 79% year on year; TVS led with 58,741, ahead of Bajaj and Ather."
+      },
+      {
+        "title": "Tromox MC10 launched starting from Rs 2.50 lakh",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/tormox-mc10-launched-starting-from-rs-250-lakh-441561",
+        "img": "https://asset.autocarindia.com/static/news/images/20261211_090630_15d91fad.jpg",
+        "why": "An off-road-only electric dirt bike with swappable packs, up to 140km claimed range and 90kph; deliveries from January."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Scoop! Chery Q-based EV among 3 new JSW Motors launches in 2027",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/chery-q-based-ev-among-3-new-jsw-motors-launches-in-2027-441564",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_111221_5b019fe6.jpeg",
-        "why": "A 4,195mm compact electric hatch on Chery's T12 platform, expected in the Rs 12–25 lakh segment with 70% localisation targeted."
+        "title": "New Volkswagen Virtus Facelift Revealed, Bookings Open, Gets ADAS and 8AT",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/new-volkswagen-virtus-facelift-revealed-bookings-open-adas-8at-12563264.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg",
+        "why": "First major update since 2022: Level 2 ADAS, a new 8-speed auto for the 1.0 TSI, and deliveries from January 2027."
       },
       {
-        "title": "Maserati Tridente concept previews upcoming V8-powered GT",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/maserati-tridente-concept-previews-upcoming-v8-powered-gt-441557",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_063317_072f9211.jpg",
-        "why": "Gullwing doors, a Kammback tail and a near-screenless 2+2 cabin preview Maserati's 'Emotional Modernity' design direction."
+        "title": "Kia Sales Breakup Nov 2026: Seltos Leads, Syros Sales Triple After EV Launch",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/kia-sales-breakup-nov-2026-seltos-leads-syros-sales-triple-12563384.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/07/new-kia-syros-ev-review-1-1.jpeg",
+        "why": "Kia sold 27,402 units, up 7.5%; Seltos rose 74% to 10,997 while Syros jumped from 544 to 2,628."
       },
       {
-        "title": "MG announces up to 5 percent price hike from January 2027",
-        "source": "Autocar India",
-        "url": "https://autocarindia.com/car-news/mg-announces-up-to-5-percent-price-hike-from-january-2027-441559",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_065509_19a3a409.jpg",
-        "why": "MG's second hike in under six months; Mahindra, Kia, Renault, Audi and others have also announced January increases."
+        "title": "2nd-Gen Mercedes GLB EV Launch In Q1 2027: 85 kWh, 631 km Range",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range-12563334.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg",
+        "why": "A new 800V platform with up to 320 kW DC charging; India gets the EV first, with seating still unconfirmed."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Alice & Bob Selected for Phase 2 of France's PROQCIMA Programme",
+        "title": "IBM Showcases Scale of its Quantum Business; Projects $30 Billion Annual Revenue Potential Within a Decade",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/11/alice-bob-selected-phase-2-france-proqcima",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-12_00-29.png",
-        "why": "France's defence-led race for a 1,000-logical-qubit machine by 2032; Phase 2 focuses on cat-qubit error correction."
+        "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/IBM-Modular-Cryogenics-1-1920x720-1.jpg",
+        "why": "IBM plans over $10 billion of quantum investment in five years and a linked 1,000-plus-qubit system in 2027."
       },
       {
-        "title": "PsiQuantum and GlobalFoundries Extend Silicon Photonics Partnership",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/09/psiquantum-globalfoundries-extend-silicon-photonics-partnership/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-09_20-22.png",
-        "why": "A three-year extension; PsiQuantum expects about $360 million invested by 2029 to make millions more photonic chips."
+        "title": "Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation",
+        "img": "https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
+        "why": "The military drone maker, which builds its own flight controllers and batteries, raised ₹200 Cr in a Series C."
       },
       {
-        "title": "NSF Launches $33 Million Quantum+X Research Challenge",
+        "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/11/nsf-33-million-quantum-x-research-challenge/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_14-19-1.png",
-        "why": "A three-year prize for quantum algorithms in energy, biotech and payments, ending in a $5 million first prize."
+        "url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_13-21-1.png",
+        "why": "Aims at GPS-free aircraft navigation; a second Embraer 170 flight test and a military aircraft test are planned."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "slice Raises $100 Mn At $570 Mn Valuation To Build AI-Native Bank",
+        "title": "Facing WhatsApp Restrictions, Instinct Takes Its AI Assistant To Android And iOS",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/slice-raises-100-mn-at-570-mn-valuation-to-build-ai-native-bank/",
-        "img": "https://asset.inc42.com/2026/08/slice-soc.jpg",
-        "why": "The small finance bank's valuation is about 54% below its last $1.25 Bn mark, though H1 FY27 profit rose almost 10X."
+        "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
+        "img": "https://asset.inc42.com/2026/12/soc-30.jpg",
+        "why": "With Meta reportedly barring third-party AI agents from WhatsApp from January 14, Instinct is moving to its own apps."
       },
       {
-        "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/12/gujarat-startups-funding-280-crore-sfic-2026",
-        "img": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/AI7-1797080545494.jpg",
-        "why": "About Rs 280 crore committed across 76 deals at Gandhinagar; Kepler Aerospace and Soket AI took the largest cheques."
+        "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/09/qpiai-2026-12-09-16-07-57.png",
+        "why": "The Bengaluru quantum startup adds convertible debentures after October debt; it was pre-revenue scale in FY25."
       },
       {
-        "title": "Frido Raises ₹250 Cr To Expand Product Portfolio, Retail Footprint",
+        "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/frido-raises-%E2%82%B9250-cr-to-expand-product-portfolio-retail-footprint",
-        "img": "https://asset.inc42.com/2026/12/Frido-SM.png",
-        "why": "The ergonomic furniture and footwear brand says its revenue run rate grew 10X to ₹600 Cr in under three years."
+        "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
+        "img": "https://asset.inc42.com/2026/11/neogeo-funding-social-.jpg",
+        "why": "Builds 'heat batteries' that store excess industrial heat for factories, from a Bengaluru plant; Transition VC led."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Inside IPO-Bound Navi's Cap Table: Sachin Bansal Holds 81% Stake Ahead Of Listings",
+        "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/inside-ipo-bound-navis-cap-table-sachin-bansal-holds-81-stake-ahead-of-listings/",
-        "img": "https://asset.inc42.com/2026/12/Navi-social-2.jpg",
-        "why": "Navi filed for a ₹3,000 Cr all-fresh-issue IPO; Prosus now holds 12.26% after its $100 Mn investment."
+        "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
+        "img": "https://asset.inc42.com/2026/12/IPO-reverse-YIR_Social.jpg",
+        "why": "New-age IPO proceeds fell 42% to about ₹23,000 Cr; Amagi listed about 38% below its last private valuation."
       },
       {
-        "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
+        "title": "PRISM IPO: OYO parent's ₹3,350 Cr issue opens",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
-        "img": "https://asset.inc42.com/2026/12/Tech-Stocks_Dec-12-Soc-100.jpg",
-        "why": "Swiggy rallied after reports Instamart will exit about 10 smaller cities; AI-infra stocks E2E and ESDS fell about 9%."
+        "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/",
+        "img": "https://asset.inc42.com/2025/10/oyo-featured-.jpg",
+        "why": "An all-fresh issue priced at ₹12–13; bidding closes December 15 with listing expected December 18."
       },
       {
-        "title": "Enforce SIM Binding For New Accounts By Jan 1: Govt To Messaging Apps",
+        "title": "InCred IPO Closes With 4.41X Oversubscription",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/enforce-sim-binding-for-new-accounts-by-jan-1-govt-to-messaging-apps/",
-        "img": "https://asset.inc42.com/2026/12/sim-binding-social-.png",
-        "why": "WhatsApp, Telegram and others must tie new accounts to a SIM from January 1, a day after reports it was dropped."
+        "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
+        "img": "https://asset.inc42.com/2026/12/InCred-Social-2.jpg",
+        "why": "The ₹1,494 Cr issue drew 13X from institutions but under 1X from retail; listing is set for December 16."
       }
     ]
   }
@@ -170,57 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sun 13 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "2:00 PM",
-        "title": "Meeting"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Mon 14 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -393,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Fri 18 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -435,73 +431,70 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Open Eye Signal (George FitzGerald Remix)",
-    "artist": "Jon Hopkins",
-    "id": "7uYCH3AQN52oZWOK43lksx",
-    "why": "A British producer's club-ready rework of a Jon Hopkins classic, bridging your recent ambient plays and UK electronic."
+    "title": "Midnight Request Line",
+    "artist": "Skream",
+    "id": "5FbqI4BGhhKMykDiLoJSad",
+    "why": "A landmark of mid-2000s Croydon dubstep, carrying the UK rave energy of your recent Prodigy plays into slower, heavier bass."
   },
   "playlist": {
-    "name": "Weekly Discovery Fred again.. KETTAMA Overmono Bicep",
-    "url": "https://open.spotify.com/playlist/3WE0sxCqmsfKL3UIVrB7Pd",
-    "date": "2026-12-07"
+    "name": "Weekly Discovery Mix",
+    "url": "https://open.spotify.com/playlist/6nKxveI9nJXBT99OKmtcnX",
+    "date": "2026-12-14"
   },
   "lately": [
-    "Susumu Yokota",
-    "Domenique Dumont",
-    "Aphex Twin",
+    "The Prodigy",
+    "Arctic Monkeys",
     "Hiroshi Yoshimura",
     "The Kyoto Connection",
-    "Gigi Masin"
+    "Nmesh",
+    "architecture in tokyo"
   ]
 };
 
 const LEARN = {
-  "term": "Gaussian curvature: synclastic, anticlastic, developable",
-  "body": "At any point a surface has two principal curvatures, k1 and k2; Gaussian curvature K is their product and mean curvature H is their average. Where both bend the same way (K > 0) the surface is synclastic, like a dome or a crowned roof; where they bend opposite ways (K < 0) it is anticlastic, a saddle, such as the waist between a fender and a door; where one is zero (K = 0) it is developable, like a cylinder or cone. Gauss's Theorema Egregium shows K is intrinsic, unchanged by bending without stretching, which is why flat sheet metal, leather, veneer or fabric can wrap a cylinder freely but must stretch, be drawn in a die, or be cut with darts and seams to cover a dome. In CAD, a Gaussian curvature colour map exposes flat spots, accidental saddles and sign changes that zebra stripes only hint at, while mean curvature helps find local dents. The idea that more double curvature always reads as more premium is overstated: crown adds stiffness and catches highlights, but uncontrolled K looks bloated and adds tooling and material cost.",
+  "term": "Radius hierarchy: ordering fillets from large to small",
+  "body": "Radius hierarchy is the practice of deciding fillet sizes in order, from the large radii that define a product's main volumes down to the secondary blends and the small edge breaks that finish it. Building the largest radii first matters in CAD, because a small fillet applied early can make a later, larger one fail or leave messy setbacks where three blends meet at a corner. Visually, a clear step between levels, often two to three times smaller each time, lets the eye read primary, secondary and tertiary form instead of a uniform 'soap bar' softness. A constant-radius fillet is only tangent (G1) to its neighbours, so on glossy primary surfaces designers often swap it for a curvature-continuous blend and keep constant radii for secondary and functional edges. The belief that generous radii always look friendlier and cost less is overstated: in moulding, larger radii help flow and reduce stress, but they also eat internal volume, soften parting-line definition and can make a product look generic.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "K = k1·k2",
-        "note": "Product of the two principal curvatures"
-      },
-      {
-        "label": "K > 0",
-        "note": "Synclastic: dome, crowned roof"
-      },
-      {
-        "label": "K = 0",
-        "note": "Developable: unrolls flat, no stretch",
+        "label": "R1 large",
+        "note": "Main volumes: set first, define the stance",
         "hl": true
       },
       {
-        "label": "K < 0",
-        "note": "Anticlastic: saddle, body-side waist"
+        "label": "R2 mid",
+        "note": "Secondary breaks, roughly 2–3x smaller"
+      },
+      {
+        "label": "R3 small",
+        "note": "Tertiary details, buttons and lips"
+      },
+      {
+        "label": "Edge brk",
+        "note": "Tiny breaks so edges catch light, not cut"
       }
     ],
-    "caption": "Flat sheet bends freely only to K = 0"
-  },
-  "source": {
-    "name": "Wikipedia: Gaussian curvature",
-    "url": "https://en.wikipedia.org/wiki/Gaussian_curvature"
+    "caption": "Fillet big to small: each step clearly smaller"
   },
   "past": [
+    "Gaussian curvature: synclastic, anticlastic, developable",
     "Munsell colour: hue, value and chroma",
     "Mould texture: VDI 3400 grades and draft",
     "The Kano model: must-bes, performance and delight",
-    "Design for disassembly",
-    "Itten's seven colour contrasts"
+    "Design for disassembly"
   ]
 };
 
 const DESIGN = {
-  "name": "Herman Miller Aeron chair",
-  "designer": "Bill Stumpf and Don Chadwick (for Herman Miller)",
-  "year": "1994",
-  "why": "Stumpf and Chadwick replaced foam and upholstery with a suspended Pellicle mesh held in glass-fibre reinforced plastic frames, so the seat breathes and spreads pressure, and the open structure became the chair's visual identity. Offering it in three sizes (A, B and C) rather than one adjustable average treated body-size variation as a design input, and its skeletal, technical look changed what an office chair was expected to be.",
-  "source": {
-    "name": "Wikipedia: Aeron chair",
-    "url": "https://en.wikipedia.org/wiki/Aeron_chair"
+  "name": "Artemide Tolomeo desk lamp",
+  "designer": "Michele De Lucchi and Giancarlo Fassina (for Artemide)",
+  "year": "1987",
+  "why": "Its jointed, spring-balanced aluminium arm holds the head wherever it is placed, and the mechanism is pared down so far that the structure itself becomes the lamp's form. One arm system grew into a family of sizes, bases and mounts, a big reason it has stayed in production for decades.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemide_Tolomeo_(5950584089).jpg?width=1200",
+  "imgCredit": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Artemide_Tolomeo_(5950584089).jpg"
   }
 };
 
