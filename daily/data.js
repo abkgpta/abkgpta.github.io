@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "14 Dec 2026, 6:53 AM IST";
+const UPDATED = "15 Dec 2026, 6:52 AM IST";
 
 const QUOTE = {
-  "text": "To complicate is easy, to simplify is difficult.",
-  "author": "Bruno Munari"
+  "text": "Design is not for philosophy, it's for life.",
+  "author": "Issey Miyake"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "TVS First Indian Manufacturer To Race Under Its Own Name In Moto2",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/tvs-first-indian-manufacturer-to-race-under-its-own-name-in-moto2-12563238.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-moto2-racing-first-indian.jpg",
-        "why": "TVS bought 50% of the 2025 Moto2 teams' champion; it races as TVS REDS Racing from 2027 with Baltus and Canet."
-      },
-      {
-        "title": "Electric 2W Sales Nov 2026: TVS, Bajaj, Ather, Hero Vida, Ampere, Ola and more",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/electric-2w-sales-nov-2026-tvs-bajaj-ather-hero-vida-ampere-12563099.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/tvs-orbiter-ev-road-test-review-9.jpg",
-        "why": "Retail sales hit 2,23,858 units, up 79% year on year; TVS led with 58,741, ahead of Bajaj and Ather."
-      },
-      {
-        "title": "Tromox MC10 launched starting from Rs 2.50 lakh",
+        "title": "FADA: India two-wheeler sales rise by 28 percent compared to 2025",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/tormox-mc10-launched-starting-from-rs-250-lakh-441561",
-        "img": "https://asset.autocarindia.com/static/news/images/20261211_090630_15d91fad.jpg",
-        "why": "An off-road-only electric dirt bike with swappable packs, up to 140km claimed range and 90kph; deliveries from January."
+        "url": "https://www.autocarindia.com/industry/fada-india-two-wheeler-sales-rise-by-28-percent-compared-to-2025-441580",
+        "img": "https://asset.autocarindia.com/static/news/images/20261214_105715_d732f37b.jpg",
+        "why": "November retail hit 33.85 lakh units; Hero led with 35.3% share and EVs rose to 6.6% of sales."
+      },
+      {
+        "title": "TVS '82 Legacy Series Debuts: Custom Builds On Ronin, Apache RR, RTR, RTX",
+        "source": "RushLane",
+        "url": "https://rushlane.com/tvs-82-legacy-series-debuts-custom-builds-on-ronin-apache-rr-rtr-rtx-12563369.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-82-series-custom-bikes-showcased-5.jpg",
+        "why": "Four customs built with Smoked Garage to mark TVS Racing's 1982 origins, unveiled at MotoSoul 6.0 in Goa."
+      },
+      {
+        "title": "TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/tvs-ronin-pangong-teal-apache-rtx-dolomite-beige-launch-12563370.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-tvs-Apache-RTX-Dolomite-Beige-Launch-1.jpg",
+        "why": "New colours on top variants: Ronin at ₹1,65,670 and Apache RTX at ₹2,21,500, ex-showroom Delhi."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "New Volkswagen Virtus Facelift Revealed, Bookings Open, Gets ADAS and 8AT",
+        "title": "3 New JSW Motors EVs To Launch In 2027, Including Chery Q: Report",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/new-volkswagen-virtus-facelift-revealed-bookings-open-adas-8at-12563264.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-vw-virtus-india-launch-price-specs-features-1.jpg",
-        "why": "First major update since 2022: Level 2 ADAS, a new 8-speed auto for the 1.0 TSI, and deliveries from January 2027."
+        "url": "https://www.rushlane.com/3-new-jsw-motors-evs-to-launch-in-2027-including-chery-q-report-12563367.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/chery-q-electric-hatchback-india-launch.jpg",
+        "why": "Chery-based EVs start as CKD kits, with JSW aiming for 70% localisation within a year of each launch."
       },
       {
-        "title": "Kia Sales Breakup Nov 2026: Seltos Leads, Syros Sales Triple After EV Launch",
+        "title": "Tata Punch Records 9 Lakh Sales In 5 Years: New Milestone",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/kia-sales-breakup-nov-2026-seltos-leads-syros-sales-triple-12563384.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/07/new-kia-syros-ev-review-1-1.jpeg",
-        "why": "Kia sold 27,402 units, up 7.5%; Seltos rose 74% to 10,997 while Syros jumped from 544 to 2,628."
+        "url": "https://www.rushlane.com/tata-punch-records-9-lakh-sales-in-5-years-new-milestone-12563336.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/01/2026-tata-punch-facelift-first-drive-review.jpg",
+        "why": "Fastest SUV to 9 lakh across ICE, CNG and EV; Punch EV recently crossed 5,000 monthly sales."
       },
       {
-        "title": "2nd-Gen Mercedes GLB EV Launch In Q1 2027: 85 kWh, 631 km Range",
+        "title": "Renault, Nissan Sales Breakup Nov 2026: Duster Double, Tekton New Low",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/2nd-gen-mercedes-glb-ev-launch-in-q1-2027-85-kwh-631-km-range-12563334.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2nd-gen-mercedes-glb-ev-launch-confirmed-2.jpg",
-        "why": "A new 800V platform with up to 320 kW DC charging; India gets the EV first, with seating still unconfirmed."
+        "url": "https://www.rushlane.com/renault-nissan-sales-breakup-nov-2026-duster-double-tekton-new-low-12563362.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/renault-duster-hybrid-launch-price-5.jpg",
+        "why": "Duster more than doubled to 1,347 in its first hybrid month, while Nissan Tekton fell to 194."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "IBM Showcases Scale of its Quantum Business; Projects $30 Billion Annual Revenue Potential Within a Decade",
+        "title": "U.S. Restricts Exports of Critical Quantum Computing Technologies",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/10/ibm-showcases-scale-of-its-quantum-business-projects-annual-revenue-potential-of-30-billion-within-a-decade/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/IBM-Modular-Cryogenics-1-1920x720-1.jpg",
-        "why": "IBM plans over $10 billion of quantum investment in five years and a linked 1,000-plus-qubit system in 2027."
+        "url": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/9218312.jpg",
+        "why": "Worldwide licences now needed for large cryo-coolers, chip design software and more, effective December 15."
       },
       {
-        "title": "Raphe mPhibr Becomes India's First Defence Tech Unicorn At $2.25 Bn Valuation",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/raphe-mphibr-becomes-indias-first-defence-tech-unicorn-at-2-25-bn-valuation",
-        "img": "https://asset.inc42.com/2026/12/Raphe-unicorn-social.jpg",
-        "why": "The military drone maker, which builds its own flight controllers and batteries, raised ₹200 Cr in a Series C."
+        "title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_20-31.png",
+        "why": "Charge noise now near its error-correction threshold, and four nanotube devices share one chip resonator."
       },
       {
-        "title": "IonQ and Honeywell Aerospace Expand Quantum Navigation Collaboration",
+        "title": "QuamCore Secures $34 Million in Series A-1 Funding",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/11/ionq-honeywell-aerospace-quantum-navigation-collaboration/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-08_13-21-1.png",
-        "why": "Aims at GPS-free aircraft navigation; a second Embraer 170 flight test and a military aircraft test are planned."
+        "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_21-01.png",
+        "why": "The Israeli firm targets a 128-qubit compact superconducting system demo by end-2027; total funding $69 million."
       }
     ]
   },
@@ -118,25 +118,23 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Facing WhatsApp Restrictions, Instinct Takes Its AI Assistant To Android And iOS",
+        "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/amid-skirmishes-with-meta-instinct-brings-personal-ai-agents-to-android-ios-apps/",
-        "img": "https://asset.inc42.com/2026/12/soc-30.jpg",
-        "why": "With Meta reportedly barring third-party AI agents from WhatsApp from January 14, Instinct is moving to its own apps."
+        "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing",
+        "img": "https://asset.inc42.com/2026/12/nabhdrishti_founders_1200x675.jpg",
+        "why": "Building an 85,000 sq ft plant near Bengaluru airport, targeting 1,000 engines a month by December 2027."
       },
       {
-        "title": "Exclusive: QpiAI raises Rs 50 Cr from Pennives and other investors",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/exclusive/exclusive-qpiai-raises-rs-50-cr-from-pennives-and-other-investors-12898843",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/09/qpiai-2026-12-09-16-07-57.png",
-        "why": "The Bengaluru quantum startup adds convertible debentures after October debt; it was pre-revenue scale in FY25."
+        "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%E2%82%B9600-cr-from-premji-invest-sofina",
+        "why": "A $65 Mn round for the profitable educational-games maker, which says it grew at a 53% CAGR over three years."
       },
       {
-        "title": "EarthEn Raises $4.2 Mn Seed Funding To Scale Thermal Energy Storage Solutions",
+        "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/earthen-raises-4-2-mn-seed-funding-to-scale-thermal-energy-storage-solutions/",
-        "img": "https://asset.inc42.com/2026/11/neogeo-funding-social-.jpg",
-        "why": "Builds 'heat batteries' that store excess industrial heat for factories, from a Bengaluru plant; Transition VC led."
+        "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
+        "why": "360 ONE Asset backs the Delhi NCR fibre builder as rivals pour hundreds of millions into AI-ready networks."
       }
     ]
   },
@@ -144,25 +142,24 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Startup IPO Party Fizzles: Why 2026 Did Not Match The Highs Of 2025",
+        "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
         "source": "Inc42",
-        "url": "https://inc42.com/features/startup-ipo-party-fizzles-why-2026-did-not-match-the-highs-of-2025/",
-        "img": "https://asset.inc42.com/2026/12/IPO-reverse-YIR_Social.jpg",
-        "why": "New-age IPO proceeds fell 42% to about ₹23,000 Cr; Amagi listed about 38% below its last private valuation."
+        "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
+        "img": "https://asset.inc42.com/2026/12/soc-32-1.jpg",
+        "why": "Buys 55.59% at ₹110 a share plus a 26% open offer; first closing expected by April 15, 2027."
       },
       {
-        "title": "PRISM IPO: OYO parent's ₹3,350 Cr issue opens",
+        "title": "Atomberg IPO: Issue Oversubscribed On Day 2, NIIs Lead Demand",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/prism-ipo-issue-subscribed-20-on-day-1-so-far/",
-        "img": "https://asset.inc42.com/2025/10/oyo-featured-.jpg",
-        "why": "An all-fresh issue priced at ₹12–13; bidding closes December 15 with listing expected December 18."
+        "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far",
+        "why": "The ₹1,329.4 Cr issue, priced at ₹120–127, drew strong retail and non-institutional bids by day 2."
       },
       {
-        "title": "InCred IPO Closes With 4.41X Oversubscription",
+        "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/incred-ipo-subscribed-1-12x-on-final-day-so-far-qibs-lead-demand/",
-        "img": "https://asset.inc42.com/2026/12/InCred-Social-2.jpg",
-        "why": "The ₹1,494 Cr issue drew 13X from institutions but under 1X from retail; listing is set for December 16."
+        "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%E2%82%B9424-cr-from-anchor-investors/",
+        "img": "https://asset.inc42.com/2026/12/soc-27.jpg",
+        "why": "The ₹1,418 Cr issue closed December 14 at a ₹170–179 band, with listing tentatively set for December 17."
       }
     ]
   }
@@ -170,53 +167,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Mon 14 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Tue 15 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +341,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sat 19 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +428,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Midnight Request Line",
-    "artist": "Skream",
-    "id": "5FbqI4BGhhKMykDiLoJSad",
-    "why": "A landmark of mid-2000s Croydon dubstep, carrying the UK rave energy of your recent Prodigy plays into slower, heavier bass."
+    "title": "Cherry",
+    "artist": "Daphni",
+    "id": "7qdthSAP02SdvLGisBEVtI",
+    "why": "Daphni is Dan Snaith's (Caribou) club alias: a looping, hypnotic house cut that sits right beside your recent Four Tet and Floating Points plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -442,59 +439,59 @@ const MUSIC = {
     "date": "2026-12-14"
   },
   "lately": [
-    "The Prodigy",
-    "Arctic Monkeys",
-    "Hiroshi Yoshimura",
-    "The Kyoto Connection",
-    "Nmesh",
-    "architecture in tokyo"
+    "Four Tet",
+    "Leon Vynehall",
+    "Bicep",
+    "Floating Points",
+    "Burial",
+    "Kiasmos"
   ]
 };
 
 const LEARN = {
-  "term": "Radius hierarchy: ordering fillets from large to small",
-  "body": "Radius hierarchy is the practice of deciding fillet sizes in order, from the large radii that define a product's main volumes down to the secondary blends and the small edge breaks that finish it. Building the largest radii first matters in CAD, because a small fillet applied early can make a later, larger one fail or leave messy setbacks where three blends meet at a corner. Visually, a clear step between levels, often two to three times smaller each time, lets the eye read primary, secondary and tertiary form instead of a uniform 'soap bar' softness. A constant-radius fillet is only tangent (G1) to its neighbours, so on glossy primary surfaces designers often swap it for a curvature-continuous blend and keep constant radii for secondary and functional edges. The belief that generous radii always look friendlier and cost less is overstated: in moulding, larger radii help flow and reduce stress, but they also eat internal volume, soften parting-line definition and can make a product look generic.",
+  "term": "Ribs and bosses: stiffness without sink marks",
+  "body": "In an injection-moulded part, ribs add bending stiffness without thickening the whole wall, because stiffness grows with the cube of section height while material grows only linearly. The usual rule is a rib thickness of about 50–60% of the nominal wall (lower for sink-prone semi-crystalline resins), a height of no more than about three times the wall, at least 0.5° of draft per side and a small root radius of roughly 0.25–0.5 of the wall. Ribs are spaced at least two to three wall thicknesses apart so the tool steel between them can be cooled and the plastic can fill. Screw bosses follow the same logic: the boss wall stays under about 60% of the nominal wall, its outer diameter is typically about twice the hole, and it is tied to nearby walls with gussets or ribs rather than standing free as a thick lump. The idea that more and taller ribs always help is overstated: tall thin ribs short-shot, trap gas and warp parts, and any rib too thick for the wall shows up as a sink mark on the cosmetic A-side.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "R1 large",
-        "note": "Main volumes: set first, define the stance",
+        "label": "t",
+        "note": "Nominal wall: everything is sized from it"
+      },
+      {
+        "label": "0.5–0.6t",
+        "note": "Rib thickness, so the A-side doesn't sink",
         "hl": true
       },
       {
-        "label": "R2 mid",
-        "note": "Secondary breaks, roughly 2–3x smaller"
+        "label": "≤ 3t",
+        "note": "Rib height before fill and warp suffer"
       },
       {
-        "label": "R3 small",
-        "note": "Tertiary details, buttons and lips"
-      },
-      {
-        "label": "Edge brk",
-        "note": "Tiny breaks so edges catch light, not cut"
+        "label": "≥ 2–3t",
+        "note": "Rib spacing so the tool can be cooled"
       }
     ],
-    "caption": "Fillet big to small: each step clearly smaller"
+    "caption": "Size ribs from the wall: thin, short, well spaced"
   },
   "past": [
+    "Radius hierarchy: ordering fillets from large to small",
     "Gaussian curvature: synclastic, anticlastic, developable",
     "Munsell colour: hue, value and chroma",
     "Mould texture: VDI 3400 grades and draft",
-    "The Kano model: must-bes, performance and delight",
-    "Design for disassembly"
+    "The Kano model: must-bes, performance and delight"
   ]
 };
 
 const DESIGN = {
-  "name": "Artemide Tolomeo desk lamp",
-  "designer": "Michele De Lucchi and Giancarlo Fassina (for Artemide)",
-  "year": "1987",
-  "why": "Its jointed, spring-balanced aluminium arm holds the head wherever it is placed, and the mechanism is pared down so far that the structure itself becomes the lamp's form. One arm system grew into a family of sizes, bases and mounts, a big reason it has stayed in production for decades.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Artemide_Tolomeo_(5950584089).jpg?width=1200",
+  "name": "Olympus OM-1 camera",
+  "designer": "Yoshihisa Maitani (Olympus)",
+  "year": "1972",
+  "why": "Maitani cut the bulk of the 1960s SLR by moving the shutter-speed ring to the lens mount and using a smaller, air-damped mirror, giving a full system camera far smaller and quieter than its rivals. The compact body was the start of a whole modular system of lenses, motor drives and backs, proving that miniaturisation could be a product strategy rather than a compromise.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympus_OM-1_with_a_FZuiko_Auto-S_50mm_f-1.8_lens.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Artemide_Tolomeo_(5950584089).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Olympus_OM-1_with_a_FZuiko_Auto-S_50mm_f-1.8_lens.jpg"
   }
 };
 
