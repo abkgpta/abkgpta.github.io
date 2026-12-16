@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "note": "Topics that drive the daily news. 'stated' came from Abhik directly; 'inferred' were picked up from his notes and chats and can be removed anytime.",
   "interests": [
     {
@@ -39,12 +39,6 @@
       "why": "industrial design portfolio, nNode branding work"
     },
     {
-      "topic": "Wearable tech and neurotech",
-      "source": "inferred",
-      "weight": 0.5,
-      "why": "portfolio: EEG/fNIRS athlete project, Dash MP3 player for runners, recent cortX coach app work"
-    },
-    {
       "topic": "3D, CAD and 3D printing for designers",
       "source": "inferred",
       "weight": 0.55,
@@ -67,6 +61,12 @@
       "source": "inferred",
       "weight": 0.65,
       "why": "grip-atlas and palmable-device research in late November, then a Teenage Engineering UX study in early December"
+    },
+    {
+      "topic": "Rider and driver assist electronics",
+      "source": "inferred",
+      "weight": 0.45,
+      "why": "planning a DIY camera and sensor rig to get coaching feedback on riding, and later driving"
     }
   ]
 }

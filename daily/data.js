@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "15 Dec 2026, 6:52 AM IST";
+const UPDATED = "16 Dec 2026, 7:04 AM IST";
 
 const QUOTE = {
-  "text": "Design is not for philosophy, it's for life.",
-  "author": "Issey Miyake"
+  "text": "Design is the method of putting form and content together.",
+  "author": "Paul Rand"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "FADA: India two-wheeler sales rise by 28 percent compared to 2025",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/fada-india-two-wheeler-sales-rise-by-28-percent-compared-to-2025-441580",
-        "img": "https://asset.autocarindia.com/static/news/images/20261214_105715_d732f37b.jpg",
-        "why": "November retail hit 33.85 lakh units; Hero led with 35.3% share and EVs rose to 6.6% of sales."
+        "title": "Dual ABS, Twin Helmets Mandatory With All 2W From April 2028 – Govt Plans",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/dual-abs-twin-helmets-mandatory-with-all-2w-from-april-2028-govt-plans-12563442.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/india-two-wheeler-sales-exports-splendor-top-1.jpg",
+        "why": "Draft rule would make ABS standard on all L2 bikes above 50cc from April 2028, plus two helmets per sale."
       },
       {
-        "title": "TVS '82 Legacy Series Debuts: Custom Builds On Ronin, Apache RR, RTR, RTX",
-        "source": "RushLane",
-        "url": "https://rushlane.com/tvs-82-legacy-series-debuts-custom-builds-on-ronin-apache-rr-rtr-rtx-12563369.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-82-series-custom-bikes-showcased-5.jpg",
-        "why": "Four customs built with Smoked Garage to mark TVS Racing's 1982 origins, unveiled at MotoSoul 6.0 in Goa."
+        "title": "Ducati selects Fernandez to replace retired Marquez",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757/",
+        "img": "https://cdn-1.motorsport.com/images/amp/24QeLoNY/s6/marc-marquez-ducati-team-raul-.jpg",
+        "why": "Trackhouse releases Raul Fernandez on a two-year Ducati deal, likely opening a seat for Moto2 champion Manu Gonzalez."
       },
       {
-        "title": "TVS Ronin Pangong Teal, Apache RTX Dolomite Beige Launched From Rs 1.66 Lakh",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/tvs-ronin-pangong-teal-apache-rtx-dolomite-beige-launch-12563370.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-tvs-Apache-RTX-Dolomite-Beige-Launch-1.jpg",
-        "why": "New colours on top variants: Ronin at ₹1,65,670 and Apache RTX at ₹2,21,500, ex-showroom Delhi."
+        "title": "MotoGP to introduce exclusive paddock from 2027",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/motogp-to-introduce-exclusive-paddock-from-2027/10882688/",
+        "img": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
+        "why": "The premier class gets a separate paddock for sponsors and riders, phased in at circuits with room for it."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "3 New JSW Motors EVs To Launch In 2027, Including Chery Q: Report",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/3-new-jsw-motors-evs-to-launch-in-2027-including-chery-q-report-12563367.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/chery-q-electric-hatchback-india-launch.jpg",
-        "why": "Chery-based EVs start as CKD kits, with JSW aiming for 70% localisation within a year of each launch."
+        "title": "2027 MG Comet facelift to get larger 24kWh battery",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/2027-mg-comet-facelift-to-get-larger-24kwh-battery-441582",
+        "img": "https://asset.autocarindia.com/static/news/images/20261215_070455_06cf8e19.png",
+        "why": "An LFP pack replaces today's 17.3kWh unit; expect a small premium over the current ₹7.90–9.90 lakh."
       },
       {
-        "title": "Tata Punch Records 9 Lakh Sales In 5 Years: New Milestone",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/tata-punch-records-9-lakh-sales-in-5-years-new-milestone-12563336.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/01/2026-tata-punch-facelift-first-drive-review.jpg",
-        "why": "Fastest SUV to 9 lakh across ICE, CNG and EV; Punch EV recently crossed 5,000 monthly sales."
+        "title": "BMW to unveil electric M3 on January 6",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/bmw-to-unveil-electric-m3-on-january-6-441583",
+        "img": "https://asset.autocarindia.com/static/news/images/20261215_071355_a134541f.jpg",
+        "why": "M division's first EV debuts at CES on 800V Neue Klasse hardware, with four motors and about 850hp expected."
       },
       {
-        "title": "Renault, Nissan Sales Breakup Nov 2026: Duster Double, Tekton New Low",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/renault-nissan-sales-breakup-nov-2026-duster-double-tekton-new-low-12563362.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/renault-duster-hybrid-launch-price-5.jpg",
-        "why": "Duster more than doubled to 1,347 in its first hybrid month, while Nissan Tekton fell to 194."
+        "title": "Mercedes-Benz S 680 Guard launched at Rs 12.90 crore",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/mercedes-benz-s-680-guard-launched-at-rs-1290-crore-441576",
+        "img": "https://asset.autocarindia.com/static/news/images/20261214_095046_fd9a5105.jpg",
+        "why": "VR10-armoured V12 sedan weighs 4,180kg and drops features like rear-axle steering and the sunroof to save weight."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "U.S. Restricts Exports of Critical Quantum Computing Technologies",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/14/u-s-restricts-exports-of-critical-quantum-computing-technologies/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/9218312.jpg",
-        "why": "Worldwide licences now needed for large cryo-coolers, chip design software and more, effective December 15."
+        "title": "German startup builds quantum chips with built-in error protection",
+        "source": "Interesting Engineering",
+        "url": "https://interestingengineering.com/innovation/quantum-chips-prevent-computing-errors",
+        "img": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum_1.jpg",
+        "why": "TUM spin-off Peak Quantum is part of an EU Chips Act pilot line for superconducting circuits in Garching."
       },
       {
-        "title": "C12 Reports Three Advances in Carbon Nanotube Quantum Computing",
+        "title": "Quantinuum Invests $40 Million in Monarch Quantum",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/14/c12-three-advances-carbon-nanotube-quantum-computing/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_20-31.png",
-        "why": "Charge noise now near its error-correction threshold, and four nanotube devices share one chip resonator."
+        "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_18-25.png",
+        "why": "Convertible notes, with a $20M option, take the San Diego photonics firm's growth capital to $95M."
       },
       {
-        "title": "QuamCore Secures $34 Million in Series A-1 Funding",
+        "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/14/quamcore-raises-34-million-superconducting-quantum-computer/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-14_21-01.png",
-        "why": "The Israeli firm targets a 128-qubit compact superconducting system demo by end-2027; total funding $69 million."
+        "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_17-30.png",
+        "why": "A molecule's electron spin read optically without cryogenics, aimed at chip fault inspection and magnetic navigation."
       }
     ]
   },
@@ -118,23 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
+        "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing",
-        "img": "https://asset.inc42.com/2026/12/nabhdrishti_founders_1200x675.jpg",
-        "why": "Building an 85,000 sq ft plant near Bengaluru airport, targeting 1,000 engines a month by December 2027."
+        "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+        "img": "https://asset.inc42.com/2026/12/Untitled-Design-21.png",
+        "why": "Elevation Capital leads the round for a system linking sensors, drones and command systems for Indian defence."
       },
       {
-        "title": "Toy Maker Skillmatics Raises ₹600 Cr From Premji Invest, Sofina",
+        "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/toy-maker-skillmatics-raises-%E2%82%B9600-cr-from-premji-invest-sofina",
-        "why": "A $65 Mn round for the profitable educational-games maker, which says it grew at a 53% CAGR over three years."
+        "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
+        "img": "https://asset.inc42.com/2026/12/humanizetech-funding-social-.png",
+        "why": "First institutional round for agentic AI that automates ERP, CRM and BPM work, funding expansion abroad."
       },
       {
-        "title": "Constl Raises $60 Mn To Scale Fibre Connectivity For AI, Data Centres",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/constl-raises-60-mn-to-scale-fibre-connectivity-for-ai-data-centres/",
-        "why": "360 ONE Asset backs the Delhi NCR fibre builder as rivals pour hundreds of millions into AI-ready networks."
+        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg",
+        "why": "YC-backed ad-funded AI assistant reports over 1M users and a $7.5M run rate growing 10% a week."
       }
     ]
   },
@@ -142,24 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "ixigo To Acquire Majority Stake In Yatra India For Up To ₹1,408 Cr",
+        "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ixigo-to-acquire-majority-stake-in-yatra-india-for-up-to-%e2%82%b91408-cr/",
-        "img": "https://asset.inc42.com/2026/12/soc-32-1.jpg",
-        "why": "Buys 55.59% at ₹110 a share plus a 26% open offer; first closing expected by April 15, 2027."
+        "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
+        "img": "https://asset.inc42.com/2026/06/flipkart-walmart-social-1.png",
+        "why": "Shopsy's daily orders reportedly fell to about 50,000 from 3–4 lakh; Cleartrip is also under review."
       },
       {
-        "title": "Atomberg IPO: Issue Oversubscribed On Day 2, NIIs Lead Demand",
+        "title": "Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/atomberg-ipo-issue-oversubscribed-9x-on-day-2-so-far",
-        "why": "The ₹1,329.4 Cr issue, priced at ₹120–127, drew strong retail and non-institutional bids by day 2."
+        "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
+        "img": "https://asset.inc42.com/2026/12/Atomberg-Financials-social-1.png",
+        "why": "The fan and appliance maker's ₹1,329.57 Cr issue drew heavy institutional demand; listing is set for December 18."
       },
       {
-        "title": "IPO-Bound Fibe Nets ₹424 Cr From Anchor Investors",
+        "title": "OYO Parent PRISM's IPO Closes With 1.74X Subscription",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ipo-bound-fibe-nets-%E2%82%B9424-cr-from-anchor-investors/",
-        "img": "https://asset.inc42.com/2026/12/soc-27.jpg",
-        "why": "The ₹1,418 Cr issue closed December 14 at a ₹170–179 band, with listing tentatively set for December 17."
+        "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
+        "img": "https://asset.inc42.com/2025/10/oyo-featured-.jpg",
+        "why": "The ₹3,350 Cr issue at ₹12–13 values PRISM at about ₹23,000 Cr; listing expected December 18."
       }
     ]
   }
@@ -167,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Tue 15 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Wed 16 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -386,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sun 20 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -428,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Cherry",
-    "artist": "Daphni",
-    "id": "7qdthSAP02SdvLGisBEVtI",
-    "why": "Daphni is Dan Snaith's (Caribou) club alias: a looping, hypnotic house cut that sits right beside your recent Four Tet and Floating Points plays."
+    "title": "Turnmills",
+    "artist": "Maribou State",
+    "id": "5m4o1robU6yTvFDXXSrH0F",
+    "why": "A warm, melodic UK electronic cut from Maribou State's Kingdoms In Colour, close to the Jamie xx and George FitzGerald in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -439,59 +442,59 @@ const MUSIC = {
     "date": "2026-12-14"
   },
   "lately": [
-    "Four Tet",
-    "Leon Vynehall",
-    "Bicep",
-    "Floating Points",
-    "Burial",
-    "Kiasmos"
+    "Jamie xx",
+    "Orbital",
+    "George FitzGerald",
+    "The Field",
+    "Caribou",
+    "Moderat"
   ]
 };
 
 const LEARN = {
-  "term": "Ribs and bosses: stiffness without sink marks",
-  "body": "In an injection-moulded part, ribs add bending stiffness without thickening the whole wall, because stiffness grows with the cube of section height while material grows only linearly. The usual rule is a rib thickness of about 50–60% of the nominal wall (lower for sink-prone semi-crystalline resins), a height of no more than about three times the wall, at least 0.5° of draft per side and a small root radius of roughly 0.25–0.5 of the wall. Ribs are spaced at least two to three wall thicknesses apart so the tool steel between them can be cooled and the plastic can fill. Screw bosses follow the same logic: the boss wall stays under about 60% of the nominal wall, its outer diameter is typically about twice the hole, and it is tied to nearby walls with gussets or ribs rather than standing free as a thick lump. The idea that more and taller ribs always help is overstated: tall thin ribs short-shot, trap gas and warp parts, and any rib too thick for the wall shows up as a sink mark on the cosmetic A-side.",
+  "term": "Curvature combs: reading a curve before the surface",
+  "body": "A curvature comb draws spines perpendicular to a curve, each one scaled to the curvature (1/radius) at that point, so it previews how a highlight will travel across the finished surface. A comb whose outline changes smoothly means G2 or better; a sudden jump in spine length at a joint means the curves only meet at G1 (tangent), which reads as a kinked reflection even though the edge looks smooth in wireframe. Where the spines flip to the other side of the curve there is an inflection, a change from convex to concave; unplanned inflections are what make panels look wavy, so they are either placed deliberately or designed out. Clean combs usually come from few control points evenly spaced on a low-degree span, which is why surfacing practice favours simple curves over dense, over-fitted ones. The comb is a check on edges, not the final word: good combs on every boundary still don't guarantee a clean patch, so it is always paired with zebra or highlight analysis on the surface itself.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "t",
-        "note": "Nominal wall: everything is sized from it"
+        "label": "G0",
+        "note": "Curves touch: comb shows a hard break"
       },
       {
-        "label": "0.5–0.6t",
-        "note": "Rib thickness, so the A-side doesn't sink",
+        "label": "G1",
+        "note": "Tangent: spine length jumps at the join"
+      },
+      {
+        "label": "G2",
+        "note": "Curvature matched: comb outline is smooth",
         "hl": true
       },
       {
-        "label": "≤ 3t",
-        "note": "Rib height before fill and warp suffer"
-      },
-      {
-        "label": "≥ 2–3t",
-        "note": "Rib spacing so the tool can be cooled"
+        "label": "Inflect",
+        "note": "Spines flip side: convex turns concave"
       }
     ],
-    "caption": "Size ribs from the wall: thin, short, well spaced"
+    "caption": "Read the comb before you build the surface"
   },
   "past": [
+    "Ribs and bosses: stiffness without sink marks",
     "Radius hierarchy: ordering fillets from large to small",
     "Gaussian curvature: synclastic, anticlastic, developable",
     "Munsell colour: hue, value and chroma",
-    "Mould texture: VDI 3400 grades and draft",
-    "The Kano model: must-bes, performance and delight"
+    "Mould texture: VDI 3400 grades and draft"
   ]
 };
 
 const DESIGN = {
-  "name": "Olympus OM-1 camera",
-  "designer": "Yoshihisa Maitani (Olympus)",
-  "year": "1972",
-  "why": "Maitani cut the bulk of the 1960s SLR by moving the shutter-speed ring to the lens mount and using a smaller, air-damped mirror, giving a full system camera far smaller and quieter than its rivals. The compact body was the start of a whole modular system of lenses, motor drives and backs, proving that miniaturisation could be a product strategy rather than a compromise.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Olympus_OM-1_with_a_FZuiko_Auto-S_50mm_f-1.8_lens.jpg?width=1200",
+  "name": "Volkswagen Beetle (Type 1)",
+  "designer": "Ferdinand Porsche, with body by Erwin Komenda",
+  "year": "1938",
+  "why": "Every shape on the Beetle serves the package: a rear air-cooled flat-four, a backbone chassis and a single rounded shell that is strong, aerodynamic for its day and simple to press. The form barely changed over a production run of more than 21 million cars, proving how far a clear, honest silhouette can carry a product.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_View_of_the_Volkswagen_Beetle.JPG?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Olympus_OM-1_with_a_FZuiko_Auto-S_50mm_f-1.8_lens.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Side_View_of_the_Volkswagen_Beetle.JPG"
   }
 };
 
