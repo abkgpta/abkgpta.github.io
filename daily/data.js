@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "16 Dec 2026, 7:04 AM IST";
+const UPDATED = "17 Dec 2026, 6:58 AM IST";
 
 const QUOTE = {
-  "text": "Design is the method of putting form and content together.",
-  "author": "Paul Rand"
+  "text": "Make something people want.",
+  "author": "Paul Graham"
 };
 
 const NOW = [
@@ -37,28 +37,54 @@ const NOW = [
 
 const NEWS = [
   {
+    "topic": "Indian business",
+    "stories": [
+      {
+        "title": "India-EU FTA signed, car import duties to come down",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/industry/india-eu-fta-signed-car-import-duties-to-come-down-441604",
+        "img": "https://asset.autocarindia.com/static/news/images/20261216_165133_13e7ed30.jpg",
+        "why": "A 1 lakh-car yearly quota for European cars starts at 30–35% duty, falling to 10% by year five."
+      },
+      {
+        "title": "Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing Unit",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/tata-to-invest-rs-4000-crore-in-new-sanand-manufacturing-unit-12563536.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2024/05/tata-nexon-sanand-plant-tour-2024-1.jpg",
+        "why": "New Gujarat unit due in 2028, part of Tata's push to 13 lakh vehicles a year by FY31."
+      },
+      {
+        "title": "Maruti 2027 Price Hike Up To Rs 30,000 Announced",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/maruti-2027-price-hike-up-to-rs-30000-announced-details-12563510.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg",
+        "why": "January increase on select models, citing input costs; Maruti held 42.72% share in November."
+      }
+    ]
+  },
+  {
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Dual ABS, Twin Helmets Mandatory With All 2W From April 2028 – Govt Plans",
+        "title": "2027 Triumph Tiger 900 range launched from Rs 14.75 lakh",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/2027-triumph-tiger-900-range-revealed-441590",
+        "img": "https://asset.autocarindia.com/static/news/images/20261215_134544_e17a2462.jpg",
+        "why": "Pro models add radar-based adaptive cruise and blind-spot assist; suspension moves from Marzocchi to Showa."
+      },
+      {
+        "title": "Updated Yamaha MT-15 India launch soon",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/updated-yamaha-mt-15-india-launch-soon-441597",
+        "img": "https://asset.autocarindia.com/static/news/images/20261216_101259_13ef155b.jpeg",
+        "why": "MT-125-style face with a central projector, revised tank and seat; the 155cc engine is expected unchanged."
+      },
+      {
+        "title": "Honda QC3 Electric Scooter Reaches Showrooms, Deliveries Soon",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/dual-abs-twin-helmets-mandatory-with-all-2w-from-april-2028-govt-plans-12563442.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/india-two-wheeler-sales-exports-splendor-top-1.jpg",
-        "why": "Draft rule would make ABS standard on all L2 bikes above 50cc from April 2028, plus two helmets per sale."
-      },
-      {
-        "title": "Ducati selects Fernandez to replace retired Marquez",
-        "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/ducati-selects-fernandez-to-replace-retired-marquez/10882757/",
-        "img": "https://cdn-1.motorsport.com/images/amp/24QeLoNY/s6/marc-marquez-ducati-team-raul-.jpg",
-        "why": "Trackhouse releases Raul Fernandez on a two-year Ducati deal, likely opening a seat for Moto2 champion Manu Gonzalez."
-      },
-      {
-        "title": "MotoGP to introduce exclusive paddock from 2027",
-        "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/motogp-to-introduce-exclusive-paddock-from-2027/10882688/",
-        "img": "https://cdn-1.motorsport.com/images/amp/6xEwWMm0/s6/paddock.jpg",
-        "why": "The premier class gets a separate paddock for sponsors and riders, phased in at circuits with room for it."
+        "url": "https://www.rushlane.com/honda-qc3-electric-scooter-reach-showroom-deliveries-soon-12563539.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-qc3-reach-showrooms-delivery-starts-soon.jpg",
+        "why": "₹1.35 lakh scooter with a fixed 3kWh battery and 145km certified range, first in five cities."
       }
     ]
   },
@@ -66,25 +92,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "2027 MG Comet facelift to get larger 24kWh battery",
+        "title": "Scoop! Nissan Patrol India bookings to open in January 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/2027-mg-comet-facelift-to-get-larger-24kwh-battery-441582",
-        "img": "https://asset.autocarindia.com/static/news/images/20261215_070455_06cf8e19.png",
-        "why": "An LFP pack replaces today's 17.3kWh unit; expect a small premium over the current ₹7.90–9.90 lakh."
+        "url": "https://www.autocarindia.com/car-news/scoop-nissan-patrol-india-bookings-to-open-in-january-2027-441593",
+        "img": "https://asset.autocarindia.com/static/news/images/20261216_065159_934e0663.jpg",
+        "why": "CBU Y63 Patrol with a 425hp twin-turbo V6, imported by demand rather than a fixed allocation."
       },
       {
-        "title": "BMW to unveil electric M3 on January 6",
+        "title": "Mercedes-AMG GLC 53 Electric revealed with up to 680hp",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/bmw-to-unveil-electric-m3-on-january-6-441583",
-        "img": "https://asset.autocarindia.com/static/news/images/20261215_071355_a134541f.jpg",
-        "why": "M division's first EV debuts at CES on 800V Neue Klasse hardware, with four motors and about 850hp expected."
+        "url": "https://www.autocarindia.com/car-news/mercedes-amg-glc-53-electric-revealed-with-up-to-680hp-441592",
+        "img": "https://asset.autocarindia.com/static/news/images/20261216_064331_c63e6e49.jpg",
+        "why": "Same 94kWh pack as the GLC 400, with 330kW DC charging and a claimed 3.3s 0–100kph."
       },
       {
-        "title": "Mercedes-Benz S 680 Guard launched at Rs 12.90 crore",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/mercedes-benz-s-680-guard-launched-at-rs-1290-crore-441576",
-        "img": "https://asset.autocarindia.com/static/news/images/20261214_095046_fd9a5105.jpg",
-        "why": "VR10-armoured V12 sedan weighs 4,180kg and drops features like rear-axle steering and the sunroof to save weight."
+        "title": "Nissan Skyline Debuts – 3L Twin-Turbo V6, Manual, RWD",
+        "source": "RushLane",
+        "url": "https://www.rushlane.com/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd-12563495.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg",
+        "why": "14th-gen sedan keeps a manual and rear drive, with styling drawn from the 10th-generation car."
       }
     ]
   },
@@ -92,25 +118,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "German startup builds quantum chips with built-in error protection",
-        "source": "Interesting Engineering",
-        "url": "https://interestingengineering.com/innovation/quantum-chips-prevent-computing-errors",
-        "img": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/quantum_1.jpg",
-        "why": "TUM spin-off Peak Quantum is part of an EU Chips Act pilot line for superconducting circuits in Garching."
+        "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
+        "source": "SiliconANGLE",
+        "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
+        "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-06-38-15.png",
+        "why": "Valued at $20.6B, it also showed π1, an 8B-parameter model built from scratch for robot actions."
       },
       {
-        "title": "Quantinuum Invests $40 Million in Monarch Quantum",
+        "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/15/quantinuum-invests-40-million-monarch-quantum/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_18-25.png",
-        "why": "Convertible notes, with a $20M option, take the San Diego photonics firm's growth capital to $95M."
+        "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-18.png",
+        "why": "Compiles programs that took hours on v0.45 in about three minutes on a laptop, in open beta."
       },
       {
-        "title": "NVision Demonstrates Room-Temperature Quantum Sensing with a Single Molecule",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/15/nvision-room-temperature-quantum-sensing-single-molecule/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_17-30.png",
-        "why": "A molecule's electron spin read optically without cryogenics, aimed at chip fault inspection and magnetic navigation."
+        "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
+        "img": "https://asset.inc42.com/2026/12/vyomic_soc.png",
+        "why": "Rainmatter-led round for a LEO navigation constellation that works without GPS, targeting 250 satellites by 2033."
       }
     ]
   },
@@ -118,51 +144,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+        "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
-        "img": "https://asset.inc42.com/2026/12/Untitled-Design-21.png",
-        "why": "Elevation Capital leads the round for a system linking sensors, drones and command systems for Indian defence."
+        "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
+        "img": "https://asset.inc42.com/2026/12/Aktoria-Robotics-Cofounder-SM.png",
+        "why": "Accel-led seed for a data layer for humanoids and mobile manipulators, run from a Noida robot facility."
       },
       {
-        "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+        "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ex-tech-mahindra-execs-ai-venture-humanizetech-ai-bags-%e2%82%b925-cr/",
-        "img": "https://asset.inc42.com/2026/12/humanizetech-funding-social-.png",
-        "why": "First institutional round for agentic AI that automates ERP, CRM and BPM work, funding expansion abroad."
+        "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
+        "img": "https://asset.inc42.com/2026/12/Untitled-Design-5.png",
+        "why": "Funds a Bengaluru plant above 1 million units a year; it says 100,000+ chargers are already deployed."
       },
       {
-        "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+        "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/founders-casual.jpg",
-        "why": "YC-backed ad-funded AI assistant reports over 1M users and a $7.5M run rate growing 10% a week."
-      }
-    ]
-  },
-  {
-    "topic": "Indian business",
-    "stories": [
-      {
-        "title": "Flipkart Weighs Shopsy Shutdown Amid Profitability Push",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/flipkart-weighs-shopsy-shutdown-amid-profitability-push/",
-        "img": "https://asset.inc42.com/2026/06/flipkart-walmart-social-1.png",
-        "why": "Shopsy's daily orders reportedly fell to about 50,000 from 3–4 lakh; Cleartrip is also under review."
-      },
-      {
-        "title": "Atomberg IPO Closes With 132.55X Subscription, NIIs Lead Demand",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/atomberg-ipo-subscribed-126-80x-on-day-3-niis-lead-demand/",
-        "img": "https://asset.inc42.com/2026/12/Atomberg-Financials-social-1.png",
-        "why": "The fan and appliance maker's ₹1,329.57 Cr issue drew heavy institutional demand; listing is set for December 18."
-      },
-      {
-        "title": "OYO Parent PRISM's IPO Closes With 1.74X Subscription",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/",
-        "img": "https://asset.inc42.com/2025/10/oyo-featured-.jpg",
-        "why": "The ₹3,350 Cr issue at ₹12–13 values PRISM at about ₹23,000 Cr; listing expected December 18."
+        "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+        "img": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg",
+        "why": "SEC filings show three $500M vehicles; recent bets include Cognition, Enigma and Mach Industries."
       }
     ]
   }
@@ -170,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Wed 16 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Thu 17 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Mon 21 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Turnmills",
-    "artist": "Maribou State",
-    "id": "5m4o1robU6yTvFDXXSrH0F",
-    "why": "A warm, melodic UK electronic cut from Maribou State's Kingdoms In Colour, close to the Jamie xx and George FitzGerald in your recent plays."
+    "title": "Enjoy Your Life",
+    "artist": "Romy",
+    "id": "2wwXXUy6P0TCqDNsU0ygm5",
+    "why": "Romy of The xx going full dancefloor on her solo album Mid Air, a close neighbour to the Jamie xx tracks you keep returning to."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -442,59 +442,59 @@ const MUSIC = {
     "date": "2026-12-14"
   },
   "lately": [
-    "Jamie xx",
-    "Orbital",
-    "George FitzGerald",
-    "The Field",
-    "Caribou",
-    "Moderat"
+    "Cocteau Twins",
+    "Bicep",
+    "Slowdive",
+    "Kiasmos",
+    "Skepta",
+    "BUNT."
   ]
 };
 
 const LEARN = {
-  "term": "Curvature combs: reading a curve before the surface",
-  "body": "A curvature comb draws spines perpendicular to a curve, each one scaled to the curvature (1/radius) at that point, so it previews how a highlight will travel across the finished surface. A comb whose outline changes smoothly means G2 or better; a sudden jump in spine length at a joint means the curves only meet at G1 (tangent), which reads as a kinked reflection even though the edge looks smooth in wireframe. Where the spines flip to the other side of the curve there is an inflection, a change from convex to concave; unplanned inflections are what make panels look wavy, so they are either placed deliberately or designed out. Clean combs usually come from few control points evenly spaced on a low-degree span, which is why surfacing practice favours simple curves over dense, over-fitted ones. The comb is a check on edges, not the final word: good combs on every boundary still don't guarantee a clean patch, so it is always paired with zebra or highlight analysis on the surface itself.",
+  "term": "Gloss units: specifying sheen in CMF",
+  "body": "Gloss is measured as specular reflectance in gloss units (GU) with a glossmeter, using the geometries in ISO 2813 and ASTM D523: 60° for most surfaces, 20° for high gloss (above about 70 GU at 60°) and 85° for matte finishes (below about 10 GU at 60°). Readings at different angles are not interchangeable, so a CMF spec must always name the geometry, for example \"5 GU @ 60°\"; a bare number is not a specification. High gloss is unforgiving: it reveals every sink mark, flow line and surface wave, while low gloss and texture hide them, which is why moulded housings are so often matte with a small glossy accent. Two parts in the same colour but different gloss read as a colour mismatch, because gloss changes how much white surface reflection mixes into what the eye sees, and dark colours show it most. Gloss also changes with use: matte textures burnish and turn shiny where hands rub, so approve samples after wear testing, not only fresh from the tool.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "G0",
-        "note": "Curves touch: comb shows a hard break"
+        "label": "85°",
+        "note": "Matte: below ~10 GU measured at 60°"
       },
       {
-        "label": "G1",
-        "note": "Tangent: spine length jumps at the join"
-      },
-      {
-        "label": "G2",
-        "note": "Curvature matched: comb outline is smooth",
+        "label": "60°",
+        "note": "Universal angle for mid-gloss surfaces",
         "hl": true
       },
       {
-        "label": "Inflect",
-        "note": "Spines flip side: convex turns concave"
+        "label": "20°",
+        "note": "High gloss: above ~70 GU measured at 60°"
+      },
+      {
+        "label": "Spec",
+        "note": "Always state the angle: 5 GU @ 60°"
       }
     ],
-    "caption": "Read the comb before you build the surface"
+    "caption": "A gloss number means nothing without its angle"
   },
   "past": [
+    "Curvature combs: reading a curve before the surface",
     "Ribs and bosses: stiffness without sink marks",
     "Radius hierarchy: ordering fillets from large to small",
     "Gaussian curvature: synclastic, anticlastic, developable",
-    "Munsell colour: hue, value and chroma",
-    "Mould texture: VDI 3400 grades and draft"
+    "Munsell colour: hue, value and chroma"
   ]
 };
 
 const DESIGN = {
-  "name": "Volkswagen Beetle (Type 1)",
-  "designer": "Ferdinand Porsche, with body by Erwin Komenda",
-  "year": "1938",
-  "why": "Every shape on the Beetle serves the package: a rear air-cooled flat-four, a backbone chassis and a single rounded shell that is strong, aerodynamic for its day and simple to press. The form barely changed over a production run of more than 21 million cars, proving how far a clear, honest silhouette can carry a product.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Side_View_of_the_Volkswagen_Beetle.JPG?width=1200",
+  "name": "Chemex Coffeemaker",
+  "designer": "Peter Schlumbohm",
+  "year": "1941",
+  "why": "Schlumbohm, a chemist, turned laboratory glassware into a single hourglass vessel that is both brewer and server, with a wooden collar tied by a leather thong as the only handle on the hot neck. Nothing is decorative and every part has a job, which is why it is in MoMA's collection and is still made in essentially the same form today.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemex_Coffeemaker.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Side_View_of_the_Volkswagen_Beetle.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Chemex_Coffeemaker.jpg"
   }
 };
 
@@ -570,6 +570,11 @@ const LAUNCHES = {
       "model": "Harley-Davidson X350T",
       "when": "Jan 2027 (expected)",
       "price": "~₹2 lakh (est.)"
+    },
+    {
+      "model": "Nissan Patrol (bookings open)",
+      "when": "Jan 2027",
+      "price": "~₹1.75 crore (est.)"
     }
   ],
   "source": {
@@ -577,4 +582,3 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
   }
 };
-
