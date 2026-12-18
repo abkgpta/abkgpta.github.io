@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "17 Dec 2026, 6:58 AM IST";
+const UPDATED = "18 Dec 2026, 6:58 AM IST";
 
 const QUOTE = {
-  "text": "Make something people want.",
-  "author": "Paul Graham"
+  "text": "Content precedes design. Design in the absence of content is not design, it's decoration.",
+  "author": "Jeffrey Zeldman"
 };
 
 const NOW = [
@@ -37,54 +37,28 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Indian business",
-    "stories": [
-      {
-        "title": "India-EU FTA signed, car import duties to come down",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/india-eu-fta-signed-car-import-duties-to-come-down-441604",
-        "img": "https://asset.autocarindia.com/static/news/images/20261216_165133_13e7ed30.jpg",
-        "why": "A 1 lakh-car yearly quota for European cars starts at 30–35% duty, falling to 10% by year five."
-      },
-      {
-        "title": "Tata To Invest Rs 4,000 Crore In New Sanand Manufacturing Unit",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/tata-to-invest-rs-4000-crore-in-new-sanand-manufacturing-unit-12563536.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2024/05/tata-nexon-sanand-plant-tour-2024-1.jpg",
-        "why": "New Gujarat unit due in 2028, part of Tata's push to 13 lakh vehicles a year by FY31."
-      },
-      {
-        "title": "Maruti 2027 Price Hike Up To Rs 30,000 Announced",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/maruti-2027-price-hike-up-to-rs-30000-announced-details-12563510.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-maruti-baleno-review-tracking-2.jpg",
-        "why": "January increase on select models, citing input costs; Maruti held 42.72% share in November."
-      }
-    ]
-  },
-  {
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "2027 Triumph Tiger 900 range launched from Rs 14.75 lakh",
+        "title": "Proposed ABS rules could increase two-wheeler prices by up to 10 percent",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/2027-triumph-tiger-900-range-revealed-441590",
-        "img": "https://asset.autocarindia.com/static/news/images/20261215_134544_e17a2462.jpg",
-        "why": "Pro models add radar-based adaptive cruise and blind-spot assist; suspension moves from Marzocchi to Showa."
+        "url": "https://www.autocarindia.com/industry/proposed-abs-rules-could-increase-two-wheeler-prices-by-up-to-10-percent-441612",
+        "img": "https://asset.autocarindia.com/static/news/images/20261217_113312_1ce1783c.jpeg",
+        "why": "Draft rule makes ABS mandatory on all two-wheelers built from April 2028; comments open for 30 days."
       },
       {
-        "title": "Updated Yamaha MT-15 India launch soon",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/updated-yamaha-mt-15-india-launch-soon-441597",
-        "img": "https://asset.autocarindia.com/static/news/images/20261216_101259_13ef155b.jpeg",
-        "why": "MT-125-style face with a central projector, revised tank and seat; the 155cc engine is expected unchanged."
+        "title": "Honda patent reveals motorcycle lane-keeping tech that can steer for you",
+        "source": "Visordown",
+        "url": "https://www.visordown.com/news/honda-patent-reveals-motorcycle-lane-keeping-tech-can-steer-you",
+        "img": "https://www.visordown.com/sites/default/files/2026-12/screenshot-2026-12-16-at-13.48.05.png",
+        "why": "Surround-view camera and IMU predict the bike's path and add steering corrections; a switch turns it off."
       },
       {
-        "title": "Honda QC3 Electric Scooter Reaches Showrooms, Deliveries Soon",
+        "title": "Top 10 Motorcycles Nov 2026 – Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn",
         "source": "RushLane",
-        "url": "https://www.rushlane.com/honda-qc3-electric-scooter-reach-showroom-deliveries-soon-12563539.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-honda-qc3-reach-showrooms-delivery-starts-soon.jpg",
-        "why": "₹1.35 lakh scooter with a fixed 3kWh battery and 145km certified range, first in five cities."
+        "url": "https://www.rushlane.com/top-10-motorcycles-nov-2026-splendor-shine-pulsar-deluxe-12563593.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2025/06/2025-tvs-apache-rtr-200-4v-launch-price.jpg",
+        "why": "Domestic motorcycle sales fell 9.52% year on year in November while exports rose; Splendor still leads."
       }
     ]
   },
@@ -92,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Scoop! Nissan Patrol India bookings to open in January 2027",
+        "title": "1,604hp BYD Denza Z becomes fastest production EV around Nurburgring",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/scoop-nissan-patrol-india-bookings-to-open-in-january-2027-441593",
-        "img": "https://asset.autocarindia.com/static/news/images/20261216_065159_934e0663.jpg",
-        "why": "CBU Y63 Patrol with a 425hp twin-turbo V6, imported by demand rather than a fixed allocation."
+        "url": "https://www.autocarindia.com/car-news/1604hp-byd-denza-z-becomes-fastest-production-ev-around-nurburgring-441616",
+        "img": "https://asset.autocarindia.com/static/news/images/20261217_135332_c51c6522.jpg",
+        "why": "A 6:50.964 Nordschleife lap beat the previous production-EV record by about 4.6 seconds."
       },
       {
-        "title": "Mercedes-AMG GLC 53 Electric revealed with up to 680hp",
+        "title": "Maruti Y43 compact SUV spied testing for the first time",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/mercedes-amg-glc-53-electric-revealed-with-up-to-680hp-441592",
-        "img": "https://asset.autocarindia.com/static/news/images/20261216_064331_c63e6e49.jpg",
-        "why": "Same 94kWh pack as the GLC 400, with 330kW DC charging and a claimed 3.3s 0–100kph."
+        "url": "https://www.autocarindia.com/car-news/maruti-y43-compact-suv-spied-testing-for-the-first-time-441608",
+        "img": "https://asset.autocarindia.com/static/news/images/20261217_083710_d06a1f18.jpg",
+        "why": "A sub-Brezza SUV aimed at the Punch and Exter, expected in the second half of 2027."
       },
       {
-        "title": "Nissan Skyline Debuts – 3L Twin-Turbo V6, Manual, RWD",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd-12563495.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg",
-        "why": "14th-gen sedan keeps a manual and rear drive, with styling drawn from the 10th-generation car."
+        "title": "Next-gen BMW M3 ICE design previewed via patent filing",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/next-gen-bmw-m3-ice-design-previewed-via-patent-filing-441605",
+        "img": "https://asset.autocarindia.com/static/news/images/20261217_064210_06ef0337.jpg",
+        "why": "Indian design patent shows the combustion M3's bodykit well ahead of its expected 2028 debut."
       }
     ]
   },
@@ -118,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Physical Intelligence, a startup building AI brains for real-world robots, raises $1.5B",
-        "source": "SiliconANGLE",
-        "url": "https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/",
-        "img": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/Screenshot-from-2026-12-17-06-38-15.png",
-        "why": "Valued at $20.6B, it also showed π1, an 8B-parameter model built from scratch for robot actions."
+        "title": "Small pipes could be a big business—if Autofac can automate it",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg",
+        "why": "Root Ventures-led seed to automate fluid-line making, where inspection was about 80% of cycle time."
       },
       {
-        "title": "Xanadu Releases PennyLane 2.0 for Fault-Tolerant Quantum Computing",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/16/xanadu-releases-pennylane-2-fault-tolerant-quantum-computing/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-18.png",
-        "why": "Compiles programs that took hours on v0.45 in about three minutes on a laptop, in open beta."
-      },
-      {
-        "title": "VyomIC Bags $11.5 Mn To Manufacture Satellites",
+        "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/vyomic-bags-11-5-mn-to-manufacture-satellites/",
-        "img": "https://asset.inc42.com/2026/12/vyomic_soc.png",
-        "why": "Rainmatter-led round for a LEO navigation constellation that works without GPS, targeting 250 satellites by 2033."
+        "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing/",
+        "img": "https://asset.inc42.com/2026/12/nabhdrishti_founders_1200x675.jpg",
+        "why": "Building an 85,000 sq ft Bengaluru plant, targeting 1,000 engines a month by December 2027."
+      },
+      {
+        "title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Rethinking-the-qubit-1.png",
+        "why": "Up to $1.5 million per project for new qubit ideas; white papers due 26 January 2027."
       }
     ]
   },
@@ -144,25 +118,50 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Aktoria Robotics Raises $6 Mn To Scale Robot Data Collection",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/aktoria-robotics-raises-6-mn-to-scale-robot-data-collection/",
-        "img": "https://asset.inc42.com/2026/12/Aktoria-Robotics-Cofounder-SM.png",
-        "why": "Accel-led seed for a data layer for humanoids and mobile manipulators, run from a Noida robot facility."
-      },
-      {
-        "title": "Deeptech Startup Dynolt Raises $5 Mn To Scale EV Charger Manufacturing",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/deeptech-startup-dynolt-raises-5-mn-to-scale-ev-charger-manufacturing/",
-        "img": "https://asset.inc42.com/2026/12/Untitled-Design-5.png",
-        "why": "Funds a Bengaluru plant above 1 million units a year; it says 100,000+ chargers are already deployed."
-      },
-      {
-        "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+        "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
-        "img": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg",
-        "why": "SEC filings show three $500M vehicles; recent bets include Cognition, Enigma and Mach Industries."
+        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg",
+        "why": "Third raise this year, at a $78 billion valuation; expects $2.5 billion annualised revenue by year end."
+      },
+      {
+        "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
+        "img": "https://asset.inc42.com/2026/12/Untitled-Design-21.png",
+        "why": "Elevation Capital-led round for a year-old Bengaluru startup building a battlefield operating system."
+      },
+      {
+        "title": "Men's Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
+        "why": "Seed round for an invite-only men's shopping app, with Peak XV, CRED and Kunal Shah reported as backers."
+      }
+    ]
+  },
+  {
+    "topic": "Indian business",
+    "stories": [
+      {
+        "title": "Kwality Wall's to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/17/kwality-2026-12-17-09-55-13.png",
+        "why": "Ice cream major takes control of the low-calorie brand, which expects Rs 200–220 Cr turnover in FY27."
+      },
+      {
+        "title": "Fibe shares list at discount to IPO price on NSE and BSE",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/06/30/fibe-2026-06-30-14-03-15.png",
+        "why": "Opened below its Rs 179 issue price after retail investors subscribed only 0.58 times."
+      },
+      {
+        "title": "Carlsberg India fixes IPO price band at Rs 404-425, eyes Rs 24,485 Cr valuation",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/14/carlsberg-ipo-2026-12-14-14-05-59.png",
+        "why": "Offer for sale of about Rs 3,673 Cr runs 17–21 December; FY26 profit rose 22%."
       }
     ]
   }
@@ -170,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Thu 17 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Fri 18 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Tue 22 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -420,8 +419,8 @@ const RACING = {
 
 const STRAVA = {
   "period": "last 30 days",
-  "runs": 3,
-  "km": "14.9",
+  "runs": 2,
+  "km": "12.7",
   "latest": {
     "date": "22 Nov",
     "km": "11.0",
@@ -431,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Enjoy Your Life",
-    "artist": "Romy",
-    "id": "2wwXXUy6P0TCqDNsU0ygm5",
-    "why": "Romy of The xx going full dancefloor on her solo album Mid Air, a close neighbour to the Jamie xx tracks you keep returning to."
+    "title": "Baby I'm Yours",
+    "artist": "Breakbot",
+    "id": "5jr6pG3khBcBXZRm8NogSe",
+    "why": "French disco-funk from the Ed Banger label, right between the Daft Punk and Michael Jackson you've had on lately."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -442,59 +441,63 @@ const MUSIC = {
     "date": "2026-12-14"
   },
   "lately": [
-    "Cocteau Twins",
-    "Bicep",
-    "Slowdive",
-    "Kiasmos",
-    "Skepta",
-    "BUNT."
+    "Oasis",
+    "Daft Punk",
+    "Michael Jackson",
+    "Electric Light Orchestra",
+    "Arctic Monkeys",
+    "Phil Collins"
   ]
 };
 
 const LEARN = {
-  "term": "Gloss units: specifying sheen in CMF",
-  "body": "Gloss is measured as specular reflectance in gloss units (GU) with a glossmeter, using the geometries in ISO 2813 and ASTM D523: 60° for most surfaces, 20° for high gloss (above about 70 GU at 60°) and 85° for matte finishes (below about 10 GU at 60°). Readings at different angles are not interchangeable, so a CMF spec must always name the geometry, for example \"5 GU @ 60°\"; a bare number is not a specification. High gloss is unforgiving: it reveals every sink mark, flow line and surface wave, while low gloss and texture hide them, which is why moulded housings are so often matte with a small glossy accent. Two parts in the same colour but different gloss read as a colour mismatch, because gloss changes how much white surface reflection mixes into what the eye sees, and dark colours show it most. Gloss also changes with use: matte textures burnish and turn shiny where hands rub, so approve samples after wear testing, not only fresh from the tool.",
+  "term": "Product pareidolia: why fronts read as faces",
+  "body": "Pareidolia is the tendency to see faces in non-face patterns, and two dots above a horizontal line is enough to trigger it; the brain's face-detection response is fast and largely automatic. Product fronts with a symmetric pair of lamps, ports or dials above a grille or slot are read this way whether or not the designer intended it, so headlamp angle and grille shape get interpreted as an expression. Windhager and colleagues (Human Nature, 2008) found that people consistently identified facial features in car fronts and agreed on traits such as aggressive or friendly, linked to the shape of the lamps and the grille. This is why designers tune the 'face' deliberately: narrow, downward-slanting lamps read as assertive, round lamps and an upturned air intake read as friendly or toy-like. The effect is a reading tendency, not a law: context, colour and proportion shift the response, and a face that is too literal can make a product feel cartoonish rather than designed.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "85°",
-        "note": "Matte: below ~10 GU measured at 60°"
+        "label": "Pattern",
+        "note": "Two dots over a line: lamps over a grille"
       },
       {
-        "label": "60°",
-        "note": "Universal angle for mid-gloss surfaces",
+        "label": "Detect",
+        "note": "Brain flags a face fast and automatically",
         "hl": true
       },
       {
-        "label": "20°",
-        "note": "High gloss: above ~70 GU measured at 60°"
+        "label": "Read",
+        "note": "Lamp slant and grille shape read as mood"
       },
       {
-        "label": "Spec",
-        "note": "Always state the angle: 5 GU @ 60°"
+        "label": "Tune",
+        "note": "Shape the face on purpose, or break it up"
       }
     ],
-    "caption": "A gloss number means nothing without its angle"
+    "caption": "Two lamps and a grille are enough to make a face"
+  },
+  "source": {
+    "name": "Windhager et al., Face to Face: The Perception of Automotive Designs (Human Nature, 2008)",
+    "url": "https://link.springer.com/article/10.1007/s12110-008-9047-z"
   },
   "past": [
+    "Gloss units: specifying sheen in CMF",
     "Curvature combs: reading a curve before the surface",
     "Ribs and bosses: stiffness without sink marks",
     "Radius hierarchy: ordering fillets from large to small",
-    "Gaussian curvature: synclastic, anticlastic, developable",
-    "Munsell colour: hue, value and chroma"
+    "Gaussian curvature: synclastic, anticlastic, developable"
   ]
 };
 
 const DESIGN = {
-  "name": "Chemex Coffeemaker",
-  "designer": "Peter Schlumbohm",
-  "year": "1941",
-  "why": "Schlumbohm, a chemist, turned laboratory glassware into a single hourglass vessel that is both brewer and server, with a wooden collar tied by a leather thong as the only handle on the hot neck. Nothing is decorative and every part has a job, which is why it is in MoMA's collection and is still made in essentially the same form today.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Chemex_Coffeemaker.jpg?width=1200",
+  "name": "Olivetti Programma 101",
+  "designer": "Mario Bellini",
+  "year": "1965",
+  "why": "Bellini wrapped one of the first desktop programmable computers in a low, sloping aluminium shell sized for an office desk, with the keyboard, printer and magnetic-card slot laid out in one readable sweep. It turned a room-sized category into a personal object, and the form signalled approachability at a time when computers were machines for specialists.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivetti_Programma_101_(Enter_Museum).jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Chemex_Coffeemaker.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Olivetti_Programma_101_(Enter_Museum).jpg"
   }
 };
 
