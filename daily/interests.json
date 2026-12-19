@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "note": "Topics that drive the daily news. 'stated' came from Abhik directly; 'inferred' were picked up from his notes and chats and can be removed anytime.",
   "interests": [
     {
@@ -45,12 +45,6 @@
       "why": "CAD and render sprint for portfolio projects, Blender renders, 3D logo in Plasticity, and a snap-fit phone case to 3D print in PLA"
     },
     {
-      "topic": "Industrial design studios and hiring",
-      "source": "inferred",
-      "weight": 0.4,
-      "why": "portfolio built to apply to industrial design studios worldwide"
-    },
-    {
       "topic": "Industry 4.0 and smart manufacturing",
       "source": "inferred",
       "weight": 0.7,
@@ -67,6 +61,12 @@
       "source": "inferred",
       "weight": 0.45,
       "why": "planning a DIY camera and sensor rig to get coaching feedback on riding, and later driving"
+    },
+    {
+      "topic": "Portable audio and music hardware",
+      "source": "inferred",
+      "weight": 0.5,
+      "why": "started CAD modelling for a music player design in December"
     }
   ]
 }

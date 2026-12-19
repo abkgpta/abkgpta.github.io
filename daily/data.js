@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "18 Dec 2026, 6:58 AM IST";
+const UPDATED = "19 Dec 2026, 6:54 AM IST";
 
 const QUOTE = {
-  "text": "Content precedes design. Design in the absence of content is not design, it's decoration.",
-  "author": "Jeffrey Zeldman"
+  "text": "Form follows function—that has been misunderstood. Form and function should be one, joined in a spiritual union.",
+  "author": "Frank Lloyd Wright"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Proposed ABS rules could increase two-wheeler prices by up to 10 percent",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/proposed-abs-rules-could-increase-two-wheeler-prices-by-up-to-10-percent-441612",
-        "img": "https://asset.autocarindia.com/static/news/images/20261217_113312_1ce1783c.jpeg",
-        "why": "Draft rule makes ABS mandatory on all two-wheelers built from April 2028; comments open for 30 days."
-      },
-      {
-        "title": "Honda patent reveals motorcycle lane-keeping tech that can steer for you",
+        "title": "Ducati officially names Marc Marquez MotoGP replacement for 2027",
         "source": "Visordown",
-        "url": "https://www.visordown.com/news/honda-patent-reveals-motorcycle-lane-keeping-tech-can-steer-you",
-        "img": "https://www.visordown.com/sites/default/files/2026-12/screenshot-2026-12-16-at-13.48.05.png",
-        "why": "Surround-view camera and IMU predict the bike's path and add steering corrections; a switch turns it off."
+        "url": "https://www.visordown.com/news/ducati-officially-names-marc-marquez-motogp-replacement-2027",
+        "img": "https://www.visordown.com/sites/default/files/2026-12/gng_1365885_hires.jpg",
+        "why": "After Marquez's retirement, Raul Fernandez joins the factory Ducati team alongside Pedro Acosta on a two-year deal through 2028."
       },
       {
-        "title": "Top 10 Motorcycles Nov 2026 – Splendor, Shine, Pulsar, Deluxe, Apache, Classic, Unicorn",
-        "source": "RushLane",
-        "url": "https://www.rushlane.com/top-10-motorcycles-nov-2026-splendor-shine-pulsar-deluxe-12563593.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2025/06/2025-tvs-apache-rtr-200-4v-launch-price.jpg",
-        "why": "Domestic motorcycle sales fell 9.52% year on year in November while exports rose; Splendor still leads."
+        "title": "Harley X350T Launch 13th Jan 2027 – New 350cc Engine",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/harley-x350t-launch-13th-jan-2027-new-350cc-engine-12563604.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/harley-x350t-launch-date.jpg",
+        "why": "New 350cc air-oil cooled engine puts a cheaper Harley below the X440T in India's busy 350cc segment."
+      },
+      {
+        "title": "KTM 490 Duke With Twin-Cyl Engine Spied – Launch 2027?",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/ktm-490-duke-with-twin-cyl-engine-spied-launch-2027-12563636.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/upcoming-ktm-490-duke-spied-testing-in-austria-cover.jpg",
+        "why": "KTM's new 490 parallel-twin platform is testing in Austria. The CEO targets a 490 Duke unveiling at the end of 2027."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "1,604hp BYD Denza Z becomes fastest production EV around Nurburgring",
+        "title": "Mahindra Beacon name revealed for production-spec BE 07 eSUV",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/1604hp-byd-denza-z-becomes-fastest-production-ev-around-nurburgring-441616",
-        "img": "https://asset.autocarindia.com/static/news/images/20261217_135332_c51c6522.jpg",
-        "why": "A 6:50.964 Nordschleife lap beat the previous production-EV record by about 4.6 seconds."
+        "url": "https://autocarindia.com/car-news/mahindra-beacon-name-revealed-for-production-spec-be-07-suv-441625",
+        "img": "https://asset.autocarindia.com/static/news/images/20261218_141042_48903457.jpeg",
+        "why": "Mahindra's seven-seat flagship electric SUV on the INGLO platform debuts on January 11, 2027."
       },
       {
-        "title": "Maruti Y43 compact SUV spied testing for the first time",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/maruti-y43-compact-suv-spied-testing-for-the-first-time-441608",
-        "img": "https://asset.autocarindia.com/static/news/images/20261217_083710_d06a1f18.jpg",
-        "why": "A sub-Brezza SUV aimed at the Punch and Exter, expected in the second half of 2027."
+        "title": "Tata Motors To Invest ₹4,000 Crore In New Sanand Manufacturing Unit",
+        "source": "Autocar Professional",
+        "url": "https://autocarpro.in/news/tata-motors-to-invest-rs-4000-crore-in-new-sanand-manufacturing-unit-136611",
+        "img": "https://img.autocarpro.in/autocarpro/d26fd930-f170-48c5-9dbc-e0747386ef48_ACI-Image-_29_.png",
+        "why": "The new plant starts in 2028 and supports Tata's goals of 1.3 million units of capacity and a 20% PV share by FY31."
       },
       {
-        "title": "Next-gen BMW M3 ICE design previewed via patent filing",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/next-gen-bmw-m3-ice-design-previewed-via-patent-filing-441605",
-        "img": "https://asset.autocarindia.com/static/news/images/20261217_064210_06ef0337.jpg",
-        "why": "Indian design patent shows the combustion M3's bodykit well ahead of its expected 2028 debut."
+        "title": "Nissan Skyline Debuts – 3L Twin-Turbo V6, Manual, RWD",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/nissan-skyline-globally-debuts-3l-twin-turbo-v6-manual-rwd-12563495.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-nissan-skyline-sedan-debuts-4.jpg",
+        "why": "The 14th-gen Skyline keeps a twin-turbo V6 with a manual option and RWD as standard."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Small pipes could be a big business—if Autofac can automate it",
+        "title": "India's deep tech ambitions collide with its VCs' risk appetite",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/CN9A0173.jpg",
-        "why": "Root Ventures-led seed to automate fluid-line making, where inspection was about 80% of cycle time."
+        "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/10/AI-agents.jpg",
+        "why": "Deep tech funding hit a record $3.1B in 2026, but first-time funded startups fell 53% to 84."
       },
       {
-        "title": "Nabhdrishti Aerospace Raises ₹77 Cr To Scale Jet Engine Manufacturing",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/nabhdrishti-aerospace-raises-%E2%82%B977-cr-to-scale-jet-engine-manufacturing/",
-        "img": "https://asset.inc42.com/2026/12/nabhdrishti_founders_1200x675.jpg",
-        "why": "Building an 85,000 sq ft Bengaluru plant, targeting 1,000 engines a month by December 2027."
-      },
-      {
-        "title": "US Air Force Opens Search for Fundamentally New Qubit Designs",
+        "title": "QuantumCT Purchases a D-Wave Gate-Model Quantum Computer for $15M",
         "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/16/us-air-force-opens-search-for-fundamentally-new-qubit-designs/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/Rethinking-the-qubit-1.png",
-        "why": "Up to $1.5 million per project for new qubit ideas; white papers due 26 January 2027."
+        "url": "https://thequantuminsider.com/2026/12/16/quantumct-buys-dwave-gate-model-quantum-computer-15-million/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-16_18-13.png",
+        "why": "This is the first customer for D-Wave's gate-model system, a big step beyond its annealing roots."
+      },
+      {
+        "title": "Pasqal and HUMAIN Plan Quantum Computing Integration into HUMAIN Cloud",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/17/pasqal-humain-mou-quantum-computing-integration-humain-cloud/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-17_13-41.png",
+        "why": "Pasqal's neutral-atom processor would join HUMAIN Cloud for hybrid CPU-GPU-quantum workflows."
       }
     ]
   },
@@ -118,24 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Ramp's valuation nearly doubles in 6 months with $3B raise",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/12/ramp-founders.jpg",
-        "why": "Third raise this year, at a $78 billion valuation; expects $2.5 billion annualised revenue by year end."
+        "title": "Moody's Cuts Ola Consumer's Rating To Lowest Grade After $66 Mn Loan Default",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/moodys-cuts-ola-consumers-rating-to-lowest-grade-after-66-mn-loan-default/",
+        "img": "https://asset.inc42.com/2025/06/ola-cabs-social-1.jpg",
+        "why": "ANI Technologies, cut to 'C', missed a $66 Mn term loan repayment and holds about $35 Mn in unrestricted cash."
       },
       {
-        "title": "Defence Tech Startup ASTRM Raises $8.3 Mn To Build Battlefield AI Platform",
+        "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/defence-tech-startup-astrm-raises-8-3-mn-to-build-battlefield-ai-platform/",
-        "img": "https://asset.inc42.com/2026/12/Untitled-Design-21.png",
-        "why": "Elevation Capital-led round for a year-old Bengaluru startup building a battlefield operating system."
+        "url": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+        "img": "https://asset.inc42.com/2026/08/Atomberg-social-2.png",
+        "why": "Its ₹1,329.6 Cr IPO was subscribed 132.55 times, and the strong debut valued the D2C appliance maker at about ₹9,048 Cr."
       },
       {
-        "title": "Men's Fashion Startup Drip Club Raises $9 Mn At $30 Mn Valuation",
+        "title": "Blume Ventures To Close Fifth Fund At ₹2,400 Cr To Back Deeptech, AI Startups",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/mens-fashion-startup-drip-club-raises-9-mn-at-30-mn-valuation/",
-        "why": "Seed round for an invite-only men's shopping app, with Peak XV, CRED and Kunal Shah reported as backers."
+        "url": "https://inc42.com/buzz/blume-ventures-to-close-fifth-fund-at-%e2%82%b92400-cr-to-back-deeptech-ai-startups/",
+        "img": "https://asset.inc42.com/2024/12/fund-launch-social.png",
+        "why": "Fresh early-stage capital (~$260 Mn) for deeptech and AI, with $2–6 Mn first cheques and half reserved for follow-ons."
       }
     ]
   },
@@ -143,25 +144,51 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Kwality Wall's to acquire 63.7% stake in Go Zero at Rs 600 Cr valuation",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/kwality-walls-to-acquire-637-stake-in-go-zero-at-rs-600-cr-valuation-12917180",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/17/kwality-2026-12-17-09-55-13.png",
-        "why": "Ice cream major takes control of the low-calorie brand, which expects Rs 200–220 Cr turnover in FY27."
+        "title": "RBI faces twin pressure as inflation tops 6%, trade gap hits record",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/amp/economy/news/rbi-faces-twin-pressure-as-inflation-tops-6-trade-gap-hits-record-126121500226_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/thumb/fitandfill/1200X628/1797217212-6904.jpg",
+        "why": "Inflation was above RBI's 6% limit for a second month and the trade deficit hit a record. Economists split on a February or April hike."
       },
       {
-        "title": "Fibe shares list at discount to IPO price on NSE and BSE",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/fibe-shares-list-at-discount-to-ipo-price-on-nse-and-bse-12917299",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/06/30/fibe-2026-06-30-14-03-15.png",
-        "why": "Opened below its Rs 179 issue price after retail investors subscribed only 0.58 times."
+        "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+        "img": "https://asset.inc42.com/2026/12/Oyo-soc-1.jpg",
+        "why": "Listed at ₹13.50 for a market cap of about ₹23,840 Cr. Most of the ₹3,350 Cr IPO goes to repaying debt."
       },
       {
-        "title": "Carlsberg India fixes IPO price band at Rs 404-425, eyes Rs 24,485 Cr valuation",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/carlsberg-india-fixes-ipo-price-band-at-rs-404-425-eyes-rs-24485-cr-valuation-12906861",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/14/carlsberg-ipo-2026-12-14-14-05-59.png",
-        "why": "Offer for sale of about Rs 3,673 Cr runs 17–21 December; FY26 profit rose 22%."
+        "title": "Stock Market Close: Sensex ends flat, up 68 pts; Nifty at 25,729; Nifty PSU bank top sectoral gainer",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2022-01/21/thumb/fitandfill/1200X628/1642704764-2511.jpg",
+        "why": "Sensex at 83,654 in muted trade. PSU banks, pharma and IT led, mid and smallcaps outperformed, and realty lagged."
+      }
+    ]
+  },
+  {
+    "topic": "Design & manufacturing",
+    "stories": [
+      {
+        "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/06/Pocket-gadget.jpg",
+        "why": "The magnetic phone-puck hardware maker reached a $200M run rate and plans an agentic product at CES."
+      },
+      {
+        "title": "Apple Partners Servify To Bring Self-Service Repair Option To India",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/apple-partners-servify-to-bring-self-service-repair-option-to-india/",
+        "img": "https://asset.inc42.com/2026/12/apple-repair-social-.png",
+        "why": "Individuals and independent repair shops in India can now buy genuine Apple parts and tools through Servify's portal."
+      },
+      {
+        "title": "The best designs of 2026",
+        "source": "Dezeen",
+        "url": "https://www.dezeen.com/2026/12/17/best-designs-2026-review/",
+        "img": "https://static-2026.dezeen.com/uploads/2026/04/ikea-inflatable-chair-milan-design-week-ps-collection_dezeen_2364_col_4.jpg",
+        "why": "Dezeen's year-end picks span IKEA's PS 2026 chair, Jaguar's Type 01 EV and Issey Miyake's Paper Log furniture."
       }
     ]
   }
@@ -169,53 +196,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Fri 18 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Sat 19 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +370,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Wed 23 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -398,22 +425,22 @@ const RACING = {
       "what": "MotoGP: official pre-season test, Sepang"
     },
     {
+      "when": "6–7 Feb 2027",
+      "what": "MotoGP: official pre-season test, Buriram"
+    },
+    {
       "when": "19–21 Feb 2027",
       "what": "WorldSBK: Australian Round, Phillip Island (season opener)"
     },
     {
       "when": "5–7 Mar 2027",
       "what": "MotoGP: Thai GP, Buriram (season opener)"
-    },
-    {
-      "when": "14 Mar 2027",
-      "what": "MotoGP: Qatar GP, Lusail (provisional)"
     }
   ],
-  "note": "Off-season. MotoGP has confirmed new 2027 start times: Sprints at 16:00 and Grands Prix at 15:00 local time, with Sunday warm-up dropped.",
+  "note": "Off-season. Qatar GP at Lusail follows on 12–14 Mar 2027. Ducati has named Raul Fernandez to replace the retiring Marc Marquez for 2027.",
   "source": {
-    "name": "motogp.com and Crash.net: 2027 calendar",
-    "url": "https://www.crash.net/motogp/news/1105265/1/motogp-reveals-2027-calendar-confirms-adelaide-and-argentina-dates"
+    "name": "motogp.com: 2027 pre-season dates",
+    "url": "https://www.motogp.com/en/news/2026/09/02/2027-motogp-pre-season-dates-confirmed/1088122"
   }
 };
 
@@ -430,10 +457,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Baby I'm Yours",
-    "artist": "Breakbot",
-    "id": "5jr6pG3khBcBXZRm8NogSe",
-    "why": "French disco-funk from the Ed Banger label, right between the Daft Punk and Michael Jackson you've had on lately."
+    "title": "Goca Dünya",
+    "artist": "Altin Gün",
+    "id": "5QO3UJc1gF1ummP75n2b3R",
+    "why": "Dutch-Turkish band playing Anatolian psych-funk: the same groove-first, crate-dug sound as the Sababa 5 and Habibi Funk records you've had on lately."
   },
   "playlist": {
     "name": "Weekly Discovery Mix",
@@ -441,63 +468,63 @@ const MUSIC = {
     "date": "2026-12-14"
   },
   "lately": [
-    "Oasis",
-    "Daft Punk",
-    "Michael Jackson",
-    "Electric Light Orchestra",
-    "Arctic Monkeys",
-    "Phil Collins"
+    "Sababa 5",
+    "Hamid Al Shaeri",
+    "Khruangbin",
+    "Nu Genea",
+    "Dar Disku",
+    "Kazdoura"
   ]
 };
 
 const LEARN = {
-  "term": "Product pareidolia: why fronts read as faces",
-  "body": "Pareidolia is the tendency to see faces in non-face patterns, and two dots above a horizontal line is enough to trigger it; the brain's face-detection response is fast and largely automatic. Product fronts with a symmetric pair of lamps, ports or dials above a grille or slot are read this way whether or not the designer intended it, so headlamp angle and grille shape get interpreted as an expression. Windhager and colleagues (Human Nature, 2008) found that people consistently identified facial features in car fronts and agreed on traits such as aggressive or friendly, linked to the shape of the lamps and the grille. This is why designers tune the 'face' deliberately: narrow, downward-slanting lamps read as assertive, round lamps and an upturned air intake read as friendly or toy-like. The effect is a reading tendency, not a law: context, colour and proportion shift the response, and a face that is too literal can make a product feel cartoonish rather than designed.",
+  "term": "Zebra analysis: reading continuity in stripes",
+  "body": "Zebra analysis reflects a field of parallel light stripes onto a surface, simulating what a studio's strip lights do to a body panel. Because a reflection depends on the surface normal, the stripes are a sensitive test of continuity across a patch boundary: at a G0 joint they jump or offset, at a G1 joint they meet but turn a sharp corner, and at a G2 joint they flow through with a smooth bend. G3 is hard to judge from a still image and is better read by rotating the view or with curvature combs, where the rate of curvature change should look even. The test is view dependent, so check from several directions and stripe widths; a blend can pass in one orientation and kink in another. Zebra is a fast visual screen, not a measurement, so it complements rather than replaces curvature plots and deviation analysis.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Pattern",
-        "note": "Two dots over a line: lamps over a grille"
+        "label": "G0",
+        "note": "Stripes jump or offset at the seam"
       },
       {
-        "label": "Detect",
-        "note": "Brain flags a face fast and automatically",
+        "label": "G1",
+        "note": "Stripes meet but turn a sharp corner"
+      },
+      {
+        "label": "G2",
+        "note": "Stripes flow through with a smooth bend",
         "hl": true
       },
       {
-        "label": "Read",
-        "note": "Lamp slant and grille shape read as mood"
-      },
-      {
-        "label": "Tune",
-        "note": "Shape the face on purpose, or break it up"
+        "label": "G3",
+        "note": "Even flow; confirm by rotating or combs"
       }
     ],
-    "caption": "Two lamps and a grille are enough to make a face"
+    "caption": "How stripes cross a patch boundary at each level"
   },
   "source": {
-    "name": "Windhager et al., Face to Face: The Perception of Automotive Designs (Human Nature, 2008)",
-    "url": "https://link.springer.com/article/10.1007/s12110-008-9047-z"
+    "name": "Rhino documentation: Zebra command",
+    "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zebra.htm"
   },
   "past": [
+    "Product pareidolia: why fronts read as faces",
     "Gloss units: specifying sheen in CMF",
     "Curvature combs: reading a curve before the surface",
     "Ribs and bosses: stiffness without sink marks",
-    "Radius hierarchy: ordering fillets from large to small",
-    "Gaussian curvature: synclastic, anticlastic, developable"
+    "Radius hierarchy: ordering fillets from large to small"
   ]
 };
 
 const DESIGN = {
-  "name": "Olivetti Programma 101",
-  "designer": "Mario Bellini",
-  "year": "1965",
-  "why": "Bellini wrapped one of the first desktop programmable computers in a low, sloping aluminium shell sized for an office desk, with the keyboard, printer and magnetic-card slot laid out in one readable sweep. It turned a room-sized category into a personal object, and the form signalled approachability at a time when computers were machines for specialists.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Olivetti_Programma_101_(Enter_Museum).jpg?width=1200",
+  "name": "Brionvega Algol 11 portable TV",
+  "designer": "Marco Zanuso and Richard Sapper",
+  "year": "1964",
+  "why": "The screen tilts upward on a compact body with a fold-down carry handle, so the set reads like a small pet looking up at you when placed on the floor or a low table. It shows how tilting one plane and adding a single handle can turn a heavy, technical box into a friendly, portable object with a clear posture.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco_zanuso_e_richard_sapper,_brionvega_algol_11_tv_portatile,_1964_(triennale).jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Olivetti_Programma_101_(Enter_Museum).jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Marco_zanuso_e_richard_sapper,_brionvega_algol_11_tv_portatile,_1964_(triennale).jpg"
   }
 };
 
@@ -550,19 +577,19 @@ const FUNDING = {
 const LAUNCHES = {
   "items": [
     {
-      "model": "Volkswagen Virtus facelift",
-      "when": "Dec 2026 (prices due)",
-      "price": "Above ₹10.71–19.20 lakh (est.)"
+      "model": "Mahindra Beacon (electric SUV, debut)",
+      "when": "11 Jan 2027",
+      "price": "Price not yet indicated"
     },
     {
-      "model": "KTM 160 Duke (update)",
-      "when": "Dec 2026 (imminent)",
-      "price": "~₹1.93 lakh (est.)"
+      "model": "Harley-Davidson X350T",
+      "when": "13 Jan 2027",
+      "price": "~₹2 lakh (est.)"
     },
     {
-      "model": "Bajaj Pulsar NS160 (TFT update)",
-      "when": "Dec 2026 (expected)",
-      "price": "~₹1.44 lakh (est.)"
+      "model": "Tata Safari EV",
+      "when": "Mid-Jan 2027 (expected)",
+      "price": "₹22.5–30 lakh (est.)"
     },
     {
       "model": "Hyundai Ioniq P (debut)",
@@ -570,18 +597,14 @@ const LAUNCHES = {
       "price": "₹9.8–13 lakh (est.)"
     },
     {
-      "model": "Harley-Davidson X350T",
-      "when": "Jan 2027 (expected)",
-      "price": "~₹2 lakh (est.)"
-    },
-    {
       "model": "Nissan Patrol (bookings open)",
       "when": "Jan 2027",
-      "price": "~₹1.75 crore (est.)"
+      "price": "~₹1.75–1.8 crore (est.)"
     }
   ],
   "source": {
-    "name": "Autocar India: upcoming launches and bike news",
-    "url": "https://www.autocarindia.com/car-news/upcoming-car-launches-and-debuts-in-december-2026-441438"
+    "name": "Rushlane and Autocar India: upcoming launches",
+    "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html"
   }
 };
+
