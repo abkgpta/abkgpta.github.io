@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "20 Dec 2026, 7:03 AM IST";
+const UPDATED = "21 Dec 2026, 6:57 AM IST";
 
 const QUOTE = {
-  "text": "People ignore design that ignores people.",
-  "author": "Frank Chimero"
+  "text": "Good design is actually a lot harder to notice than poor design, in part because good designs fit our needs so well that the design is invisible.",
+  "author": "Don Norman"
 };
 
 const NOW = [
@@ -37,28 +37,54 @@ const NOW = [
 
 const NEWS = [
   {
+    "topic": "Deep tech",
+    "stories": [
+      {
+        "title": "US Senate passes new chip export controls",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+        "why": "The bill folds in text from the AI Overwatch, Chip Security and Match Acts, and now moves to the House."
+      },
+      {
+        "title": "Ashwini Vaishnaw Launches Chip Design Pillar Under Semicon 2.0",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/ashwini-vaishnaw-launches-chip-design-pillar-under-semicon-20-136696",
+        "img": "https://img.autocarpro.in/autocarpro/a0ac0769-2817-4183-a11f-5f6748316511_image001_20261219092308_d9341b.jpg",
+        "why": "India wants 200 companies in chip design by 2032, inside a programme worth Rs 1,27,500 crore."
+      },
+      {
+        "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
+        "source": "The Quantum Insider",
+        "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
+        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/stmicroelectronics-crolles-fab-big-room.jpg",
+        "why": "Built with STMicroelectronics on its commercial 28nm process and 300mm wafers, using an existing chip fab."
+      }
+    ]
+  },
+  {
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Royal Enfield Sales Breakup Nov 2026 – Classic Leads, Hunter Overtakes Bullet",
+        "title": "TVS Sales Breakup Nov 2026 – Jupiter, Apache, XL, iQube, Raider, Ntorq, Radeon, Ronin",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/royal-enfield-sales-breakup-nov-2026-classic-leads-hunter-overtakes-bullet-12563624.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/04/2026-Royal-Enfield-Hunter-350-launch-price-27.jpeg",
-        "why": "Domestic sales rose 12.74% to 1,01,926 units; Hunter 350 passed Bullet 350, and 350cc models made up 91% of sales."
+        "url": "https://www.rushlane.com/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-radeon-ronin-12563702.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-tvs-apache-160-sales-high.jpg",
+        "why": "TVS sold 4,00,526 two-wheelers at home; its electric scooters rose 49.80% to 57,210 units."
       },
       {
-        "title": "New Bajaj ADV Close To Production – Spied In Brazil Before Launch",
+        "title": "Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/new-bajaj-adv-close-to-production-spied-in-brazil-before-launch-12563606.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-bajaj-adv-bike-looks-production-ready-spied-brazil.jpg",
-        "why": "Bajaj's adventure bike debuts in Brazil first, likely with tweaked Pulsar and Dominar engines. An India launch isn't confirmed."
+        "url": "https://www.rushlane.com/yamaha-sales-breakup-nov-2026-rayzr-xsr-fascino-rz-12563676.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/yamaha-r15-sales-new.jpeg",
+        "why": "Domestic sales fell 10.63% to 52,144, yet the XSR climbed to second place with 8,066 units."
       },
       {
-        "title": "2027 Yamaha MT-15 Facelift Showcased To Dealers – Launch Soon",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/2027-yamaha-mt-15-facelift-showcased-to-dealers-launch-soon-12563580.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/new-yamaha-mt-125-facelift-debuts.jpg",
-        "why": "A visual refresh: high-mounted projector headlamp, new tank and shrouds. The 155cc engine is expected to carry over."
+        "title": "Honda patent hints at possible supercharged Africa Twin",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/honda-patent-hints-at-possible-supercharged-africa-twin-441613",
+        "img": "https://asset.autocarindia.com/static/news/images/20261217_123259_7301a43d.jpg",
+        "why": "Drawings pair an electric supercharger with the 999cc twin, though they appear to show the Talon side-by-side."
       }
     ]
   },
@@ -66,51 +92,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "BYD Challenges Defender Design Rights in UK Court",
+        "title": "Volvo Cars, Geely Plan Joint Venture to Run Belgium Plant",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/byd-challenges-defender-design-rights-in-uk-court-136680",
-        "img": "https://img.autocarpro.in/autocarpro/d4f51968-b0e2-4910-bbda-220266e8ddc4_detail_1_pc.webp",
-        "why": "BYD wants the Defender's UK design rights invalidated after JLR objected to its Ti7; a Dutch court already blocks EU sales."
+        "url": "https://www.autocarpro.in/news/volvo-cars-geely-plan-joint-venture-to-run-belgium-plant-136708",
+        "img": "https://img.autocarpro.in/autocarpro/95c17b54-eb51-404c-b1f4-c146d778edfa_Untitled-design_20261220_194742_0000.png",
+        "why": "Volvo gives up 75% of its Ghent plant at a preliminary equity value of €343 million, keeping 25%."
       },
       {
-        "title": "Ceer Exobot SUV design patented in India",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/ceer-exobot-suv-design-patented-in-india-441630",
-        "img": "https://asset.autocarindia.com/static/news/images/20261219_062148_eac444d5.png",
-        "why": "Saudi carmaker CEER's 850hp tri-motor electric SUV is patented here, though no India entry has been announced."
+        "title": "Mercedes CBU Model Price Cut Up To Rs 65 Lakh – Here's Why",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why-12563660.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-benz-g-class.jpg",
+        "why": "Imported models drop by Rs 7.50 lakh to Rs 65 lakh; the Maybach SL 680 Monogram gets the largest cut."
       },
       {
-        "title": "MINI to Introduce Alexa+ Powered Intelligent Personal Assistant from March 2027",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/mini-to-introduce-alexa-powered-intelligent-personal-assistant-from-march-2027-136686",
-        "img": "https://img.autocarpro.in/autocarpro/473754ef-ce1a-471a-b29c-2cfc2178c59b_1920_DI26_000611451.jpg",
-        "why": "Generative AI voice comes to MINI Operating System 9 cars, with a public debut at CES 2027."
-      }
-    ]
-  },
-  {
-    "topic": "Deep tech",
-    "stories": [
-      {
-        "title": "InCore Semiconductors raises Series A round from ENRISSION INDIA CAPITAL, Peak XV",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/snippets/incore-semiconductors-raises-series-a-round-from-enrission-india-capital-peak-xv-12917399",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/17/incore-2026-12-17-11-00-37.png",
-        "why": "The Chennai RISC-V startup says its SoC Generator cuts chip design time to as little as four weeks."
-      },
-      {
-        "title": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/16/qphox-announces-e25-million-series-a-to-connect-and-scale-quantum-computers/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/QphoX-Delft-Netherlands_team-1-1024x768.jpeg",
-        "why": "Its transducer turns microwave photons into optical ones so quantum processors can link over fibre; IBM already uses it."
-      },
-      {
-        "title": "UK PM pledges to make Britain a world leader in AI chip manufacturing",
-        "source": "Tech.eu",
-        "url": "https://tech.eu/2026/12/17/uk-pm-pledges-to-make-britain-a-world-leader-in-ai-chip-manufacturing/",
-        "img": "https://cdn.tech.eu/uploads/2026/12/uk-ai-712.png",
-        "why": "A ten-year plan builds on a £1.1bn AI Hardware Plan, after £146.8m in contracts to Fractile, OLIX and Lumai."
+        "title": "Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/mahindra-scorpio-lifestyler-spied-near-pune-plant-massive-road-presence-12563662.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-scorpio-lifestyler-spied-near-pune-plant.jpg",
+        "why": "The lifestyle pickup is expected by April 2027, with a 203 PS 2.0-litre turbo petrol."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "CRED reports Rs 2,846 Cr revenue and Rs 159 Cr operating loss in FY26",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/cred-reports-rs-2846-cr-revenue-and-rs-159-cr-operating-loss-in-fy26-12921209",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/cred-2026-12-18-14-06-20.png",
-        "why": "Revenue grew 4% while operating losses fell 46%; its lending book passed Rs 23,000 Cr in AUM."
+        "title": "Rockets, Drones, And AI: Inside India's 2026 Unicorn Class",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+        "img": "https://asset.inc42.com/2026/12/New-Unicorn-YIR-Soc-100.jpg",
+        "why": "India added 13 unicorns in 2026, up from eight in 2025, including Skyroot, its first in spacetech."
       },
       {
-        "title": "Truecaller to acquire AI voice assistant startup TaskGenie, creator of hiRobin",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/snippets/truecaller-to-acquire-ai-voice-assistant-startup-taskgenie-creator-of-hirobin-12921223",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/truecaller-hirobin-2026-12-18-14-00-33.png",
-        "why": "hiRobin answers and makes calls on its own in several languages and has passed one million downloads."
+        "title": "Jungle Ventures sees Atomberg's $1 billion IPO as blueprint for AI startups",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/companies/news/companies-start-ups-jungle-ventures-atomberg-ipo-india-ai-deeptech-investment-strategy-126122000289_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/thumb/fitandfill/1200X628/1797754937-66.jpeg",
+        "why": "The appliance maker put 6.71% of operating revenue into R&D in FY26, far above its listed peers."
       },
       {
-        "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo",
+        "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
         "source": "Entrackr",
-        "url": "https://entrackr.com/news/l-catterton-leads-rs-330-cr-series-c-round-in-supply-chain-startup-prozo-12920489",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/prozo-2026-12-18-10-57-49.png",
-        "why": "Prozo runs 70+ fulfilment centres for consumer brands; this round is about $35.8 Mn."
+        "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/sugarfit-2026-12-18-10-15-01.png",
+        "why": "Tanglin and B Capital joined the round; FY25 revenue rose 77% to Rs 66.5 crore."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Tech Mahindra Raises Pininfarina Stake to 98.05%, Delisting Next",
+        "title": "JK Tyre Plans Rs 6,000 Crore Capex to Expand Output: Report",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/tech-mahindra-raises-pininfarina-stake-to-9805-percent-delisting-next-136682",
-        "img": "https://img.autocarpro.in/autocarpro/20471134-cc6b-4fe2-ad2a-03aa5f510fe3_mrgen3.5banner.jpg",
-        "why": "The tender offer leaves about 1.95% with others, clearing the way to take the Italian design house off Euronext Milan."
+        "url": "https://www.autocarpro.in/news/jk-tyre-plans-rs-6000-crore-capex-to-expand-output-report-136707",
+        "img": "https://img.autocarpro.in/autocarpro/977728fb-cdc2-4d9e-a38c-74952d61457a_Untitled-design_20261220_192414_0000.png",
+        "why": "The three-year plan would lift capacity by about 25% from 36 million tyres a year."
       },
       {
-        "title": "Ajax Engineering Enters Global Excavator Attachments Market with Veerya Acquisition",
+        "title": "Belrise Industries to Acquire Spain's Audeline Investments for €90.82 Million",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/ajax-engineering-enters-global-excavator-attachments-market-with-veerya-acquisition-136688",
-        "img": "https://img.autocarpro.in/autocarpro/8f172bc2-c50d-4516-8833-bc1e82f553f5_Screenshot-20261219-155242.png",
-        "why": "An all-cash buy of an export-led maker: about 95% of Veerya's revenue is exports, with a 34% EBITDA margin in FY26."
+        "url": "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672",
+        "img": "https://img.autocarpro.in/autocarpro/078bbac4-05d3-4af7-9be7-1b58b63503cb_High-Res-Design-AP.png",
+        "why": "A 100% buyout of a group whose turnover grew from €13 million in 2023 to €31.3 million in 2025."
       },
       {
-        "title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/battery-smart-files-drhp-to-raise-rs-1650-cr-through-ipo-12927546",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/19/ipo-2026-11-29-13-51-06-2026-12-19-12-40-49.png",
-        "why": "The EV battery-swapping network grew revenue 33% to Rs 315 Cr in FY26; Tiger Global is its largest shareholder."
+        "title": "Motherson To Acquire IMI In Philippines And Akebono Brake In Japan",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/motherson-to-acquire-imi-in-philippines-and-akebono-brake-in-japan-136598",
+        "img": "https://img.autocarpro.in/autocarpro/c47ce5b5-8c01-4edc-969f-9dddac9145dd_ACI-Image-_16_.png",
+        "why": "Two deals add an electronics maker with about $912 million in revenue and a brake maker with about $1 billion."
       }
     ]
   }
@@ -170,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sun 20 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Mon 21 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Fri 25 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,73 +431,78 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "My Red Hot Car",
-    "artist": "Squarepusher",
-    "id": "14gKf3BQqT78Bec1E6h2lB",
-    "why": "Squarepusher is a Warp Records labelmate of Aphex Twin, and this 2001 Go Plastic cut chops UK garage into the same restless, glitchy electronics you've been playing."
+    "title": "Pick Up",
+    "artist": "DJ Koze",
+    "id": "7dFvYtokT2xQH1HvaQgbgY",
+    "why": "A looping, filtered disco-house cut from DJ Koze's 2018 album Knock Knock, close in spirit to the Daft Punk and Four Tet you've been playing."
   },
   "playlist": {
-    "name": "Weekly Discovery Mix",
-    "url": "https://open.spotify.com/playlist/6nKxveI9nJXBT99OKmtcnX",
-    "date": "2026-12-14"
+    "name": "Weekly Discovery Electronic",
+    "url": "https://open.spotify.com/playlist/4DVYzXLFInlMsW5hNv0Rpg",
+    "date": "2026-12-21"
   },
   "lately": [
-    "Aphex Twin",
-    "Pink Floyd",
-    "slowthai",
-    "Skepta",
-    "AJ Tracey"
+    "Daft Punk",
+    "Fatima Yamaha",
+    "Three Drives",
+    "Bonobo",
+    "BICEP",
+    "Four Tet"
   ]
 };
 
 const LEARN = {
-  "term": "Tumblehome: the inward lean of the greenhouse",
-  "body": "Tumblehome is the inward slope of a body side above its widest point, a term borrowed from ship hulls that narrow above the waterline. On a car it is read mainly at the greenhouse: the glass leans in from the beltline toward a roof that is narrower than the shoulders, which makes the body look planted over its wheels. More tumblehome gives that wide-shouldered stance but costs head and shoulder room, so packaging pushes back against the sketch. It also shapes engineering: a drop glass must follow a constant curvature, usually cylindrical or close to it, so it can slide down into a door that is thinner than the glass is curved. The common shorthand that more tumblehome is always sportier is overstated; it only reads well when the shoulder and wheel track support it, otherwise the cabin simply looks pinched.",
+  "term": "Metamerism: when matched colours stop matching",
+  "body": "Two parts are a metameric match when they look identical under one light but have different spectral reflectance curves, so a change of light can pull them apart. It happens because the eye reduces a whole spectrum to three cone responses, and many different spectra can produce the same three values. In CMF work it bites when one colour is carried across moulded plastic, paint and fabric, since each uses different pigments or dyes. The usual control is to compare samples in a light booth under several illuminants, such as D65 daylight, incandescent A and a store or LED source, and to ask suppliers for spectral data as well as a visual match. A low Delta E is often quoted as proof of a match, but that is overstated: one figure holds only for the illuminant, observer and measuring geometry it was calculated with.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Shoulder",
-        "note": "Widest line, set over the wheels"
+        "label": "Two parts",
+        "note": "Same colour name, different pigments"
       },
       {
-        "label": "Beltline",
-        "note": "Where painted body meets glass"
+        "label": "D65",
+        "note": "Daylight: the parts look identical"
       },
       {
-        "label": "Lean-in",
-        "note": "Glass tilts inward: the tumblehome",
+        "label": "Light A",
+        "note": "Warm lamp: the match breaks",
         "hl": true
       },
       {
-        "label": "Roof",
-        "note": "Narrower top, planted stance"
+        "label": "Spectra",
+        "note": "Match the curves and it holds"
       }
     ],
-    "caption": "Body section read from shoulder up to roof"
+    "caption": "One pair of parts, judged under two lights"
   },
   "source": {
-    "name": "Wikipedia: Tumblehome",
-    "url": "https://en.wikipedia.org/wiki/Tumblehome"
+    "name": "Wikipedia: Metamerism (color)",
+    "url": "https://en.wikipedia.org/wiki/Metamerism_(color)"
   },
   "past": [
+    "Tumblehome: the inward lean of the greenhouse",
     "Zebra analysis: reading continuity in stripes",
     "Product pareidolia: why fronts read as faces",
     "Gloss units: specifying sheen in CMF",
-    "Curvature combs: reading a curve before the surface",
-    "Ribs and bosses: stiffness without sink marks"
+    "Curvature combs: reading a curve before the surface"
   ]
 };
 
 const DESIGN = {
-  "name": "Ericsson Ericofon telephone",
-  "designer": "Gösta Thames, Ralph Lysell and Hugo Blomberg (Ericsson)",
-  "year": "1954",
-  "why": "It folds the dial, earpiece and mouthpiece into one moulded plastic body, putting the dial underneath and the hook switch in the base, so the whole phone is the handset. That single sculpted form turned a two-part desk appliance into one object you pick up, and its colourful plastic shell made the telephone a piece of interior design.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ericofon_1956_1.jpg?width=1200",
+  "name": "Honda CB750 Four",
+  "designer": "Yoshiro Harada (project lead) and team, Honda",
+  "year": "1969",
+  "why": "It puts the engine on show: four cylinders across the frame, answered by four separate mufflers that tie the road bike to Honda's Grand Prix racers. A front disc brake and raised handlebar sit with that hardware openly, so the mechanical layout does the styling work.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_CB750_K0_cropped.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Ericofon_1956_1.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Honda_CB750_K0_cropped.jpg"
+  },
+  "source": {
+    "name": "Honda: The Dream CB750 FOUR",
+    "url": "https://global.honda/en/heritage/episodes/1969cb750four.html"
   }
 };
 
@@ -552,22 +557,22 @@ const LAUNCHES = {
     {
       "model": "Mahindra Beacon (electric SUV, debut)",
       "when": "11 Jan 2027",
-      "price": "Price not yet indicated"
+      "price": "₹20–30 lakh (est.)"
     },
     {
       "model": "Harley-Davidson X350T",
       "when": "13 Jan 2027",
-      "price": "~₹2 lakh (est.)"
+      "price": "~₹2.2 lakh (est.)"
     },
     {
       "model": "Tata Safari EV",
       "when": "Mid-Jan 2027 (expected)",
-      "price": "₹22.5–30 lakh (est.)"
+      "price": "₹23–32 lakh (est.)"
     },
     {
       "model": "Hyundai Ioniq P (debut)",
       "when": "16 Jan 2027",
-      "price": "₹9.8–13 lakh (est.)"
+      "price": "₹9.79–12.99 lakh (est.)"
     },
     {
       "model": "Nissan Patrol (bookings open)",
@@ -576,8 +581,7 @@ const LAUNCHES = {
     }
   ],
   "source": {
-    "name": "Rushlane and Autocar India: upcoming launches",
-    "url": "https://www.rushlane.com/new-mahindra-beacon-electric-suv-teased-premium-flagship-over-4-7m-launch-11-jan-2027-12563647.html"
+    "name": "Autocar India: upcoming EV launches in 2027",
+    "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
-
