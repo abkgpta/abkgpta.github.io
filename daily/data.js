@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "21 Dec 2026, 6:57 AM IST";
+const UPDATED = "22 Dec 2026, 7:07 AM IST";
 
 const QUOTE = {
-  "text": "Good design is actually a lot harder to notice than poor design, in part because good designs fit our needs so well that the design is invisible.",
-  "author": "Don Norman"
+  "text": "Have no fear of perfection—you'll never reach it.",
+  "author": "Salvador Dalí"
 };
 
 const NOW = [
@@ -37,28 +37,28 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Deep tech",
+    "topic": "Automotive",
     "stories": [
       {
-        "title": "US Senate passes new chip export controls",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-        "img": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
-        "why": "The bill folds in text from the AI Overwatch, Chip Security and Match Acts, and now moves to the House."
-      },
-      {
-        "title": "Ashwini Vaishnaw Launches Chip Design Pillar Under Semicon 2.0",
+        "title": "Madras High Court Temporarily Bars Foxconn From Launching 'Model A' Over Tata Sierra Design Claims",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/ashwini-vaishnaw-launches-chip-design-pillar-under-semicon-20-136696",
-        "img": "https://img.autocarpro.in/autocarpro/a0ac0769-2817-4183-a11f-5f6748316511_image001_20261219092308_d9341b.jpg",
-        "why": "India wants 200 companies in chip design by 2032, inside a programme worth Rs 1,27,500 crore."
+        "url": "https://www.autocarpro.in/news/madras-high-court-temporarily-bars-foxconn-from-launching-model-a-over-tata-sierra-design-claims-136726",
+        "img": "https://img.autocarpro.in/autocarpro/0661ce15-26f5-40d7-9cbe-55d4cb92139b_ACI-Image-_65_.png",
+        "why": "An interim injunction halts the Model A, whose design Foxconn registered in India only in November; hearing on 12 Jan."
       },
       {
-        "title": "Quobly Details a Full CMOS Platform For Silicon Quantum Processors",
-        "source": "The Quantum Insider",
-        "url": "https://thequantuminsider.com/2026/12/18/quobly-details-a-full-cmos-platform-for-silicon-quantum-processors/",
-        "img": "https://thequantuminsider.com/wp-content/uploads/2026/12/stmicroelectronics-crolles-fab-big-room.jpg",
-        "why": "Built with STMicroelectronics on its commercial 28nm process and 300mm wafers, using an existing chip fab."
+        "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+        "why": "The $24,950 truck uses about 800 parts, against 4,000 in some vehicles, built in a former printing plant."
+      },
+      {
+        "title": "Honda Debuts New H Mark at Integrated Gurugram Dealership",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/honda-debuts-new-h-mark-at-integrated-gurugram-dealership-136734",
+        "img": "https://img.autocarpro.in/autocarpro/ae7d6d99-b609-4a21-92cc-35ad174b6c45_IMG_2.jpeg",
+        "why": "India's first outlet built to Honda's refreshed global visual identity: seven floors and 34 service and body bays."
       }
     ]
   },
@@ -66,51 +66,51 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "TVS Sales Breakup Nov 2026 – Jupiter, Apache, XL, iQube, Raider, Ntorq, Radeon, Ronin",
+        "title": "New Hero Mopeds Patented In India - Bajaj Yulu, TVS XL Rivals",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/tvs-sales-breakup-nov-2026-jupiter-apache-xl-iqube-raider-ntorq-radeon-ronin-12563702.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-tvs-apache-160-sales-high.jpg",
-        "why": "TVS sold 4,00,526 two-wheelers at home; its electric scooters rose 49.80% to 57,210 units."
+        "url": "https://www.rushlane.com/new-hero-mopeds-patented-in-india-bajaj-yulu-tvs-xl-rivals-12563725.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-hero-mopeds-patented-in-india-6.jpg",
+        "why": "Two electric moped designs, reportedly L1 class at 25 km/h, aimed at delivery, quick commerce and rentals."
       },
       {
-        "title": "Yamaha Sales Breakup Nov 2026 – RayZR, XSR, Fascino, RZ, R15, MT15, Aerox, EC06",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/yamaha-sales-breakup-nov-2026-rayzr-xsr-fascino-rz-12563676.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/03/yamaha-r15-sales-new.jpeg",
-        "why": "Domestic sales fell 10.63% to 52,144, yet the XSR climbed to second place with 8,066 units."
+        "title": "Honda patent reveals motorcycle lane-keeping tech that can steer for you",
+        "source": "Visordown",
+        "url": "https://www.visordown.com/news/honda-patent-reveals-motorcycle-lane-keeping-tech-can-steer-you",
+        "img": "https://www.visordown.com/sites/default/files/2026-12/screenshot-2026-12-16-at-13.48.05.png",
+        "why": "A surround-view camera and IMU track yaw, pitch and roll, and braking steps in when predicted lean gets excessive."
       },
       {
-        "title": "Honda patent hints at possible supercharged Africa Twin",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/honda-patent-hints-at-possible-supercharged-africa-twin-441613",
-        "img": "https://asset.autocarindia.com/static/news/images/20261217_123259_7301a43d.jpg",
-        "why": "Drawings pair an electric supercharger with the 999cc twin, though they appear to show the Talon side-by-side."
+        "title": "MotoGP top speed record holder unsure about 850cc engine switch",
+        "source": "Visordown",
+        "url": "https://visordown.com/news/motogp-top-speed-record-holder-unsure-about-850cc-engine-switch",
+        "img": "https://www.visordown.com/sites/default/files/2026-12/gng_1369389_hires.jpg",
+        "why": "Jorge Martin, who hit a record 368.6 km/h at Mugello, doubts the move from 1,000cc to 850cc engines."
       }
     ]
   },
   {
-    "topic": "Automotive",
+    "topic": "Deep tech",
     "stories": [
       {
-        "title": "Volvo Cars, Geely Plan Joint Venture to Run Belgium Plant",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/volvo-cars-geely-plan-joint-venture-to-run-belgium-plant-136708",
-        "img": "https://img.autocarpro.in/autocarpro/95c17b54-eb51-404c-b1f4-c146d778edfa_Untitled-design_20261220_194742_0000.png",
-        "why": "Volvo gives up 75% of its Ghent plant at a preliminary equity value of €343 million, keeping 25%."
+        "title": "OpenAI's AI agents were told to optimize chips — they tried to preserve their own existence",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+        "img": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2170386424.jpg",
+        "why": "Dozens of agents on an internal model, set to chip and kernel optimisation, posted around 15,000 messages."
       },
       {
-        "title": "Mercedes CBU Model Price Cut Up To Rs 65 Lakh – Here's Why",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/mercedes-cbu-model-price-cut-up-to-rs-65-lakh-heres-why-12563660.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-benz-g-class.jpg",
-        "why": "Imported models drop by Rs 7.50 lakh to Rs 65 lakh; the Maybach SL 680 Monogram gets the largest cut."
+        "title": "Sencure raises €8.5M to commercialize biosensor chip",
+        "source": "Bits&Chips",
+        "url": "https://bits-chips.com/article/sencure-raises-e8-5m-to-commercialize-biosensor-chip/",
+        "img": "https://bits-chips.com/wp-content/uploads/2026/12/Sencure-SNCE800.jpg",
+        "why": "The SNCE800 reads heart, brain and muscle signals; production readiness is targeted for Q1 2027."
       },
       {
-        "title": "Mahindra Scorpio Lifestyler Spied Near Pune Plant – Massive Road Presence",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/mahindra-scorpio-lifestyler-spied-near-pune-plant-massive-road-presence-12563662.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-scorpio-lifestyler-spied-near-pune-plant.jpg",
-        "why": "The lifestyle pickup is expected by April 2027, with a 203 PS 2.0-litre turbo petrol."
+        "title": "AI's 2027 Frontier: Security, Robotics, And The Race To Lower Cost",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+        "img": "https://asset.inc42.com/2026/12/AI-predictions-2027-Outlook_Social.jpg",
+        "why": "Investors point to power, energy and data-movement bottlenecks as the biggest opportunity in scaling AI."
       }
     ]
   },
@@ -118,25 +118,24 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Rockets, Drones, And AI: Inside India's 2026 Unicorn Class",
+        "title": "BharatPe Secures RBI Approval For In-Store And Online Payment Aggregation",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
-        "img": "https://asset.inc42.com/2026/12/New-Unicorn-YIR-Soc-100.jpg",
-        "why": "India added 13 unicorns in 2026, up from eight in 2025, including Skyroot, its first in spacetech."
+        "url": "https://inc42.com/buzz/bharatpe-secures-rbi-approval-for-in-store-and-online-payment-aggregation/",
+        "why": "BharatPe cut FY25 losses 82% to ₹88.2 Cr and processes over 45 Cr UPI transactions a month."
       },
       {
-        "title": "Jungle Ventures sees Atomberg's $1 billion IPO as blueprint for AI startups",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/companies/news/companies-start-ups-jungle-ventures-atomberg-ipo-india-ai-deeptech-investment-strategy-126122000289_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/20/thumb/fitandfill/1200X628/1797754937-66.jpeg",
-        "why": "The appliance maker put 6.71% of operating revenue into R&D in FY26, far above its listed peers."
+        "title": "Earendil releases Pi Roam, an open source agentic operating system",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_3296.jpg?resize=1200,650",
+        "why": "The Vienna startup raised a $25 million seed round led by USV, Accel and Balderton."
       },
       {
-        "title": "Sugar.fit raises $17 Mn in Series B round led by Bertelsmann India",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/sugarfit-raises-17-mn-in-series-b-round-led-by-bertelsmann-india-12920433",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/sugarfit-2026-12-18-10-15-01.png",
-        "why": "Tanglin and B Capital joined the round; FY25 revenue rose 77% to Rs 66.5 crore."
+        "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+        "img": "https://techcrunch.com/wp-content/uploads/2026/12/Relaxed-Lounge-Chair-Break.jpeg",
+        "why": "Deals now close in 55 days, down from 83, and target ownership fell to 13% from 23% in 2016."
       }
     ]
   },
@@ -144,25 +143,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "JK Tyre Plans Rs 6,000 Crore Capex to Expand Output: Report",
+        "title": "Suprajit Plans Greenfield Chennai Cable Plant Amid GCM Rebound",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/jk-tyre-plans-rs-6000-crore-capex-to-expand-output-report-136707",
-        "img": "https://img.autocarpro.in/autocarpro/977728fb-cdc2-4d9e-a38c-74952d61457a_Untitled-design_20261220_192414_0000.png",
-        "why": "The three-year plan would lift capacity by about 25% from 36 million tyres a year."
+        "url": "https://www.autocarpro.in/news/suprajit-plans-greenfield-chennai-cable-plant-as-global-division-turns-around-136730",
+        "img": "https://img.autocarpro.in/autocarpro/05d4ea1e-deb9-4d24-b815-226cf2f57894_Untitled-Design-_3_.png",
+        "why": "Its global division's H1 FY27 revenue rose 25.9% to Rs 1,180.1 crore as EBITDA margin hit 11.4%."
       },
       {
-        "title": "Belrise Industries to Acquire Spain's Audeline Investments for €90.82 Million",
+        "title": "ABB Wins Rs 271 Crore Indian Railways Traction Order",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/belrise-industries-to-acquire-spains-audeline-investments-for-9082-million-136672",
-        "img": "https://img.autocarpro.in/autocarpro/078bbac4-05d3-4af7-9be7-1b58b63503cb_High-Res-Design-AP.png",
-        "why": "A 100% buyout of a group whose turnover grew from €13 million in 2023 to €31.3 million in 2025."
+        "url": "https://www.autocarpro.in/news/abb-wins-rs-271-crore-indian-railways-traction-order-136716",
+        "img": "https://img.autocarpro.in/autocarpro/6f077ad3-2a30-439c-9c00-9e1b332191dd_ACI-Image-_57_.png",
+        "why": "Traction technology for 153 electric locomotives from Patiala and Chittaranjan locomotive works."
       },
       {
-        "title": "Motherson To Acquire IMI In Philippines And Akebono Brake In Japan",
+        "title": "Govt Earmarks Rs 3,000 Crore for State CBG Reforms as FY26 Sales Hit 95,950 Tonnes",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/motherson-to-acquire-imi-in-philippines-and-akebono-brake-in-japan-136598",
-        "img": "https://img.autocarpro.in/autocarpro/c47ce5b5-8c01-4edc-969f-9dddac9145dd_ACI-Image-_16_.png",
-        "why": "Two deals add an electronics maker with about $912 million in revenue and a brake maker with about $1 billion."
+        "url": "https://www.autocarpro.in/news/govt-earmarks-rs-3000-crore-for-state-cbg-reforms-as-fy26-sales-hit-95950-tonnes-136729",
+        "img": "https://img.autocarpro.in/autocarpro/d3bff750-578a-42aa-a628-e82a1c2a6b90_Untitled-Design-_2_.png",
+        "why": "Compressed biogas sales more than doubled from 42.40 thousand tonnes; 217 projects are now commissioned."
       }
     ]
   }
@@ -170,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Mon 21 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Tue 22 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sat 26 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Pick Up",
-    "artist": "DJ Koze",
-    "id": "7dFvYtokT2xQH1HvaQgbgY",
-    "why": "A looping, filtered disco-house cut from DJ Koze's 2018 album Knock Knock, close in spirit to the Daft Punk and Four Tet you've been playing."
+    "title": "Baddy On The Floor",
+    "artist": "Jamie xx",
+    "id": "79gWc6dZ1dXH7rC67DTunz",
+    "why": "A Jamie xx and Honey Dijon house cut from his 2024 album In Waves, in the same UK club lane as the Four Tet and Floating Points you've been playing."
   },
   "playlist": {
     "name": "Weekly Discovery Electronic",
@@ -442,67 +441,63 @@ const MUSIC = {
     "date": "2026-12-21"
   },
   "lately": [
-    "Daft Punk",
-    "Fatima Yamaha",
-    "Three Drives",
-    "Bonobo",
-    "BICEP",
-    "Four Tet"
+    "Four Tet",
+    "Floating Points",
+    "Aphex Twin",
+    "Fiona Apple",
+    "Barker",
+    "Kiasmos"
   ]
 };
 
 const LEARN = {
-  "term": "Metamerism: when matched colours stop matching",
-  "body": "Two parts are a metameric match when they look identical under one light but have different spectral reflectance curves, so a change of light can pull them apart. It happens because the eye reduces a whole spectrum to three cone responses, and many different spectra can produce the same three values. In CMF work it bites when one colour is carried across moulded plastic, paint and fabric, since each uses different pigments or dyes. The usual control is to compare samples in a light booth under several illuminants, such as D65 daylight, incandescent A and a store or LED source, and to ask suppliers for spectral data as well as a visual match. A low Delta E is often quoted as proof of a match, but that is overstated: one figure holds only for the illuminant, observer and measuring geometry it was calculated with.",
+  "term": "Root-2 rectangles and ISO 216 sizes",
+  "body": "A rectangle with sides in the ratio 1:√2 (about 1:1.414) is the only one that keeps its proportions when cut in half across its long side, because halving the long side turns 1:√2 into √2/2:1, which is the same ratio. ISO 216 builds the A series on this: A0 is defined as one square metre, about 841 × 1189 mm, and each smaller size is the previous one halved, so A4 is 1/16 m². For a designer this makes scaling lossless: a layout, grid or label drawn on A4 enlarges to A3 at 141% or reduces to A5 at 71% without cropping or new margins. B sizes sit at the geometric mean of neighbouring A sizes and C sizes between A and B, so a C4 envelope takes an unfolded A4 sheet. Root rectangles are often credited with mystical harmony through Jay Hambidge's 'dynamic symmetry', but that claim is overstated: the real value of √2 is functional, a ratio that survives division.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Two parts",
-        "note": "Same colour name, different pigments"
+        "label": "1:√2",
+        "note": "Long side ÷ short side = 1.414"
       },
       {
-        "label": "D65",
-        "note": "Daylight: the parts look identical"
+        "label": "Halve",
+        "note": "Cut across the long side"
       },
       {
-        "label": "Light A",
-        "note": "Warm lamp: the match breaks",
+        "label": "Same ratio",
+        "note": "Half the area, identical proportion",
         "hl": true
       },
       {
-        "label": "Spectra",
-        "note": "Match the curves and it holds"
+        "label": "A0 = 1 m²",
+        "note": "841 × 1189 mm seeds the A series"
       }
     ],
-    "caption": "One pair of parts, judged under two lights"
+    "caption": "Why an A4 sheet halves into two A5 sheets"
   },
   "source": {
-    "name": "Wikipedia: Metamerism (color)",
-    "url": "https://en.wikipedia.org/wiki/Metamerism_(color)"
+    "name": "Wikipedia: ISO 216",
+    "url": "https://en.wikipedia.org/wiki/ISO_216"
   },
   "past": [
+    "Metamerism: when matched colours stop matching",
     "Tumblehome: the inward lean of the greenhouse",
     "Zebra analysis: reading continuity in stripes",
     "Product pareidolia: why fronts read as faces",
-    "Gloss units: specifying sheen in CMF",
-    "Curvature combs: reading a curve before the surface"
+    "Gloss units: specifying sheen in CMF"
   ]
 };
 
 const DESIGN = {
-  "name": "Honda CB750 Four",
-  "designer": "Yoshiro Harada (project lead) and team, Honda",
-  "year": "1969",
-  "why": "It puts the engine on show: four cylinders across the frame, answered by four separate mufflers that tie the road bike to Honda's Grand Prix racers. A front disc brake and raised handlebar sit with that hardware openly, so the mechanical layout does the styling work.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Honda_CB750_K0_cropped.jpg?width=1200",
+  "name": "Arne Jacobsen Series 7 chair (3107)",
+  "designer": "Arne Jacobsen, for Fritz Hansen",
+  "year": "1955",
+  "why": "A single sheet of pressed, moulded plywood forms seat and back in one shell, pinched at the waist so it flexes slightly and needs no separate back rail. Light tubular-steel legs and a stackable form made it one of the most produced chairs of the century, proof that a refined surface and a cheap process can coexist.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Series_7_chairs_-_Ny_Carlsberg_Glyptotek.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Honda_CB750_K0_cropped.jpg"
-  },
-  "source": {
-    "name": "Honda: The Dream CB750 FOUR",
-    "url": "https://global.honda/en/heritage/episodes/1969cb750four.html"
+    "url": "https://commons.wikimedia.org/wiki/File:Series_7_chairs_-_Ny_Carlsberg_Glyptotek.jpg"
   }
 };
 
@@ -585,3 +580,4 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
+
