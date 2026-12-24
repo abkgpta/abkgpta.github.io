@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "23 Dec 2026, 7:09 AM IST";
+const UPDATED = "24 Dec 2026, 7:03 AM IST";
 
 const QUOTE = {
-  "text": "If you are not embarrassed by the first version of your product, you've launched too late.",
-  "author": "Reid Hoffman"
+  "text": "Don't undertake a project unless it is manifestly important and nearly impossible.",
+  "author": "Edwin Land"
 };
 
 const NOW = [
@@ -37,28 +37,28 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Deep tech",
+    "topic": "Motorcycles",
     "stories": [
       {
-        "title": "SpaceX completes first-ever double catch of Starship and Booster",
-        "source": "Teslarati",
-        "url": "https://www.teslarati.com/spacex-completes-first-ever-double-catch-starship-booster-16/",
-        "img": "https://www.teslarati.com/wp-content/uploads/2026/12/spacex-starship-16-ship-catch-scaled.jpg",
-        "why": "On Flight 16 the tower's arms caught Booster 23 on Monday and Ship 43 on Tuesday, after it deployed 24 Starlink V3 satellites."
+        "title": "TVS Norton Manx R First Edition Launch Price GBP 50K (Rs 59 Lakh)",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/tvs-norton-manx-r-first-edition-launch-price-gbp-50k-rs-59-lakh-12563835.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-norton-manx-r-first-edition-4.jpg",
+        "why": "Norton's new 1,200cc 72° V4 makes 206 bhp; the 201 kg First Edition costs £50,000 in the UK."
       },
       {
-        "title": "Can India's Deeptech Startups Turn Innovation Into Revenue In 2027?",
-        "source": "Inc42",
-        "url": "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
-        "img": "https://asset.inc42.com/2026/12/Deeptech-Outlook-2027-socl0.jpg",
-        "why": "Indian spacetech raised $273 Mn across 20 rounds, up 103%; robotics and physical AI startups raised $43.7 Mn, up 146%."
+        "title": "New Bajaj Pulsar NS125 Launch Price Rs 1 Lakh – TFT, Google Maps, Ride Modes",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/new-bajaj-pulsar-ns125-launch-price-rs-1-lakh-tft-google-maps-ride-modes-12563856.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/New-Bajaj-Pulsar-NS125-launch-price-1.jpg",
+        "why": "Three variants from Rs 1.00–1.11 lakh; the top one gets a 5-inch TFT with Google Maps mirroring."
       },
       {
-        "title": "US Senate passes AI chip export curbs, and the House may vote Monday",
-        "source": "The Next Web",
-        "url": "https://thenextweb.com/news/senate-passes-chip-export-controls-overwatch-match-chip-security-act",
-        "img": "https://media.thenextweb.com/2026/10/us-flag-capitol-dome-washington.jpg",
-        "why": "The package adds location checks on advanced AI chips and would block chipmaking-tool sales to firms in adversary countries."
+        "title": "KTM Sales Breakup Nov 2026 – 125, 160, 200, 250, 350, 390",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/ktm-sales-breakup-nov-2026-125-160-200-250-350-390-12563878.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-6.jpg",
+        "why": "KTM sold 9,761 units, down 11.26% YoY; the 160/200 range led with 4,529 units."
       }
     ]
   },
@@ -66,51 +66,51 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Mahindra Beacon Electric SUV New Teaser Reveals Exterior Design",
+        "title": "Maruti Fronx CNG Facelift Spied With New Alloy Wheel Design Before Launch",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/mahindra-beacon-electric-suv-new-teaser-reveals-exterior-design-12563804.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/Mahindra-Beacon-Electric-SUV-teaser-7.jpg",
-        "why": "Mahindra's flagship EV, launching 11 Jan, shows C-shaped DRLs, digital mirrors, frameless windows and pop-out door handles."
+        "url": "https://www.rushlane.com/maruti-fronx-cng-facelift-spied-with-new-alloy-wheel-design-before-launch-12563833.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-fronx-cng-facelift-spied-testing-before-lauch-4.jpg",
+        "why": "Expected in 2027 with the Baleno's 3-cylinder Z12E engine, and possibly a segment-first series hybrid."
       },
       {
-        "title": "Maruti Samurai Name Likely For Upcoming YMC Electric Car – Spied During TVC Shoot",
+        "title": "Hyundai Fortuner Rival Interior, Exterior Spied Before Launch",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/maruti-samurai-name-likely-for-upcoming-ymc-electric-car-12563822.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-ymc-electric-car-spied-tvc-shoot.jpg",
-        "why": "A larger five-seater on the eVitara platform, expected at the Bharat Auto Expo in February 2027."
+        "url": "https://www.rushlane.com/hyundai-fortuner-rival-interior-exterior-spied-before-launch-12563739.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-ni1i-fortuner-rival-spied-testing-exterior-interior-cover.jpg",
+        "why": "Codenamed Ni1i, it may use the Sorento's N3 platform, with production expected at Talegaon near Pune in 2027."
       },
       {
-        "title": "Toyota Innova HyCross Limo Launch Price Rs 19.99 L – For Taxi Segment",
+        "title": "India Made VW Virtus For Africa Scores 2 Star Safety – Global NCAP",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/toyota-innova-hycross-limo-launch-price-rs-19-99-l-for-taxi-segment-12563798.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-toyota-innova-hycross-limo-launch.jpg",
-        "why": "A fleet-only monocoque hybrid that runs on E20 to E85 ethanol blends, rated at 22.58 km/l on E20."
+        "url": "https://www.rushlane.com/india-made-vw-virtus-for-africa-scores-2-star-safety-global-ncap-12563741.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/vw-virtus-polo-sedan-2-airbag-gncap-crash-test-7.jpg",
+        "why": "The two-airbag African spec scored 2 stars for adults; the six-airbag India-spec Virtus holds 5 stars."
       }
     ]
   },
   {
-    "topic": "Motorcycles",
+    "topic": "Deep tech",
     "stories": [
       {
-        "title": "LiveWire to cut 56 jobs as Harley-Davidson's electric motorcycle venture faces uncertain future",
-        "source": "Visordown",
-        "url": "https://www.visordown.com/news/livewire-cut-56-jobs-harley-davidsons-electric-motorcycle-venture-faces-uncertain-future",
-        "img": "https://www.visordown.com/sites/default/files/field/image/2023-livewire-s2-del-mar-launch-edition-first-look-electic-motorcycle-ev-4.jpg",
-        "why": "LiveWire filed for Chapter 11 after selling 599 bikes in nine months of 2026 against a $55 million net loss."
+        "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
+        "source": "The Next Web",
+        "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
+        "img": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.jpg",
+        "why": "It writes curbs on Nvidia's top chips into law and raises the maximum fine per violation to $1.2 million."
       },
       {
-        "title": "New VinFast Electric Cruiser Bike Patented In India",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/new-vinfast-electric-cruiser-bike-patented-in-india-12563802.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/vinfast-sudub-electric-cruiser-bike-patented-in-india-4.jpg",
-        "why": "The low-slung Sudub bobber is one of four performance EV concepts VinFast has shown; production plans are unclear."
+        "title": "China's Hygon turns to diamond to cool its 3,000W answer to Nvidia's B300",
+        "source": "TechRadar",
+        "url": "https://techradar.com/pro/chinas-hygon-turns-to-diamond-to-cool-its-3-000w-answer-to-nvidias-b300-but-its-own-numbers-show-how-wide-the-gap-still-is",
+        "img": "https://cdn.mos.cms.futurecdn.net/vF48qY67eRwpbseexRPm59-1920-80.png",
+        "why": "The DCU-4G has 288GB HBM3E but, by Hygon's own figures, 42–64% of the B300's AI compute."
       },
       {
-        "title": "350cc To 500cc Motorcycle Sales Nov 2026 – RE, Honda, Triumph, KTM, Bajaj, Aprilia, Hero, Kawasaki",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/350cc-to-500cc-motorcycle-sales-nov-2026-re-honda-triumph-12563769.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-royal-enfield-classic-350-white-colour-launch-price-6.jpg",
-        "why": "The segment grew 18.6% to 1,15,366 units; Royal Enfield held 84.52%, and Honda's CB350 rose 166.75%."
+        "title": "10 big developments in India's deep-tech and defence sectors",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+        "img": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/LADAKH26-1797770438838.jpg",
+        "why": "Includes Semicon 2.0's chip design pillar: seed funding of up to Rs 15 crore for startups and MSMEs."
       }
     ]
   },
@@ -118,25 +118,22 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Ice Cream Brand HOCCO Bags ₹460 Cr To Expand Pan-India",
+        "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ice-cream-brand-hocco-bags-%e2%82%b9460-cr-to-expand-pan-india/",
-        "img": "https://asset.inc42.com/2026/12/Hocco-SM.png",
-        "why": "Sofina's round is ₹290 Cr fresh capital to expand manufacturing; HOCCO closed FY26 with over ₹530 Cr in net sales."
+        "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
+        "why": "The first cheque from BlueGreen's debut fund goes to the EV battery-swapping network ahead of its IPO."
       },
       {
-        "title": "How IndiaShoppe Built A ₹1,297 Cr House Of Brands With Just One Distribution Network",
+        "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
         "source": "Inc42",
-        "url": "https://inc42.com/startups/how-indiashoppe-built-a-%e2%82%b91297-cr-house-of-brands-with-just-one-distribution-network/",
-        "img": "https://asset.inc42.com/2026/12/IndiaShoppe-Leadership-social.jpg",
-        "why": "About 90% of orders come offline, all transacted digitally through its app; it targets ₹1,760 Cr revenue in five years."
+        "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
+        "why": "Lightrock's ₹150 Cr backs Metafin's expansion of solar financing in rural India."
       },
       {
-        "title": "[Update] Exclusive: Traya Raises ₹500 Cr From Verlinvest",
+        "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/update-exclusive-traya-raises-%E2%82%B9500-cr-from-verlinvest/",
-        "img": "https://asset.inc42.com/2026/10/Traya-Funding-Social.jpg",
-        "why": "₹150 Cr is fresh capital for offline centres, an R&D facility and international expansion; ₹350 Cr is secondary."
+        "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
+        "why": "A ₹8.24 Cr claim from Coverfox surfaces as the insurtech prepares to list."
       }
     ]
   },
@@ -144,25 +141,22 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "SEBI Halves Minimum SME IPO Application Size To ₹1 Lakh",
+        "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/sebi-halves-minimum-sme-ipo-application-size-to-%e2%82%b91-lakh/",
-        "img": "https://asset.inc42.com/2026/09/SEBI-task-force-featured.png",
-        "why": "Reverses the 2025 increase to ₹2 lakh; minimum allottees rise from 200 to 500."
+        "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
+        "why": "Fresh ₹200 Cr capital for the Jio Financial–Allianz reinsurance joint venture."
       },
       {
-        "title": "The Missing Key In India's Toy Story",
+        "title": "PRISM Moves To Pare Debt After IPO",
         "source": "Inc42",
-        "url": "https://inc42.com/features/the-missing-key-in-indias-toy-story/",
-        "img": "https://asset.inc42.com/2026/12/soc-2-2.jpg",
-        "why": "Toy imports are 38% below FY19 levels, and a single toy mould can cost ₹50 lakh to ₹1 Cr."
+        "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
+        "why": "OYO's parent turns to cutting borrowings, the main use it set for its IPO proceeds."
       },
       {
-        "title": "Japan's Marubeni Corp eyes major real estate investment in India with JV",
-        "source": "The Week",
-        "url": "https://www.theweek.in/news/biz-tech/2026/12/22/marubeni-mt-k-kapital-joint-venture.html",
-        "img": "https://img.theweek.in/content/dam/week/en/archive/news/biz-tech/images/2026/12/22/marubeni-mt-k-capital.jpg",
-        "why": "A $450 million residential credit fund with Mt K Kapital; Marubeni aims to grow its India business tenfold in a decade."
+        "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/",
+        "why": "Another partial exit by Norwest from the listed media-tech SaaS company."
       }
     ]
   }
@@ -170,53 +164,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Wed 23 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Thu 24 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +338,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Mon 28 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +425,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Pineapple Crush",
-    "artist": "Lone",
-    "id": "17PdTsY9iIpPKZvQxP2OLk",
-    "why": "Bright, rave-tinged house at about 127 BPM from Nottingham producer Lone, in the melodic UK lane of the Bicep tracks you've been playing."
+    "title": "Sun & Moon (Original Mix)",
+    "artist": "Above & Beyond, Richard Bedford",
+    "id": "4rfhAoZjGwraqwX1w47uij",
+    "why": "Melodic trance at about 134 BPM from London trio Above & Beyond, right in line with the Three Drives and Oakenfold tracks you've been playing."
   },
   "playlist": {
     "name": "Weekly Discovery Electronic",
@@ -442,63 +436,59 @@ const MUSIC = {
     "date": "2026-12-21"
   },
   "lately": [
+    "Three Drives On A Vinyl",
     "BICEP",
-    "Foo Fighters",
-    "Deftones",
-    "CH@NC3",
-    "Mr Roy",
-    "Kolter"
+    "Paul Oakenfold",
+    "Olive",
+    "YORK",
+    "Reflekt"
   ]
 };
 
 const LEARN = {
-  "term": "The Kamm tail: cutting the teardrop short",
-  "body": "A teardrop is the ideal low-drag shape, but its long tapering tail is impractical on a road vehicle. In the 1930s Reinhard Koenig-Fachsenfeld and Wunibald Kamm, working in Stuttgart, showed that the tail can be chopped off abruptly with only a small drag penalty, because the turbulent wake behind the flat cut acts like a 'virtual' continuation of the taper. Kamm's rule of thumb truncates the body where its cross-section has shrunk to about 50% of the maximum; by then most of the flow has already lost energy and would separate anyway. His 1938 BMW 328 prototype reached a Cd of 0.25, and the idea runs through the Ferrari 250 GTO, Honda Insight and Toyota Prius. The common overstatement is that a Kammback beats a full teardrop: it does not, it is a packaging compromise, and the crisp, sharp-edged cut-off is what fixes the separation line, so a rounded-off tail loses much of the benefit.",
+  "term": "Weld lines: where melt fronts meet",
+  "body": "In injection moulding, a weld line (knit line) forms wherever two melt fronts meet: behind a core pin or hole, around an insert, or between two gates. The fronts arrive with partly frozen, cooler skins, so the polymer chains interdiffuse only shallowly and the joint is weaker and often visible as a fine V-notch or gloss change. Head-on knit lines are weaker than 'meld lines', where the fronts meet at a shallow angle and keep flowing together; glass-filled grades suffer most because the fibres lie parallel to the joint instead of bridging it. The designer's real levers are gate position, wall thickness and flow leaders, which move the line into a hidden, low-stress zone, while hotter melt and mould and good venting only weaken its appearance. A common overstatement is that process settings can remove weld lines; techniques like rapid heat-cycle moulding can hide them on gloss parts, but metallic and pearlescent finishes still show them because the flakes orient along the joint.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Teardrop",
-        "note": "Lowest drag, but far too long"
+        "label": "Split",
+        "note": "Melt divides around a hole, pin or insert"
       },
       {
-        "label": "Taper",
-        "note": "Flow loses energy as the tail narrows"
+        "label": "Cool",
+        "note": "Each front grows a cooler, stiffer skin"
       },
       {
-        "label": "Cut at 50%",
-        "note": "Truncate at half the max cross-section",
+        "label": "Meet",
+        "note": "Fronts collide: weak, often visible line",
         "hl": true
       },
       {
-        "label": "Kammback",
-        "note": "Short tail, sharp edge, small drag penalty"
+        "label": "Relocate",
+        "note": "Move gates so it lands hidden, low-stress"
       }
     ],
-    "caption": "How Kamm shortened the ideal aerodynamic tail"
-  },
-  "source": {
-    "name": "Wikipedia: Kammback",
-    "url": "https://en.wikipedia.org/wiki/Kammback"
+    "caption": "How a weld line forms and where to steer it"
   },
   "past": [
+    "The Kamm tail: cutting the teardrop short",
     "Root-2 rectangles and ISO 216 sizes",
     "Metamerism: when matched colours stop matching",
     "Tumblehome: the inward lean of the greenhouse",
-    "Zebra analysis: reading continuity in stripes",
-    "Product pareidolia: why fronts read as faces"
+    "Zebra analysis: reading continuity in stripes"
   ]
 };
 
 const DESIGN = {
-  "name": "Panton Chair",
-  "designer": "Verner Panton (produced by Vitra)",
-  "year": "1960 (in production from 1967)",
-  "why": "It is a single cantilevered piece of moulded plastic, with seat, back and base flowing into one continuous S-curve and no legs or joints at all. Panton spent years waiting for materials and moulding processes that could make the form work, which makes it a lesson in how a shape can be ahead of its manufacturing.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Panton_Chair_by_Verner_Panton.JPG?width=1200",
+  "name": "Dyson DC01 vacuum cleaner",
+  "designer": "James Dyson",
+  "year": "1993",
+  "why": "Cyclonic separation replaced the bag, so suction no longer dropped as the cleaner filled, and the clear bin turned that working principle into the product's visual identity. It is a case study in letting the mechanism shape the form and in iterating relentlessly on prototypes before committing to tooling.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyson_DC01._01.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Panton_Chair_by_Verner_Panton.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Dyson_DC01._01.jpg"
   }
 };
 
@@ -581,4 +571,3 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
-
