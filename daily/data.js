@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "24 Dec 2026, 7:03 AM IST";
+const UPDATED = "25 Dec 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "Don't undertake a project unless it is manifestly important and nearly impossible.",
-  "author": "Edwin Land"
+  "text": "It is possible to fly without motors, but not without knowledge and skill.",
+  "author": "Wilbur Wright"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "TVS Norton Manx R First Edition Launch Price GBP 50K (Rs 59 Lakh)",
+        "title": "TVS Apache RTE Race Bike Sets Two New Performance Records – Details",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/tvs-norton-manx-r-first-edition-launch-price-gbp-50k-rs-59-lakh-12563835.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-norton-manx-r-first-edition-4.jpg",
-        "why": "Norton's new 1,200cc 72° V4 makes 206 bhp; the 201 kg First Edition costs £50,000 in the UK."
+        "url": "https://www.rushlane.com/tvs-apache-rte-race-bike-sets-two-new-performance-records-details-12563909.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-racing-sets-two-new-performance-records-with-apache-rte-race-bike-cover.jpg",
+        "why": "TVS's electric race bike ran a 9.962s quarter mile and hit 288 km/h at Hosur's TAAL track."
       },
       {
-        "title": "New Bajaj Pulsar NS125 Launch Price Rs 1 Lakh – TFT, Google Maps, Ride Modes",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/new-bajaj-pulsar-ns125-launch-price-rs-1-lakh-tft-google-maps-ride-modes-12563856.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/New-Bajaj-Pulsar-NS125-launch-price-1.jpg",
-        "why": "Three variants from Rs 1.00–1.11 lakh; the top one gets a 5-inch TFT with Google Maps mirroring."
+        "title": "All MotoGP teams agree on introducing a transfer window",
+        "source": "Autosport",
+        "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/",
+        "img": "https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg",
+        "why": "After a 2027 rider market that ran until 23 Dec, a football-style signing window could come next cycle."
       },
       {
-        "title": "KTM Sales Breakup Nov 2026 – 125, 160, 200, 250, 350, 390",
+        "title": "Bajaj Freedom CNG Price Hiked Up To Rs 2K – Base, Mid Variants Axed",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/ktm-sales-breakup-nov-2026-125-160-200-250-350-390-12563878.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/ktm-160-duke-updated-reach-showrooms-6.jpg",
-        "why": "KTM sold 9,761 units, down 11.26% YoY; the 160/200 range led with 4,529 units."
+        "url": "https://www.rushlane.com/bajaj-freedom-cng-price-hiked-up-to-rs-2k-base-mid-variants-axed-12563884.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2024/12/bajaj-freedom-cng-price-cut-december-2024-cover.jpg",
+        "why": "Only the top Disc LED variant remains, now Rs 1,19,776, up Rs 9,776 since the 2024 launch."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Maruti Fronx CNG Facelift Spied With New Alloy Wheel Design Before Launch",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/maruti-fronx-cng-facelift-spied-with-new-alloy-wheel-design-before-launch-12563833.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-fronx-cng-facelift-spied-testing-before-lauch-4.jpg",
-        "why": "Expected in 2027 with the Baleno's 3-cylinder Z12E engine, and possibly a segment-first series hybrid."
+        "title": "Tata Motors weighs Maruti-like mass-premium retail split",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/tata-motors-weighs-maruti-like-mass-premium-retail-split-441671",
+        "img": "https://asset.autocarindia.com/static/news/images/20261224_120745_bb3ae1be.jpg",
+        "why": "Sierra, Harrier and Safari could move to premium outlets ahead of Avinya, like Maruti's Arena and Nexa."
       },
       {
-        "title": "Hyundai Fortuner Rival Interior, Exterior Spied Before Launch",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/hyundai-fortuner-rival-interior-exterior-spied-before-launch-12563739.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-ni1i-fortuner-rival-spied-testing-exterior-interior-cover.jpg",
-        "why": "Codenamed Ni1i, it may use the Sorento's N3 platform, with production expected at Talegaon near Pune in 2027."
+        "title": "Nissan, Toyota in talks for engine development and supply tie-up",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/nissan-toyota-in-talks-for-engine-development-and-supply-tie-up-441670",
+        "img": "https://asset.autocarindia.com/static/news/images/20261224_080559_39088b63.jpeg",
+        "why": "Per Reuters, Toyota may supply hybrid powertrains to Nissan to cut costs against Chinese carmakers."
       },
       {
-        "title": "India Made VW Virtus For Africa Scores 2 Star Safety – Global NCAP",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/india-made-vw-virtus-for-africa-scores-2-star-safety-global-ncap-12563741.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/vw-virtus-polo-sedan-2-airbag-gncap-crash-test-7.jpg",
-        "why": "The two-airbag African spec scored 2 stars for adults; the six-airbag India-spec Virtus holds 5 stars."
+        "title": "Skoda Peaq spied in India for the first time",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/skoda-peaq-spied-in-india-for-the-first-time-441669",
+        "img": "https://asset.autocarindia.com/static/news/images/20261224_071331_6a55b589.jpg",
+        "why": "Skoda's flagship electric SUV, up to 647 km range, is expected as a Q2 2027 import at Rs 60–70 lakh."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "US House sends AI chip export curbs to Trump after a 331-0 vote",
-        "source": "The Next Web",
-        "url": "https://thenextweb.com/news/house-passes-ai-chip-export-controls-331-0-trump",
-        "img": "https://media.thenextweb.com/2026/12/us-capitol-washington-dc-west-front-plaza.jpg",
-        "why": "It writes curbs on Nvidia's top chips into law and raises the maximum fine per violation to $1.2 million."
+        "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
+        "source": "Tom's Hardware",
+        "url": "https://tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+        "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-2000-80.jpg",
+        "why": "SK hynix has deals covering over half its 2027–28 output; carmakers and phone makers are locking in too."
       },
       {
-        "title": "China's Hygon turns to diamond to cool its 3,000W answer to Nvidia's B300",
-        "source": "TechRadar",
-        "url": "https://techradar.com/pro/chinas-hygon-turns-to-diamond-to-cool-its-3-000w-answer-to-nvidias-b300-but-its-own-numbers-show-how-wide-the-gap-still-is",
-        "img": "https://cdn.mos.cms.futurecdn.net/vF48qY67eRwpbseexRPm59-1920-80.png",
-        "why": "The DCU-4G has 288GB HBM3E but, by Hygon's own figures, 42–64% of the B300's AI compute."
+        "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/sarvam-2026-12-24-10-39-36.png",
+        "why": "GPU and infrastructure costs hit Rs 340 Cr at India's sovereign-LLM startup; it got a Rs 104 Cr IndiaAI grant."
       },
       {
-        "title": "10 big developments in India's deep-tech and defence sectors",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
-        "img": "https://images.yourstory.com/cs/2/07f6d7f0ed8e11ed819979969b4b51e2/LADAKH26-1797770438838.jpg",
-        "why": "Includes Semicon 2.0's chip design pillar: seed funding of up to Rs 15 crore for startups and MSMEs."
+        "title": "New Super Humanoid packs a massive 1,300-pound lifting capacity",
+        "source": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
+        "img": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/SUPER-HUMANOID-ROBOT.jpg",
+        "why": "KNR Systems' 9.5 ft humanoid targets shipbuilding, steel and nuclear decommissioning, piloted before going autonomous."
       }
     ]
   },
@@ -118,22 +118,24 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "BlueGreen Ventures Makes Maiden Investment In IPO-Bound Battery Smart",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/bluegreen-ventures-makes-first-fund-investment-in-battery-smart/",
-        "why": "The first cheque from BlueGreen's debut fund goes to the EV battery-swapping network ahead of its IPO."
+        "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
+        "why": "Eicher adds a manufacturing and supply-chain tie-up as Bounce plans to grow its rental fleet from 15,000 to 1 lakh."
       },
       {
-        "title": "Metafin Nets ₹150 Cr From Lightrock To Expand Rural Solar Financing",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/metafin-nets-%e2%82%b9150-cr-from-lightrock-to-expand-rural-solar-financing/",
-        "why": "Lightrock's ₹150 Cr backs Metafin's expansion of solar financing in rural India."
+        "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/09/29/hocco-2025-09-29-10-10-18.png",
+        "why": "Rs 290 Cr is primary capital for manufacturing and cold chain, aiming for pan-India presence by 2028."
       },
       {
-        "title": "Acko Faces ₹8.24 Cr Claim From Coverfox Ahead Of IPO",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/acko-faces-%e2%82%b98-24-cr-claim-from-coverfox-ahead-of-ipo/",
-        "why": "A ₹8.24 Cr claim from Coverfox surfaces as the insurtech prepares to list."
+        "title": "Unacademy's Roman Saini, Sumit Jain launch AI fund Longshot Capital",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/01-2026-12-24-11-34-42.png",
+        "why": "A new AI and deeptech fund targeting a Rs 700 Cr corpus, with a first close planned for January 2027."
       }
     ]
   },
@@ -141,22 +143,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Jio Financial Services, Allianz Infuse ₹200 Cr Into Reinsurance JV",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/jio-financial-services-allianz-infuse-%e2%82%b9200-cr-into-reinsurance-jv/",
-        "why": "Fresh ₹200 Cr capital for the Jio Financial–Allianz reinsurance joint venture."
+        "title": "Groww crosses 5 Cr demat accounts, commands over 20% market share",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/11/21/groww-2025-11-21-14-36-06.png",
+        "why": "First Indian platform past 5 crore demat accounts, 20.48% of India's 24.6 crore total."
       },
       {
-        "title": "PRISM Moves To Pare Debt After IPO",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/prism-moves-to-pare-debt-after-ipo/",
-        "why": "OYO's parent turns to cutting borrowings, the main use it set for its IPO proceeds."
+        "title": "Scripbox files confidential IPO papers with SEBI",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/11/05/scripbox-2026-11-05-11-28-35.png",
+        "why": "The wealthtech turned profitable in FY25 with Rs 12.7 Cr net profit on Rs 107.2 Cr revenue."
       },
       {
-        "title": "Norwest Sells Amagi Shares Worth ₹77 Cr",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/norwest-sells-amagi-shares-worth-%e2%82%b977-cr/",
-        "why": "Another partial exit by Norwest from the listed media-tech SaaS company."
+        "title": "INDmoney's operating revenue grows 63% to Rs 269 Cr in FY26",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/indmoney-2026-12-24-15-20-48.png",
+        "why": "EBITDA loss narrowed 86% to Rs 23.6 Cr; about 70% of revenue now comes from recurring investor activity."
       }
     ]
   }
@@ -164,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Thu 24 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Fri 25 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -383,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Tue 29 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -405,7 +410,7 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Off-season. Qatar GP at Lusail follows on 12–14 Mar 2027. Ducati has named Raul Fernandez to replace the retiring Marc Marquez for 2027.",
+  "note": "Off-season. Qatar GP at Lusail follows on 12–14 Mar 2027. Ducati has named Raul Fernandez to replace the retiring Marc Marquez, and Trackhouse signed Moto2 champion Manu Gonzalez to complete the 2027 grid.",
   "source": {
     "name": "motogp.com: 2027 pre-season dates",
     "url": "https://www.motogp.com/en/news/2026/09/02/2027-motogp-pre-season-dates-confirmed/1088122"
@@ -425,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Sun & Moon (Original Mix)",
-    "artist": "Above & Beyond, Richard Bedford",
-    "id": "4rfhAoZjGwraqwX1w47uij",
-    "why": "Melodic trance at about 134 BPM from London trio Above & Beyond, right in line with the Three Drives and Oakenfold tracks you've been playing."
+    "title": "Out Of The Blue",
+    "artist": "System F",
+    "id": "7fIfO8fZ55Eq5qtd5vCd6z",
+    "why": "Ferry Corsten's 1999 trance anthem as System F, around 140 BPM, a close cousin of the Three Drives and Paul van Dyk tracks in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Electronic",
@@ -437,7 +442,7 @@ const MUSIC = {
   },
   "lately": [
     "Three Drives On A Vinyl",
-    "BICEP",
+    "Paul van Dyk",
     "Paul Oakenfold",
     "Olive",
     "YORK",
@@ -446,49 +451,53 @@ const MUSIC = {
 };
 
 const LEARN = {
-  "term": "Weld lines: where melt fronts meet",
-  "body": "In injection moulding, a weld line (knit line) forms wherever two melt fronts meet: behind a core pin or hole, around an insert, or between two gates. The fronts arrive with partly frozen, cooler skins, so the polymer chains interdiffuse only shallowly and the joint is weaker and often visible as a fine V-notch or gloss change. Head-on knit lines are weaker than 'meld lines', where the fronts meet at a shallow angle and keep flowing together; glass-filled grades suffer most because the fibres lie parallel to the joint instead of bridging it. The designer's real levers are gate position, wall thickness and flow leaders, which move the line into a hidden, low-stress zone, while hotter melt and mould and good venting only weaken its appearance. A common overstatement is that process settings can remove weld lines; techniques like rapid heat-cycle moulding can hide them on gloss parts, but metallic and pearlescent finishes still show them because the flakes orient along the joint.",
+  "term": "K-factor: where a sheet-metal bend neither stretches nor shrinks",
+  "body": "When sheet metal is bent, the outer fibres stretch and the inner fibres compress; somewhere between them lies the neutral axis, which keeps its original length. The K-factor is that axis's position as a fraction of thickness, measured from the inside face, and it sets the flat-pattern length through the bend allowance: BA = (π/180) × angle × (R + K·t). The common shortcut that K is 0.5, with the neutral axis at mid-thickness, only holds for generous bend radii; in tight bends the material yields more on the outside and the axis shifts inward, so K typically falls towards 0.3–0.45. K also depends on material, temper, grain direction and tooling such as air bending versus bottoming, which is why fabricators calibrate it from test bends rather than trusting a CAD default. For an industrial designer it explains why flat blanks drawn by eye come out short or long, and why inside radius should be specified in relation to sheet thickness, not as an arbitrary sharp corner.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Split",
-        "note": "Melt divides around a hole, pin or insert"
+        "label": "Outside",
+        "note": "Outer fibres stretch in tension"
       },
       {
-        "label": "Cool",
-        "note": "Each front grows a cooler, stiffer skin"
-      },
-      {
-        "label": "Meet",
-        "note": "Fronts collide: weak, often visible line",
+        "label": "Neutral",
+        "note": "Axis at K·t keeps its original length",
         "hl": true
       },
       {
-        "label": "Relocate",
-        "note": "Move gates so it lands hidden, low-stress"
+        "label": "Inside",
+        "note": "Inner fibres compress"
+      },
+      {
+        "label": "Unfold",
+        "note": "BA = angle·(R + K·t) sets the flat blank"
       }
     ],
-    "caption": "How a weld line forms and where to steer it"
+    "caption": "Where the neutral axis sits sets the flat pattern"
+  },
+  "source": {
+    "name": "Wikipedia: Bending (metalworking)",
+    "url": "https://en.wikipedia.org/wiki/Bending_(metalworking)"
   },
   "past": [
+    "Weld lines: where melt fronts meet",
     "The Kamm tail: cutting the teardrop short",
     "Root-2 rectangles and ISO 216 sizes",
     "Metamerism: when matched colours stop matching",
-    "Tumblehome: the inward lean of the greenhouse",
-    "Zebra analysis: reading continuity in stripes"
+    "Tumblehome: the inward lean of the greenhouse"
   ]
 };
 
 const DESIGN = {
-  "name": "Dyson DC01 vacuum cleaner",
-  "designer": "James Dyson",
-  "year": "1993",
-  "why": "Cyclonic separation replaced the bag, so suction no longer dropped as the cleaner filled, and the clear bin turned that working principle into the product's visual identity. It is a case study in letting the mechanism shape the form and in iterating relentlessly on prototypes before committing to tooling.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Dyson_DC01._01.jpg?width=1200",
+  "name": "KitchenAid Model K stand mixer",
+  "designer": "Egmont Arens",
+  "year": "1937",
+  "why": "Arens wrapped the motor, gearbox and tilt-head in one continuous streamlined casting, giving a low-cost mixer the silhouette that KitchenAid still sells, and later trademarked, today. It shows how a strong, stable overall form can outlive decades of colour, motor and attachment changes underneath.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/KitchenAid_Model_K.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Dyson_DC01._01.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:KitchenAid_Model_K.jpg"
   }
 };
 
@@ -571,3 +580,4 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
+
