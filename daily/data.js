@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "25 Dec 2026, 6:53 AM IST";
+const UPDATED = "26 Dec 2026, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "It is possible to fly without motors, but not without knowledge and skill.",
-  "author": "Wilbur Wright"
+  "text": "Success represents the 1% of your work which results from the 99% that is called failure.",
+  "author": "Soichiro Honda"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "TVS Apache RTE Race Bike Sets Two New Performance Records – Details",
+        "title": "350cc Royal Enfield Bikes Getting 6th Gear – Classic, Bullet, Hunter, Meteor",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/tvs-apache-rte-race-bike-sets-two-new-performance-records-details-12563909.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-racing-sets-two-new-performance-records-with-apache-rte-race-bike-cover.jpg",
-        "why": "TVS's electric race bike ran a 9.962s quarter mile and hit 288 km/h at Hosur's TAAL track."
+        "url": "https://www.rushlane.com/350cc-royal-enfield-bikes-getting-6th-gear-classic-bullet-hunter-meteor-12563973.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-royal-enfield-classic-350-white-colour-launch-price-2.jpg",
+        "why": "A revised gearbox adds a sixth gear to RE's best-selling 350s, rolling out in phases through 2027."
       },
       {
-        "title": "All MotoGP teams agree on introducing a transfer window",
-        "source": "Autosport",
-        "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/",
-        "img": "https://cdn-1.motorsport.com/images/amp/6AlvlZwY/s6/carlos-ezpeleta-ceo-de-dorna-s-2.jpg",
-        "why": "After a 2027 rider market that ran until 23 Dec, a football-style signing window could come next cycle."
+        "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/next-gen-bajaj-pulsar-220f-launch-in-early-2027-tft-maps-usd-12563976.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2025/12/2026-bajaj-pulsar-220-reach-showrooms-9.jpg",
+        "why": "Bajaj confirmed a next-gen 220F: new chassis with rear mono-shock, likely a TFT with Google Maps mirroring."
       },
       {
-        "title": "Bajaj Freedom CNG Price Hiked Up To Rs 2K – Base, Mid Variants Axed",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/bajaj-freedom-cng-price-hiked-up-to-rs-2k-base-mid-variants-axed-12563884.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2024/12/bajaj-freedom-cng-price-cut-december-2024-cover.jpg",
-        "why": "Only the top Disc LED variant remains, now Rs 1,19,776, up Rs 9,776 since the 2024 launch."
+        "title": "MotoGP unveils new 2027 timetable to avoid F1 clashes",
+        "source": "Motorsport Week",
+        "url": "https://www.motorsportweek.com/2026/12/22/motogp-unveils-new-2027-timetable-to-avoid-f1-clashes/",
+        "img": "https://www.motorsportweek.com/wp-content/uploads/2026/12/2025_12_GP_Germany_18549.jpg",
+        "why": "Sunday GPs move to 15:00 and Sprints to 16:00, and the warm-up is scrapped, from Thailand in March."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Tata Motors weighs Maruti-like mass-premium retail split",
+        "title": "Hyundai Ioniq P interior spied with Pleos Connect infotainment system",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/tata-motors-weighs-maruti-like-mass-premium-retail-split-441671",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_120745_bb3ae1be.jpg",
-        "why": "Sierra, Harrier and Safari could move to premium outlets ahead of Avinya, like Maruti's Arena and Nexa."
+        "url": "https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682",
+        "img": "https://asset.autocarindia.com/static/news/images/20261224_121114_82c65487.jpeg",
+        "why": "Hyundai's first compact EV for India debuts 16 Jan with Level 2 ADAS; expected at Rs 12–17 lakh."
       },
       {
-        "title": "Nissan, Toyota in talks for engine development and supply tie-up",
+        "title": "Every carmaker that announced a price hike for January 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/nissan-toyota-in-talks-for-engine-development-and-supply-tie-up-441670",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_080559_39088b63.jpeg",
-        "why": "Per Reuters, Toyota may supply hybrid powertrains to Nissan to cut costs against Chinese carmakers."
+        "url": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626",
+        "img": "https://asset.autocarindia.com/static/news/images/20261218_140622_079492af.jpeg",
+        "why": "Maruti, Hyundai, Tata, Mahindra and luxury brands raise prices from 1 January, citing input costs."
       },
       {
-        "title": "Skoda Peaq spied in India for the first time",
+        "title": "Upcoming Renault launches and debuts in 2027",
         "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/skoda-peaq-spied-in-india-for-the-first-time-441669",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_071331_6a55b589.jpg",
-        "why": "Skoda's flagship electric SUV, up to 647 km range, is expected as a Q2 2027 import at Rs 60–70 lakh."
+        "url": "https://www.autocarindia.com/car-news/upcoming-renault-launches-and-debuts-in-2027-441673",
+        "img": "https://asset.autocarindia.com/static/news/images/20261224_092056_9fd688db.jpg",
+        "why": "A seven-seat Duster-based SUV in Q1 and the Chennai-built Bridger sub-4m SUV, including an EV, in Q4."
       }
     ]
   },
@@ -92,25 +92,24 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
-        "source": "Tom's Hardware",
-        "url": "https://tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
-        "img": "https://cdn.mos.cms.futurecdn.net/7kzT6AooiLQM6sBGz8YDKg-2000-80.jpg",
-        "why": "SK hynix has deals covering over half its 2027–28 output; carmakers and phone makers are locking in too."
+        "title": "Big Tech's $81 Bn India Bet: Capacity First, Cheaper Compute Later?",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+        "img": "https://asset.inc42.com/2026/12/AI-Report-India-AI-Pledges-social-updated.jpg",
+        "why": "Amazon, Microsoft and Google have pledged about $81 Bn of AI commitments in India for 2026–2030."
       },
       {
-        "title": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/fintrackr/sarvam-ai-posts-rs-45-cr-revenue-in-fy26-losses-widen-to-rs-366-cr-12942753",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/sarvam-2026-12-24-10-39-36.png",
-        "why": "GPU and infrastructure costs hit Rs 340 Cr at India's sovereign-LLM startup; it got a Rs 104 Cr IndiaAI grant."
+        "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+        "img": "https://asset.inc42.com/2026/09/Ai-Agents-social.jpg",
+        "why": "A consultation weighs verifiable agent IDs, revocable permissions and human approval; comments due 31 Jan."
       },
       {
-        "title": "New Super Humanoid packs a massive 1,300-pound lifting capacity",
-        "source": "Interesting Engineering",
-        "url": "https://interestingengineering.com/ai-robotics/knr-systems-super-humanoid-industrial-robot",
-        "img": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/SUPER-HUMANOID-ROBOT.jpg",
-        "why": "KNR Systems' 9.5 ft humanoid targets shipbuilding, steel and nuclear decommissioning, piloted before going autonomous."
+        "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
+        "why": "Atomberg's components arm supplies motors and controllers to Voltas, Godrej and Blue Star."
       }
     ]
   },
@@ -118,24 +117,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Bounce raises $27 Mn led by Sofina, Eicher Motors joins the round",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-the-round-12940405",
-        "why": "Eicher adds a manufacturing and supply-chain tie-up as Bounce plans to grow its rental fleet from 15,000 to 1 lakh."
+        "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+        "img": "https://asset.inc42.com/2026/12/zouk-funding-social-.png",
+        "why": "Tata Capital led the vegan bag brand's Series C; it plans to grow from 30 to 100 stores in 18 months."
       },
       {
-        "title": "Ice cream brand Hocco raises Rs 460 Cr from Sofina",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/ice-cream-brand-hocco-raises-rs-460-cr-from-sofina-12938683",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/09/29/hocco-2025-09-29-10-10-18.png",
-        "why": "Rs 290 Cr is primary capital for manufacturing and cold chain, aiming for pan-India presence by 2028."
+        "title": "India's EV companies are exploring revenue streams beyond vehicle sales",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
+        "img": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/EVAltEarnings1600x900-1798088623374.jpg",
+        "why": "Ather's non-vehicle revenue hit 15% last quarter; MG says 12–15% of its EV sales use battery rental."
       },
       {
-        "title": "Unacademy's Roman Saini, Sumit Jain launch AI fund Longshot Capital",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/unacademys-roman-saini-sumit-jain-launch-ai-fund-longshot-capital-gaurav-munjal-joins-as-advisor-12943051",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/01-2026-12-24-11-34-42.png",
-        "why": "A new AI and deeptech fund targeting a Rs 700 Cr corpus, with a first close planned for January 2027."
+        "title": "Will Instant Househelp Get Its House In Order In 2027?",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+        "img": "https://asset.inc42.com/2026/12/Outlook-Instant-Help-Services_Social.jpg",
+        "why": "InstaHelp and Snabbit passed 1 lakh daily bookings, but still lose money on every order."
       }
     ]
   },
@@ -143,25 +143,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Groww crosses 5 Cr demat accounts, commands over 20% market share",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/groww-crosses-5-cr-demat-accounts-commands-over-20-market-share-12940263",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2025/11/21/groww-2025-11-21-14-36-06.png",
-        "why": "First Indian platform past 5 crore demat accounts, 20.48% of India's 24.6 crore total."
+        "title": "Ather Soars, Fino Falters: Inside New-Age Tech Stocks' Divided 2026",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/",
+        "img": "https://asset.inc42.com/2026/12/2026s-Biggest-Gainers-And-Losers-Year-In-Review-2026-Soc0.jpg",
+        "why": "Ather is up 186% this year; SEDEMAC and Tonbo led 2026 IPOs, while Fino and Turtlemint fell over 58%."
       },
       {
-        "title": "Scripbox files confidential IPO papers with SEBI",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/news/scripbox-files-confidential-ipo-papers-with-sebi-12942808",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/11/05/scripbox-2026-11-05-11-28-35.png",
-        "why": "The wealthtech turned profitable in FY25 with Rs 12.7 Cr net profit on Rs 107.2 Cr revenue."
+        "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+        "img": "https://asset.inc42.com/2025/08/MoS-Ashwini-Vaishnaw-social.png",
+        "why": "An online safety consultation also proposes AI-content labels and VPN registration; open till 31 Jan."
       },
       {
-        "title": "INDmoney's operating revenue grows 63% to Rs 269 Cr in FY26",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/fintrackr/indmoneys-operating-revenue-grows-63-to-rs-269-cr-in-fy26-12944101",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/24/indmoney-2026-12-24-15-20-48.png",
-        "why": "EBITDA loss narrowed 86% to Rs 23.6 Cr; about 70% of revenue now comes from recurring investor activity."
+        "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+        "img": "https://asset.inc42.com/2026/12/Cyberattack-social-1.png",
+        "why": "Unauthorised transactions forced the Thrissur lender to pause some digital services, now restored."
       }
     ]
   }
@@ -169,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Fri 25 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Sat 26 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Wed 30 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -410,7 +410,7 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Off-season. Qatar GP at Lusail follows on 12–14 Mar 2027. Ducati has named Raul Fernandez to replace the retiring Marc Marquez, and Trackhouse signed Moto2 champion Manu Gonzalez to complete the 2027 grid.",
+  "note": "Off-season. From 2027 the Sunday GP moves to 15:00 local and the Sprint to 16:00, and the warm-up is dropped. Qatar GP at Lusail follows on 12–14 Mar 2027.",
   "source": {
     "name": "motogp.com: 2027 pre-season dates",
     "url": "https://www.motogp.com/en/news/2026/09/02/2027-motogp-pre-season-dates-confirmed/1088122"
@@ -430,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Out Of The Blue",
-    "artist": "System F",
-    "id": "7fIfO8fZ55Eq5qtd5vCd6z",
-    "why": "Ferry Corsten's 1999 trance anthem as System F, around 140 BPM, a close cousin of the Three Drives and Paul van Dyk tracks in your recent plays."
+    "title": "Café del Mar",
+    "artist": "Energy 52",
+    "id": "57Og0l7MDIqHI2n1UTw6YK",
+    "why": "A Balearic trance classic at about 130 BPM, in the same melodic late-90s lane as the Three Drives and Paul van Dyk in your recent plays."
   },
   "playlist": {
     "name": "Weekly Discovery Electronic",
@@ -442,62 +442,62 @@ const MUSIC = {
   },
   "lately": [
     "Three Drives On A Vinyl",
+    "YORK",
     "Paul van Dyk",
     "Paul Oakenfold",
     "Olive",
-    "YORK",
     "Reflekt"
   ]
 };
 
 const LEARN = {
-  "term": "K-factor: where a sheet-metal bend neither stretches nor shrinks",
-  "body": "When sheet metal is bent, the outer fibres stretch and the inner fibres compress; somewhere between them lies the neutral axis, which keeps its original length. The K-factor is that axis's position as a fraction of thickness, measured from the inside face, and it sets the flat-pattern length through the bend allowance: BA = (π/180) × angle × (R + K·t). The common shortcut that K is 0.5, with the neutral axis at mid-thickness, only holds for generous bend radii; in tight bends the material yields more on the outside and the axis shifts inward, so K typically falls towards 0.3–0.45. K also depends on material, temper, grain direction and tooling such as air bending versus bottoming, which is why fabricators calibrate it from test bends rather than trusting a CAD default. For an industrial designer it explains why flat blanks drawn by eye come out short or long, and why inside radius should be specified in relation to sheet thickness, not as an arbitrary sharp corner.",
+  "term": "Trimmed vs untrimmed NURBS patches",
+  "body": "Every NURBS surface is a four-sided patch in its own UV parameter space; a trimmed surface keeps that full patch and hides whatever lies outside a boundary curve drawn on it. Trimming is fast and flexible, but the trim edge exists exactly only in parameter space, so in 3D neighbouring surfaces meet within a modelling tolerance rather than sharing one true edge, and tangency or curvature across a trim can only be approximated. Class-A modellers therefore build visible, highlight-carrying surfaces as untrimmed four-sided patches whose real edges are the boundaries, so position, tangency and curvature can be matched row by row of control points. The common claim that trimmed surfaces are simply bad is overstated: trims are normal for holes, cut lines and engineering detail, and downstream CAD and CAM handle them well. The rule matters where reflections are judged, because a clean patch layout with aligned isoparms makes highlights predictable and keeps edits local.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Outside",
-        "note": "Outer fibres stretch in tension"
+        "label": "Patch",
+        "note": "Every NURBS surface is four-sided in UV"
       },
       {
-        "label": "Neutral",
-        "note": "Axis at K·t keeps its original length",
+        "label": "Trim",
+        "note": "A curve on the surface hides the rest"
+      },
+      {
+        "label": "Tolerance",
+        "note": "Trim edges meet within tolerance, not exact"
+      },
+      {
+        "label": "Untrimmed",
+        "note": "True edges, so G2 can be matched",
         "hl": true
-      },
-      {
-        "label": "Inside",
-        "note": "Inner fibres compress"
-      },
-      {
-        "label": "Unfold",
-        "note": "BA = angle·(R + K·t) sets the flat blank"
       }
     ],
-    "caption": "Where the neutral axis sits sets the flat pattern"
+    "caption": "Why highlight surfaces prefer clean four-sided patches"
   },
   "source": {
-    "name": "Wikipedia: Bending (metalworking)",
-    "url": "https://en.wikipedia.org/wiki/Bending_(metalworking)"
+    "name": "Wikipedia: Non-uniform rational B-spline",
+    "url": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline"
   },
   "past": [
+    "K-factor: where a sheet-metal bend neither stretches nor shrinks",
     "Weld lines: where melt fronts meet",
     "The Kamm tail: cutting the teardrop short",
     "Root-2 rectangles and ISO 216 sizes",
-    "Metamerism: when matched colours stop matching",
-    "Tumblehome: the inward lean of the greenhouse"
+    "Metamerism: when matched colours stop matching"
   ]
 };
 
 const DESIGN = {
-  "name": "KitchenAid Model K stand mixer",
-  "designer": "Egmont Arens",
-  "year": "1937",
-  "why": "Arens wrapped the motor, gearbox and tilt-head in one continuous streamlined casting, giving a low-cost mixer the silhouette that KitchenAid still sells, and later trademarked, today. It shows how a strong, stable overall form can outlive decades of colour, motor and attachment changes underneath.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/KitchenAid_Model_K.jpg?width=1200",
+  "name": "Bertoia Diamond Chair",
+  "designer": "Harry Bertoia",
+  "year": "1952",
+  "why": "Bertoia bent and welded a lattice of steel rod into a shell that reads as almost all air, so a sturdy lounge chair carries very little visual weight. It shows how a structural grid can be the form itself rather than something hidden beneath upholstery.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Diamond_Chair_-_Harry_Bertoia,_MNAM.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:KitchenAid_Model_K.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Diamond_Chair_-_Harry_Bertoia,_MNAM.jpg"
   }
 };
 
