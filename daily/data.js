@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "26 Dec 2026, 6:53 AM IST";
+const UPDATED = "27 Dec 2026, 7:03 AM IST";
 
 const QUOTE = {
-  "text": "Success represents the 1% of your work which results from the 99% that is called failure.",
-  "author": "Soichiro Honda"
+  "text": "In the beginning I looked around and could not find quite the car I dreamed of. So I decided to build it myself.",
+  "author": "Ferry Porsche"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "350cc Royal Enfield Bikes Getting 6th Gear – Classic, Bullet, Hunter, Meteor",
+        "title": "New Royal Enfield Roadster Spied – RE's First 250cc?",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/350cc-royal-enfield-bikes-getting-6th-gear-classic-bullet-hunter-meteor-12563973.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-royal-enfield-classic-350-white-colour-launch-price-2.jpg",
-        "why": "A revised gearbox adds a sixth gear to RE's best-selling 350s, rolling out in phases through 2027."
+        "url": "https://www.rushlane.com/new-royal-enfield-roadster-spied-res-first-250cc-12563953.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-royal-enfield-250cc-bike-spied-cover.jpg",
+        "why": "A camouflaged roadster smaller than the Guerilla, likely liquid-cooled; a 250cc RE platform is reportedly due in 2027."
       },
       {
-        "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD",
+        "title": "TVS Apache RTE Race Bike Sets Two New Performance Records",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/next-gen-bajaj-pulsar-220f-launch-in-early-2027-tft-maps-usd-12563976.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2025/12/2026-bajaj-pulsar-220-reach-showrooms-9.jpg",
-        "why": "Bajaj confirmed a next-gen 220F: new chassis with rear mono-shock, likely a TFT with Google Maps mirroring."
+        "url": "https://www.rushlane.com/tvs-apache-rte-race-bike-sets-two-new-performance-records-details-12563909.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-racing-sets-two-new-performance-records-with-apache-rte-race-bike-cover.jpg",
+        "why": "TVS's all-electric race bike hit 288 km/h and a 9.962-second quarter mile at Hosur's TAAL track."
       },
       {
-        "title": "MotoGP unveils new 2027 timetable to avoid F1 clashes",
-        "source": "Motorsport Week",
-        "url": "https://www.motorsportweek.com/2026/12/22/motogp-unveils-new-2027-timetable-to-avoid-f1-clashes/",
-        "img": "https://www.motorsportweek.com/wp-content/uploads/2026/12/2025_12_GP_Germany_18549.jpg",
-        "why": "Sunday GPs move to 15:00 and Sprints to 16:00, and the warm-up is scrapped, from Thailand in March."
+        "title": "2027 Kawasaki Ninja H2 India Launch Price Rs 40.80 L – 31 bhp Less",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/2027-kawasaki-ninja-h2-india-launch-price-rs-40-80-l-31-bhp-less-12563980.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-kawasaki-ninja-h2-india-launch-3.jpg",
+        "why": "The BS6.2 supercharged H2 drops from 240 to 209 hp after changes to cylinders, pistons and supercharger intake."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Hyundai Ioniq P interior spied with Pleos Connect infotainment system",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/hyundai-ioniq-p-interior-spied-with-pleos-connect-infotainment-system-441682",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_121114_82c65487.jpeg",
-        "why": "Hyundai's first compact EV for India debuts 16 Jan with Level 2 ADAS; expected at Rs 12–17 lakh."
+        "title": "Mahindra Beacon Spied With 5 Screens, Digital ORVM Before 11th Jan Launch",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/mahindra-beacon-spied-with-5-screens-digital-orvm-before-11th-jan-launch-12563967.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-beacon-flagship-suv-5-screens-confirmed-4.jpg",
+        "why": "Two of the flagship EV's five screens replace side mirrors, which would be a first for a car in India."
       },
       {
-        "title": "Every carmaker that announced a price hike for January 2027",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/every-carmaker-that-announced-a-price-hike-for-january-2027-441626",
-        "img": "https://asset.autocarindia.com/static/news/images/20261218_140622_079492af.jpeg",
-        "why": "Maruti, Hyundai, Tata, Mahindra and luxury brands raise prices from 1 January, citing input costs."
+        "title": "2027 Maruti Car Launches – Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg",
+        "why": "Maruti's 2027 plan spans the YMC electric SUV, a Y43 sub-Brezza SUV and four facelifts."
       },
       {
-        "title": "Upcoming Renault launches and debuts in 2027",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/upcoming-renault-launches-and-debuts-in-2027-441673",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_092056_9fd688db.jpg",
-        "why": "A seven-seat Duster-based SUV in Q1 and the Chennai-built Bridger sub-4m SUV, including an EV, in Q4."
+        "title": "New Chery SUV Patented In India – Likely To Be Based On Tivoli",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli-12564009.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tivoli-based-chery-suv-patented-in-india-7.jpg",
+        "why": "A Tivoli-based Chery design, possibly JSW Motors' next model, on the platform behind Mahindra's XUV3XO."
       }
     ]
   },
@@ -92,24 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Big Tech's $81 Bn India Bet: Capacity First, Cheaper Compute Later?",
+        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-        "img": "https://asset.inc42.com/2026/12/AI-Report-India-AI-Pledges-social-updated.jpg",
-        "why": "Amazon, Microsoft and Google have pledged about $81 Bn of AI commitments in India for 2026–2030."
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "img": "https://asset.inc42.com/2026/12/skyroot-vikram-1-social-.png",
+        "why": "A 300-acre rocket campus; Skyroot plans full commercial Vikram launches from its third mission in 2027."
       },
       {
-        "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+        "title": "Why Bengaluru Draws Half Of India's AI Startup Funding",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
-        "img": "https://asset.inc42.com/2026/09/Ai-Agents-social.jpg",
-        "why": "A consultation weighs verifiable agent IDs, revocable permissions and human approval; comments due 31 Jan."
+        "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+        "img": "https://asset.inc42.com/2026/12/AI-Investments-story-social.jpg",
+        "why": "Bengaluru took $1.9 Bn, 52% of AI-native startup funding since 2020, and hosts 150 of 279 such startups."
       },
       {
-        "title": "Atomberg Innovation raises Rs 81.99 Cr in Series A funding round",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/12/atomberg-innovation-raises-rs-8199-cr-in-series-a-funding-round",
-        "why": "Atomberg's components arm supplies motors and controllers to Voltas, Godrej and Blue Star."
+        "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+        "img": "https://asset.inc42.com/2026/12/soc-35.jpg",
+        "why": "After CloudSEK exposed WhiteArmor's affiliate panel, the gang claimed a breach; sources close to CloudSEK deny it."
       }
     ]
   },
@@ -117,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+        "title": "Bounce Raises $27 Mn Led By Sofina, Eicher Motors Joins As Strategic Investor",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
-        "img": "https://asset.inc42.com/2026/12/zouk-funding-social-.png",
-        "why": "Tata Capital led the vegan bag brand's Series C; it plans to grow from 30 to 100 stores in 18 months."
+        "url": "https://inc42.com/buzz/bounce-raises-27-mn-led-by-sofina-eicher-motors-joins-as-strategic-investor/",
+        "img": "https://asset.inc42.com/2024/04/Bounce-Infinty-social.png",
+        "why": "Royal Enfield's parent will help with manufacturing as Bounce grows from 15,000 to 100,000 e-scooters."
       },
       {
-        "title": "India's EV companies are exploring revenue streams beyond vehicle sales",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
-        "img": "https://images.yourstory.com/cs/2/f4c8dc30b73511f197be7d10bec6c83f/EVAltEarnings1600x900-1798088623374.jpg",
-        "why": "Ather's non-vehicle revenue hit 15% last quarter; MG says 12–15% of its EV sales use battery rental."
+        "title": "Traya raises $54 Mn from Verlinvest in Series C round",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/traya-raises-54-mn-from-verlinvest-in-series-c-round-12936072",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/22/traya-2026-12-22-12-35-07.png",
+        "why": "The hair-health brand's FY26 revenue rose 72.6% to Rs 585 Cr; funds go to offline centres and R&D."
       },
       {
-        "title": "Will Instant Househelp Get Its House In Order In 2027?",
+        "title": "Mainrōse Gets Unilever Ventures' Backing To Take Its Fragrance Bet Beyond Mists",
         "source": "Inc42",
-        "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
-        "img": "https://asset.inc42.com/2026/12/Outlook-Instant-Help-Services_Social.jpg",
-        "why": "InstaHelp and Snabbit passed 1 lakh daily bookings, but still lose money on every order."
+        "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+        "img": "https://asset.inc42.com/2026/12/Mainrose-profiling-Social.jpg",
+        "why": "A ₹15 Cr seed round for the D2C body-mist brand, which plans to widen into bath and body care."
       }
     ]
   },
@@ -143,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Ather Soars, Fino Falters: Inside New-Age Tech Stocks' Divided 2026",
+        "title": "Big Offers, Uneven Rewards: Inside India's 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
         "source": "Inc42",
-        "url": "https://inc42.com/features/ather-soars-fino-falters-inside-new-age-tech-stocks-divided-2026/",
-        "img": "https://asset.inc42.com/2026/12/2026s-Biggest-Gainers-And-Losers-Year-In-Review-2026-Soc0.jpg",
-        "why": "Ather is up 186% this year; SEDEMAC and Tonbo led 2026 IPOs, while Fino and Turtlemint fell over 58%."
+        "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%E2%82%B932860-cr-in-2026/",
+        "img": "https://asset.inc42.com/2026/12/IPO-in-2026-YIR-Soc0.jpg",
+        "why": "SEDEMAC and Tonbo gained over 170%; Zetwerk's ₹5,012 Cr issue was the year's largest startup IPO."
       },
       {
-        "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
-        "img": "https://asset.inc42.com/2025/08/MoS-Ashwini-Vaishnaw-social.png",
-        "why": "An online safety consultation also proposes AI-content labels and VPN registration; open till 31 Jan."
+        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+        "img": "https://asset.inc42.com/2026/12/ransomware-UPI-social-.png",
+        "why": "The precautionary shutdown hit property registration; banks including Bank of India also tightened access."
       },
       {
-        "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+        "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
-        "img": "https://asset.inc42.com/2026/12/Cyberattack-social-1.png",
-        "why": "Unauthorised transactions forced the Thrissur lender to pause some digital services, now restored."
+        "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+        "img": "https://asset.inc42.com/2026/12/zomato-eternal.jpg",
+        "why": "The Zomato and Blinkit parent faces an FY23 short-payment demand and plans to appeal."
       }
     ]
   }
@@ -169,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Sat 26 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Sun 27 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Thu 31 Dec",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -430,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Café del Mar",
-    "artist": "Energy 52",
-    "id": "57Og0l7MDIqHI2n1UTw6YK",
-    "why": "A Balearic trance classic at about 130 BPM, in the same melodic late-90s lane as the Three Drives and Paul van Dyk in your recent plays."
+    "title": "1998",
+    "artist": "Binary Finary",
+    "id": "0ZcJZSx8cZndVwZrudIFy9",
+    "why": "A 1998 trance anthem with a big melodic break, from the same late-90s era as the Three Drives, YORK and Paul van Dyk in your plays."
   },
   "playlist": {
     "name": "Weekly Discovery Electronic",
@@ -442,108 +443,104 @@ const MUSIC = {
   },
   "lately": [
     "Three Drives On A Vinyl",
-    "YORK",
-    "Paul van Dyk",
     "Paul Oakenfold",
-    "Olive",
-    "Reflekt"
+    "YORK",
+    "Grace",
+    "BT",
+    "Paul van Dyk"
   ]
 };
 
 const LEARN = {
-  "term": "Trimmed vs untrimmed NURBS patches",
-  "body": "Every NURBS surface is a four-sided patch in its own UV parameter space; a trimmed surface keeps that full patch and hides whatever lies outside a boundary curve drawn on it. Trimming is fast and flexible, but the trim edge exists exactly only in parameter space, so in 3D neighbouring surfaces meet within a modelling tolerance rather than sharing one true edge, and tangency or curvature across a trim can only be approximated. Class-A modellers therefore build visible, highlight-carrying surfaces as untrimmed four-sided patches whose real edges are the boundaries, so position, tangency and curvature can be matched row by row of control points. The common claim that trimmed surfaces are simply bad is overstated: trims are normal for holes, cut lines and engineering detail, and downstream CAD and CAM handle them well. The rule matters where reflections are judged, because a clean patch layout with aligned isoparms makes highlights predictable and keeps edits local.",
+  "term": "Ellipse degree and the minor-axis rule",
+  "body": "An ellipse's degree is the angle at which a circle is seen: 0° is edge-on (a straight line), 90° is a true circle, and the ratio of minor to major axis equals the sine of that angle. In any view, the minor axis of a wheel, knob or bore lies along its axis of rotation; drawing it any other way is the most common sketching error and makes wheels look as if they wobble. Horizontal circles open up the further they sit from eye level, so the base of a cup shows a rounder ellipse than its rim. The true centre of a circle in perspective lies behind the ellipse's geometric centre, towards the far edge, which matters when placing hubs, axles and spokes. Ellipse guides in 5° steps are useful, but the idea that you can draw everything from the template is overstated: in strong perspective the ellipse tilts and its centre shifts, so the guide only works once the axis is set by construction.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Patch",
-        "note": "Every NURBS surface is four-sided in UV"
+        "label": "0°",
+        "note": "Edge-on: the circle reads as a line"
       },
       {
-        "label": "Trim",
-        "note": "A curve on the surface hides the rest"
+        "label": "30°",
+        "note": "Minor axis is half the major (sin 30°)"
       },
       {
-        "label": "Tolerance",
-        "note": "Trim edges meet within tolerance, not exact"
+        "label": "90°",
+        "note": "Face-on: a true circle"
       },
       {
-        "label": "Untrimmed",
-        "note": "True edges, so G2 can be matched",
+        "label": "Minor axis",
+        "note": "Always runs along the axis of rotation",
         "hl": true
       }
     ],
-    "caption": "Why highlight surfaces prefer clean four-sided patches"
-  },
-  "source": {
-    "name": "Wikipedia: Non-uniform rational B-spline",
-    "url": "https://en.wikipedia.org/wiki/Non-uniform_rational_B-spline"
+    "caption": "How a circle turns into an ellipse as the view rotates"
   },
   "past": [
+    "Trimmed vs untrimmed NURBS patches",
     "K-factor: where a sheet-metal bend neither stretches nor shrinks",
     "Weld lines: where melt fronts meet",
     "The Kamm tail: cutting the teardrop short",
-    "Root-2 rectangles and ISO 216 sizes",
-    "Metamerism: when matched colours stop matching"
+    "Root-2 rectangles and ISO 216 sizes"
   ]
 };
 
 const DESIGN = {
-  "name": "Bertoia Diamond Chair",
-  "designer": "Harry Bertoia",
-  "year": "1952",
-  "why": "Bertoia bent and welded a lattice of steel rod into a shell that reads as almost all air, so a sturdy lounge chair carries very little visual weight. It shows how a structural grid can be the form itself rather than something hidden beneath upholstery.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Diamond_Chair_-_Harry_Bertoia,_MNAM.jpg?width=1200",
+  "name": "Wassily Chair (Model B3)",
+  "designer": "Marcel Breuer",
+  "year": "1925",
+  "why": "Breuer built a club chair out of bent, chrome-plated tubular steel and tensioned strips of fabric or leather, so the bulk of a traditional armchair became a drawing of lines and planes. It showed how a new industrial material could make furniture lighter, cheaper to make and more honest about its structure.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Marcel_Breuer_-_Wassily_Chair.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Diamond_Chair_-_Harry_Bertoia,_MNAM.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Marcel_Breuer_-_Wassily_Chair.jpg"
   }
 };
 
 const FUNDING = {
-  "summary": "About $340 Mn raised by Indian startups across 28 deals, 14–19 Dec, down 13% from $390.47 Mn the week before.",
+  "summary": "$197.6 Mn raised by Indian startups across 19 deals, 21–26 Dec, down 41.9% from $340 Mn the week before.",
   "rounds": [
     {
-      "company": "Skillmatics",
-      "amount": "Rs 600 Cr",
-      "stage": "Growth",
-      "sector": "Kids' learning games"
-    },
-    {
-      "company": "Constl",
-      "amount": "~$60 Mn",
-      "stage": "Growth",
-      "sector": "Spacetech"
-    },
-    {
-      "company": "Prozo",
-      "amount": "Rs 330 Cr",
+      "company": "Traya",
+      "amount": "$54 Mn",
       "stage": "Series C",
-      "sector": "Supply chain services"
+      "sector": "Healthtech"
     },
     {
-      "company": "SOLARA",
-      "amount": "Rs 250 Cr",
-      "stage": "",
-      "sector": "Home and kitchen appliances"
+      "company": "Hocco",
+      "amount": "$49.5 Mn",
+      "stage": "Series D",
+      "sector": "Ice cream / F&B"
     },
     {
-      "company": "Country Delight",
-      "amount": "$25 Mn",
-      "stage": "",
-      "sector": "D2C dairy"
+      "company": "Bergner India",
+      "amount": "$27 Mn",
+      "stage": "Series B",
+      "sector": "Kitchenware"
     },
     {
-      "company": "VyomIC",
-      "amount": "$11.5 Mn",
-      "stage": "",
-      "sector": "Satellite navigation"
+      "company": "Bounce",
+      "amount": "$27 Mn",
+      "stage": "Series F",
+      "sector": "Electric two-wheelers"
+    },
+    {
+      "company": "Metafin",
+      "amount": "$15 Mn",
+      "stage": "Series B",
+      "sector": "Rural cleantech financing"
+    },
+    {
+      "company": "Zouk",
+      "amount": "$8 Mn",
+      "stage": "Series C",
+      "sector": "D2C fashion accessories"
     }
   ],
   "source": {
     "name": "Entrackr weekly funding report",
-    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-14-dec-19-12927593"
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767"
   }
 };
 
