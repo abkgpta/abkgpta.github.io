@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "28 Dec 2026, 6:58 AM IST";
+const UPDATED = "29 Dec 2026, 6:57 AM IST";
 
 const QUOTE = {
-  "text": "A complex system that works is invariably found to have evolved from a simple system that worked.",
-  "author": "John Gall"
+  "text": "Simplify, then add lightness.",
+  "author": "Colin Chapman"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Scooters on course to cross 1 crore sales in FY2027",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/industry/scooters-on-course-to-cross-1-crore-sales-in-fy2027-441683",
-        "img": "https://asset.autocarindia.com/static/news/images/20261224_115605_f9f06a2f.jpeg",
-        "why": "Scooter wholesales hit 68.1 lakh in Apr–Nov, up 28%; e-scooters now take 21% of the segment."
+        "title": "TVS Norton India Launch Date Jan 28 2027 – Manx R, Atlas ADV",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/tvs-norton-india-launch-date-jan-28-2027-manx-r-atlas-adv-12564071.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-norton-india-launch-date-manx-r-atlas.jpg",
+        "why": "Norton's India debut is set for 28 January; the Atlas uses a 585cc parallel twin making 69 bhp."
       },
       {
-        "title": "Next Gen Bajaj Pulsar 220F Launch In Early 2027 – TFT, Maps, USD",
+        "title": "TVS Apache New Gen Launch In 2027 – To Rival Updated Pulsars",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/next-gen-bajaj-pulsar-220f-launch-in-early-2027-tft-maps-usd-12563976.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2025/12/2026-bajaj-pulsar-220-reach-showrooms-9.jpg",
-        "why": "A new chassis with rear mono-shock and a 5-inch TFT with Google Maps mirroring is expected."
+        "url": "https://www.rushlane.com/tvs-apache-new-gen-launch-in-2027-to-rival-updated-pulsars-12564059.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/01/tvs-apache-rtr-hyprstunt-concept-patented-cover.jpg",
+        "why": "Next-gen Apache 4V models, expected around the 2027 festive season, may get a quickshifter and ride-by-wire."
       },
       {
-        "title": "350cc Royal Enfield Bikes Getting 6th Gear – Classic, Bullet, Hunter, Meteor",
+        "title": "2027 Kawasaki Ninja H2 India Launch Price Rs 40.80 L – 31 bhp Less",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/350cc-royal-enfield-bikes-getting-6th-gear-classic-bullet-hunter-meteor-12563973.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/new-royal-enfield-classic-350-white-colour-launch-price-2.jpg",
-        "why": "The J-series engine's 2027 update reportedly adds a sixth gear for lower-rev cruising across the 350 range."
+        "url": "https://rushlane.com/2027-kawasaki-ninja-h2-india-launch-price-rs-40-80-l-31-bhp-less-12563980.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-kawasaki-ninja-h2-india-launch-3.jpg",
+        "why": "Output drops from 240 hp to 209 hp; bookings need ₹5 lakh and deliveries start after March 2027."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Mahindra EV Can Slow Down For Potholes – Says Anand Mahindra In New Year Address",
+        "title": "JSW Combat Review – Has JSW Got Its First SUV Right?",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/mahindra-ev-can-slow-down-for-potholes-says-anand-mahindra-12564021.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mahindra-xev-9e-stiluxe-automatic-pothole.jpg",
-        "why": "SixthSense Drive uses fleet data to slow for rough patches; it reaches XEV 9e STILUXE by OTA from April 2027."
+        "url": "https://www.rushlane.com/jsw-combat-review-has-jsw-got-its-first-suv-right-12563924.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-review-cover.jpg",
+        "why": "The ₹40.99 lakh plug-in hybrid makes 359 PS from a 1.5L turbo and claims 89 km of electric range."
       },
       {
-        "title": "JSW Motors Hints At Second Car Launch – Will It Be Jaecoo J5 Or iCAUR V23?",
+        "title": "2027 Maruti Car Launches – Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/jsw-motors-hints-at-second-car-launch-will-it-be-jaecoo-j5-or-icaur-v23-12564036.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-motors-new-car-teaser-launch-2.jpg",
-        "why": "A teased round-lamp SUV resembles the iCAUR V23; JSW plans roughly one new model per quarter."
+        "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg",
+        "why": "Maruti's 2027 plan includes a WagonR facelift in Q3 and the YMC electric SUV with 49 and 61 kWh packs."
       },
       {
-        "title": "Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross",
+        "title": "New Chery SUV Patented In India – Likely To Be Based On Tivoli",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/toyota-sales-breakup-nov-2026-hyryder-leads-innova-crysta-12564029.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-launch-price-2.jpg",
-        "why": "Toyota's November domestic sales fell 16% to 25,283, while Innova Crysta rose 61% to 4,256."
+        "url": "https://www.rushlane.com/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli-12564009.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tivoli-based-chery-suv-patented-in-india-7.jpg",
+        "why": "A roughly 4.2m Tivoli-based Chery SUV, possibly JSW's next model, has been patented in India."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "A giant 'Cold Box' is heading to Assam: CM Himanta shares milestone in chipmaking journey",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/india/story/a-giant-cold-box-is-heading-to-assam-himanta-shares-milestone-in-chipmaking-journey-575795-2026-12-27",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b30df07d094e-himanta-shares-update-on-tatas-rs-27-000-crore-assam-chip-plant-274854687-16x9.jpeg",
-        "why": "Tata's ₹27,000 Cr Jagiroad chip assembly and test plant is expected to start commercial production by January 2027."
-      },
-      {
-        "title": "India's AI report card 2026: From $200 billion in pledges to homegrown models and its first chip",
-        "source": "Business Today",
-        "url": "https://www.businesstoday.in/technology/story/indias-ai-report-card-2026-from-200-billion-in-pledges-to-homegrown-models-and-its-first-chip-575770-2026-12-27",
-        "img": "https://akm-img-a-in.tosshub.com/businesstoday/images/story/202612/6b3086f53702e-india-closed-2026-with-strong-momentum-in-public-diplomacy--indic-language-ai--and-chip-packaging--w-273307956-16x9.jpg",
-        "why": "Sanand became India's first commercial chip cluster, but the Dholera wafer fab slipped to 2028."
-      },
-      {
-        "title": "Big Tech's $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-        "img": "https://asset.inc42.com/2026/12/AI-Report-India-AI-Pledges-social-updated.jpg",
-        "why": "Amazon, Microsoft and Google pledged about $81 Bn for 2026–2030; experts say compute gets easier to access, not cheaper."
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "img": "https://asset.inc42.com/2026/12/skyroot-vikram-1-social-.png",
+        "why": "Skyroot's 300-acre Xpanse campus will add over 2 Mn sq ft for building and testing Vikram rockets."
+      },
+      {
+        "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+        "img": "https://asset.inc42.com/2026/10/Deeptech-VC-Ecosystem-Story-social.jpg",
+        "why": "The second RDI cohort backs 23 projects worth ₹5,699.7 Cr, taking approved projects to 68."
+      },
+      {
+        "title": "Sarvam's FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
+        "img": "https://asset.inc42.com/2026/12/Sarvam-WTF-social.jpg",
+        "why": "GPU and infrastructure costs hit ₹340 Cr, 63.6% of expenses, as revenue rose to ₹45.1 Cr."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
-        "img": "https://asset.inc42.com/2025/09/CRED-FTR-1.jpg",
-        "why": "CRED will own the NBFC outright, after the RBI returned an earlier stake-raise application in 2023."
+        "title": "Olyv reports Rs 500 Cr income in FY26; profits tripples",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/22/olyv-2026-12-22-12-56-13.png",
+        "why": "Operating revenue rose 37% to ₹472 Cr and profit grew to ₹73 Cr from ₹26 Cr."
       },
       {
-        "title": "Rockets, Drones, And AI: Inside India's 2026 Unicorn Class",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
-        "img": "https://asset.inc42.com/2026/12/New-Unicorn-YIR-Soc-100.jpg",
-        "why": "India minted 13 unicorns in 2026, including its first spacetech (Skyroot) and defence tech (Raphe mPhibr) ones."
+        "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/uppercase-2026-12-18-12-11-28.png",
+        "why": "The D2C luggage brand raised ₹29.06 Cr in an ongoing Series B, led by Equentis."
       },
       {
-        "title": "Instant Help's 2027 Chores, Scripbox Files DRHP & More",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
-        "img": "https://asset.inc42.com/2026/12/Social-Daily-Brief-75.png",
-        "why": "Accel-backed Scripbox filed confidentially for an IPO; instant home-service apps face pressure to cut discounts."
+        "title": "Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/28/fullife-2026-12-28-13-20-40.png",
+        "why": "Revenue grew 55% to ₹396 Cr, but ad spend doubled to ₹150 Cr and losses rose 74%."
       }
     ]
   },
@@ -144,25 +144,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
-        "img": "https://asset.inc42.com/2026/12/soc-36.jpg",
-        "why": "Hackers reportedly breached a third-party vendor and made 110 IMPS transfers; police froze about ₹68 lakh."
+        "title": "China dominates Indian auto component makers' technology tie-ups in 2026",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/industry/auto/china-dominates-indian-auto-component-makers-technology-tie-ups-in-2026-126122800845_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-05/31/thumb/fitandfill/1200X628/1780250689-5414.jpg",
+        "why": "Indian component makers signed at least seven tie-ups with Chinese firms in 2026, up from four in 2025."
       },
       {
-        "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-        "img": "https://asset.inc42.com/2026/12/Tech-Stocks_Dec-26-Soc0.jpg",
-        "why": "49 of 74 listed new-age tech stocks fell; PRISM rose 17% on plans to prepay part of its term loan."
+        "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/03/thumb/fitandfill/1200X628/1788411474-8769.jpg",
+        "why": "India's largest private bank fell about 13% this year while rival ICICI Bank rose 22%."
       },
       {
-        "title": "MapmyIndia's Rohan Verma Seeks Govt Action Over WhatsApp's Mappls Exclusion",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
-        "img": "https://asset.inc42.com/2026/12/MapmyIndia-Q2-social-1.png",
-        "why": "WhatsApp location sharing supports Google and Apple Maps but not Mappls, which MapmyIndia calls discriminatory."
+        "title": "Inflation risks deepen, but Indian economy remains resilient: RBI Bulletin",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/thumb/fitandfill/1200X628/1797217212-6904.jpg",
+        "why": "Inflation is above the RBI's 6% upper band, after a 50 bps rate hike earlier in December."
       }
     ]
   }
@@ -170,53 +170,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Mon 28 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Tue 29 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +344,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sat 2 Jan",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +431,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Insomnia",
-    "artist": "Faithless",
-    "id": "3XTefle3zvDkjgS1Fiq14A",
-    "why": "Sister Bliss's stabbing synth riff made this 1995 club anthem, from the same 90s trance and dance era as Paul van Dyk and ATB in your plays."
+    "title": "Water Copy",
+    "artist": "Hiroshi Yoshimura",
+    "id": "5gKNq9RT6xg0dO4pvRXks0",
+    "why": "A gentle keyboard piece from Yoshimura's 1982 debut Music for Nine Post Cards, close to the Masakatsu Takagi and Gigi Masin pieces in your recent plays."
   },
   "playlist": {
     "name": "Weekly Trance Discovery",
@@ -442,59 +442,60 @@ const MUSIC = {
     "date": "2026-12-28"
   },
   "lately": [
-    "Jonathan Colling",
-    "Man With No Name",
-    "Paul Oakenfold",
-    "Paul van Dyk",
-    "ATB",
-    "BT"
+    "Masakatsu Takagi",
+    "Aphex Twin",
+    "Disasterpeace",
+    "Them & I",
+    "Gigi Masin",
+    "Halftribe"
   ]
 };
 
 const LEARN = {
-  "term": "Figure–ground: designing the negative space",
-  "body": "Figure–ground, described by Edgar Rubin in 1915, is the perceptual split of a scene into a 'figure' that owns its contour and a 'ground' that seems to run on behind it. The visual system assigns figure from a handful of cues: smaller area, convexity, enclosure, symmetry and, as later research showed, lying in the lower part of the field. In products this decides whether a grille reads as slots cut into a panel or as bars standing in front of a void, and whether the gap under a handle reads as part of the handle. Designers therefore draw the negative shapes too: the hole in a kettle handle, the space between keys, the window between frame members should each be a deliberate, well-proportioned shape. The famous vase–faces flip is overstated as everyday experience: reversal only happens when cues are balanced or conflict, and in a well-designed object figure assignment is fast and stable.",
+  "term": "Reveals and shadow gaps: featuring the joint",
+  "body": "A reveal (or shadow gap) is a deliberately recessed channel where two parts or surfaces meet, used instead of trying to make the joint disappear. A flush, zero-gap joint is the hardest condition to hold: any step, gap variation or mismatch in curvature is caught by highlights and read as poor quality. A reveal sized comfortably wider and deeper than the tolerance band turns that variation into a consistent dark line, because the eye reads the shadow in the channel rather than the small misalignment of its edges. The same logic runs from architecture, where shadow-gap skirting and recessed trims hide uneven walls, to products, where a groove at a parting line or between a bezel and a housing hides mould and assembly variation. The common belief that flush is always more premium is overstated: flush only looks premium when tolerances, materials and finish can hold it, and a well-proportioned reveal often reads as more precise.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Area",
-        "note": "The smaller region tends to read as figure"
+        "label": "Tolerance",
+        "note": "Every joint varies by some fraction of a mm"
       },
       {
-        "label": "Convexity",
-        "note": "Convex shapes win over concave ones"
+        "label": "Flush",
+        "note": "Highlights expose every step and gap change"
       },
       {
-        "label": "Enclosure",
-        "note": "Enclosed regions read as objects"
-      },
-      {
-        "label": "Conflict",
-        "note": "Mixed cues make figure and ground flip",
+        "label": "Reveal",
+        "note": "A channel wider and deeper than the variation",
         "hl": true
+      },
+      {
+        "label": "Shadow",
+        "note": "Eye reads one steady dark line, not errors"
       }
     ],
-    "caption": "Cues that decide what reads as object vs void"
-  },
-  "source": {
-    "name": "Wikipedia: Figure–ground (perception)",
-    "url": "https://en.wikipedia.org/wiki/Figure%E2%80%93ground_(perception)"
+    "caption": "Why a designed gap can look more precise than flush"
   },
   "past": [
+    "Figure–ground: designing the negative space",
     "Ellipse degree and the minor-axis rule",
     "Trimmed vs untrimmed NURBS patches",
     "K-factor: where a sheet-metal bend neither stretches nor shrinks",
-    "Weld lines: where melt fronts meet",
-    "The Kamm tail: cutting the teardrop short"
+    "Weld lines: where melt fronts meet"
   ]
 };
 
 const DESIGN = {
-  "name": "IBM ThinkPad 700C",
-  "designer": "Richard Sapper",
-  "year": "1992",
-  "why": "Sapper treated the laptop as a plain black box, inspired by a Japanese shokado lunch box, that reveals its contents only when opened. The red TrackPoint set between the G, H and B keys let users point without leaving the home row, and became the signature of the whole line."
+  "name": "Lancia Stratos HF",
+  "designer": "Marcello Gandini (Bertone)",
+  "year": "1973",
+  "why": "Gandini wrapped a very short, wide mid-engined chassis in a compact wedge with a deeply curved, visor-like windscreen, so the whole form reads as one purpose-built tool for rallying rather than a styled road car. Built in small numbers to homologate it for competition, it shows how a hard functional brief can produce one of the most distinctive silhouettes of the 1970s.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg?width=1200",
+  "imgCredit": {
+    "name": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg"
+  }
 };
 
 const FUNDING = {
