@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "29 Dec 2026, 6:57 AM IST";
+const UPDATED = "30 Dec 2026, 7:09 AM IST";
 
 const QUOTE = {
-  "text": "Simplify, then add lightness.",
-  "author": "Colin Chapman"
+  "text": "The most dangerous phrase in the language is, “We’ve always done it this way.”",
+  "author": "Grace Hopper"
 };
 
 const NOW = [
@@ -40,25 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "TVS Norton India Launch Date Jan 28 2027 – Manx R, Atlas ADV",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/tvs-norton-india-launch-date-jan-28-2027-manx-r-atlas-adv-12564071.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tvs-norton-india-launch-date-manx-r-atlas.jpg",
-        "why": "Norton's India debut is set for 28 January; the Atlas uses a 585cc parallel twin making 69 bhp."
+        "title": "Harley-Davidson bids $27.5m for LiveWire assets while Dust Moto hangs in the balance",
+        "source": "Visordown",
+        "url": "https://www.visordown.com/news/harley-davidson-bids-275m-livewire-assets-while-dust-moto-hangs-balance",
+        "img": "https://www.visordown.com/sites/default/files/2026-05/livewire-dust_pulse_masonry21.jpeg",
+        "why": "Harley is the stalking-horse bidder after LiveWire's Chapter 11 filing; rival offers are due 25 January 2027."
       },
       {
-        "title": "TVS Apache New Gen Launch In 2027 – To Rival Updated Pulsars",
+        "title": "2027 KTM 160 Duke Launch Price Rs 1.93 L – 20 PS, Quickshifter, 10 Yr Warranty",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/tvs-apache-new-gen-launch-in-2027-to-rival-updated-pulsars-12564059.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/01/tvs-apache-rtr-hyprstunt-concept-patented-cover.jpg",
-        "why": "Next-gen Apache 4V models, expected around the 2027 festive season, may get a quickshifter and ride-by-wire."
+        "url": "https://www.rushlane.com/2027-ktm-160-duke-launch-price-rs-1-93-l-20-ps-quickshifter-12564101.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-ktm-duke-160-launch-price-7.jpg",
+        "why": "Power rises to 20 PS and the tank grows from 10.1 to 13.5 litres for about ₹1,300 more."
       },
       {
-        "title": "2027 Kawasaki Ninja H2 India Launch Price Rs 40.80 L – 31 bhp Less",
+        "title": "125cc Motorcycle Sales Nov 2026 – Shine, Pulsar, Raider, Splendor, Glamour, Xtreme",
         "source": "Rushlane",
-        "url": "https://rushlane.com/2027-kawasaki-ninja-h2-india-launch-price-rs-40-80-l-31-bhp-less-12563980.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-kawasaki-ninja-h2-india-launch-3.jpg",
-        "why": "Output drops from 240 hp to 209 hp; bookings need ₹5 lakh and deliveries start after March 2027."
+        "url": "https://www.rushlane.com/125cc-motorcycle-sales-nov-2026-shine-pulsar-raider-12564130.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/new-tvs-raider-125-updated-reach-showrooms.jpg",
+        "why": "The segment fell 19.45% YoY to 2,55,360 units, while Honda Shine and SP 125 took 56.78% share."
       }
     ]
   },
@@ -66,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "JSW Combat Review – Has JSW Got Its First SUV Right?",
+        "title": "Mahindra Beacon Gets Soft-Close Doors, Frameless Windows – New Teaser Confirms",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/jsw-combat-review-has-jsw-got-its-first-suv-right-12563924.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/jsw-combat-phev-review-cover.jpg",
-        "why": "The ₹40.99 lakh plug-in hybrid makes 359 PS from a 1.5L turbo and claims 89 km of electric range."
+        "url": "https://www.rushlane.com/mahindra-beacon-gets-soft-close-doors-frameless-windows-12564075.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-teaser-frameless-window-soft-close-doors-2.jpg",
+        "why": "The electric SUV, expected to be over 4.7m long with three rows, launches on 11 January 2027."
       },
       {
-        "title": "2027 Maruti Car Launches – Fronx, WagonR, YMC, Y43, G Vitara, Jimny",
+        "title": "Hyundai Boulder Production Version Rendered – 4.9m SUV",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/2027-maruti-car-launches-fronx-wagonr-ymc-y43-g-vitara-jimny-12563582.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/maruti-samurai-electric-car-spied-7.jpg",
-        "why": "Maruti's 2027 plan includes a WagonR facelift in Q3 and the YMC electric SUV with 49 and 61 kWh packs."
+        "url": "https://www.rushlane.com/hyundai-boulder-production-version-rendered-4-9m-suv-12564027.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-boulder-suv-rendered-before-launch.jpg",
+        "why": "Hyundai has confirmed an off-road-focused SUV for India by 2030; a Boulder link is not yet confirmed."
       },
       {
-        "title": "New Chery SUV Patented In India – Likely To Be Based On Tivoli",
+        "title": "Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/new-chery-suv-patented-in-india-likely-to-be-based-on-tivoli-12564009.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/tivoli-based-chery-suv-patented-in-india-7.jpg",
-        "why": "A roughly 4.2m Tivoli-based Chery SUV, possibly JSW's next model, has been patented in India."
+        "url": "https://www.rushlane.com/toyota-sales-breakup-nov-2026-hyryder-leads-innova-crysta-12564029.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-launch-price-2.jpg",
+        "why": "Toyota's domestic sales fell 15.96% YoY to 25,283 units; Innova Crysta rose 61.15% to 4,256."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+        "title": "Chiratae-Backed Minus Zero Winds Down After Five Years",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-        "img": "https://asset.inc42.com/2026/12/skyroot-vikram-1-social-.png",
-        "why": "Skyroot's 300-acre Xpanse campus will add over 2 Mn sq ft for building and testing Vikram rockets."
+        "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
+        "img": "https://asset.inc42.com/2026/12/Minus-Zero-profile-social.png",
+        "why": "The autonomous-driving startup raised a $1.7 Mn seed round in 2022 and worked with $3 Mn and 20 people."
       },
       {
-        "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
-        "img": "https://asset.inc42.com/2026/10/Deeptech-VC-Ecosystem-Story-social.jpg",
-        "why": "The second RDI cohort backs 23 projects worth ₹5,699.7 Cr, taking approved projects to 68."
+        "title": "What India Actually Shipped in 2026: 13 Semiconductor Milestones",
+        "source": "Analytics India Magazine",
+        "url": "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
+        "img": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798103533996-bvh8y4.jpg",
+        "why": "Axiro shipped over 40 million RF chips this year, per MeitY; CG Semi's G1 plant can make 300 million units a year."
       },
       {
-        "title": "Sarvam's FY26 Net Loss Widens To ₹366 Cr As GPU Costs Surge",
+        "title": "Perfios Aims Big AI Win With Small Models",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/sarvams-fy26-net-loss-widens-to-%e2%82%b9366-cr-as-gpu-costs-surge/",
-        "img": "https://asset.inc42.com/2026/12/Sarvam-WTF-social.jpg",
-        "why": "GPU and infrastructure costs hit ₹340 Cr, 63.6% of expenses, as revenue rose to ₹45.1 Cr."
+        "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+        "img": "https://asset.inc42.com/2026/12/Perfios-AI-Strategy-social.jpg",
+        "why": "Perfios, about 90% BFSI, targets a 30% business uplift from small, task-specific AI models."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "Olyv reports Rs 500 Cr income in FY26; profits tripples",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/22/olyv-2026-12-22-12-56-13.png",
-        "why": "Operating revenue rose 37% to ₹472 Cr and profit grew to ₹73 Cr from ₹26 Cr."
+        "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
+        "img": "https://asset.inc42.com/2026/11/PhysicsWallah-IPO-social-2-1.jpg",
+        "why": "PW will buy up to 65.85% in tranches to FY32, starting with 25.85% for up to ₹43.72 Cr."
       },
       {
-        "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/18/uppercase-2026-12-18-12-11-28.png",
-        "why": "The D2C luggage brand raised ₹29.06 Cr in an ongoing Series B, led by Equentis."
+        "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+        "img": "https://asset.inc42.com/2026/12/Social-Daily-Brief-78.png",
+        "why": "Counter-drone startup UNMANND raised about ₹46.5 Cr in an Accel-led seed round for its FURY interceptor."
       },
       {
-        "title": "Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/28/fullife-2026-12-28-13-20-40.png",
-        "why": "Revenue grew 55% to ₹396 Cr, but ad spend doubled to ₹150 Cr and losses rose 74%."
+        "title": "How Newtral Is Using AI To End Manufacturers' Compliance Woes",
+        "source": "Inc42",
+        "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+        "img": "https://asset.inc42.com/2026/12/Newtral_socl0.jpg",
+        "why": "The seed-funded startup sells AI compliance tools to manufacturers on $20K–$50K enterprise contracts."
       }
     ]
   },
@@ -144,25 +144,24 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "China dominates Indian auto component makers' technology tie-ups in 2026",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/industry/auto/china-dominates-indian-auto-component-makers-technology-tie-ups-in-2026-126122800845_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-05/31/thumb/fitandfill/1200X628/1780250689-5414.jpg",
-        "why": "Indian component makers signed at least seven tie-ups with Chinese firms in 2026, up from four in 2025."
+        "title": "Jio Allianz Gets IRDAI Nod To Enter India's General Insurance Market",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+        "why": "The JV's registration takes India to 30 general insurers; partners put in ₹640.1 Cr in September."
       },
       {
-        "title": "HDFC Bank down 13% YTD, set to snap 12-yr winning run; what does 2027 hold?",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/markets/news/hdfc-bank-share-price-down-13-ytd-set-to-snap-12-year-winning-run-what-does-2027-hold-126122800063_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-09/03/thumb/fitandfill/1200X628/1788411474-8769.jpg",
-        "why": "India's largest private bank fell about 13% this year while rival ICICI Bank rose 22%."
+        "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
+        "img": "https://asset.inc42.com/2026/08/Ola-electric-ftr-1.jpg",
+        "why": "Both stocks enter NSE derivatives from 27 January 2027; Ola's Q2 FY27 revenue fell 39% to ₹421 Cr."
       },
       {
-        "title": "Inflation risks deepen, but Indian economy remains resilient: RBI Bulletin",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/economy/news/inflation-risks-deepen-but-indian-economy-remains-resilient-rbi-bulletin-126122401038_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/14/thumb/fitandfill/1200X628/1797217212-6904.jpg",
-        "why": "Inflation is above the RBI's 6% upper band, after a 50 bps rate hike earlier in December."
+        "title": "Nifty, Sensex 2026: 10-yr winning streak set to end after wild ride",
+        "source": "Siasat Daily",
+        "url": "https://www.siasat.com/nifty-sensex-2026-10-yr-winning-streak-set-to-end-after-wild-ride-3607694/",
+        "img": "https://cdn.siasat.com/wp-content/uploads/2026/12/Nifty_50_slips_below_peak_fb50183b-1.jpg",
+        "why": "The Nifty 50 was about 3.2% below its 2025 close on 24 December, the Sensex about 3.6% lower."
       }
     ]
   }
@@ -170,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Tue 29 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Wed 30 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -389,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Sun 3 Jan",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -431,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Water Copy",
-    "artist": "Hiroshi Yoshimura",
-    "id": "5gKNq9RT6xg0dO4pvRXks0",
-    "why": "A gentle keyboard piece from Yoshimura's 1982 debut Music for Nine Post Cards, close to the Masakatsu Takagi and Gigi Masin pieces in your recent plays."
+    "title": "Jasmine - Demo",
+    "artist": "Jai Paul",
+    "id": "1BYc1M6fuvRA9s9wSugS2h",
+    "why": "A hazy, falsetto-led 2012 single that blurs R&B and electronics, a natural next step from the Frank Ocean and berlioz in your recent plays."
   },
   "playlist": {
     "name": "Weekly Trance Discovery",
@@ -442,59 +441,59 @@ const MUSIC = {
     "date": "2026-12-28"
   },
   "lately": [
-    "Masakatsu Takagi",
+    "Frank Ocean",
+    "Radiohead",
+    "berlioz",
     "Aphex Twin",
-    "Disasterpeace",
-    "Them & I",
-    "Gigi Masin",
-    "Halftribe"
+    "Thom Yorke",
+    "Sade"
   ]
 };
 
 const LEARN = {
-  "term": "Reveals and shadow gaps: featuring the joint",
-  "body": "A reveal (or shadow gap) is a deliberately recessed channel where two parts or surfaces meet, used instead of trying to make the joint disappear. A flush, zero-gap joint is the hardest condition to hold: any step, gap variation or mismatch in curvature is caught by highlights and read as poor quality. A reveal sized comfortably wider and deeper than the tolerance band turns that variation into a consistent dark line, because the eye reads the shadow in the channel rather than the small misalignment of its edges. The same logic runs from architecture, where shadow-gap skirting and recessed trims hide uneven walls, to products, where a groove at a parting line or between a bezel and a housing hides mould and assembly variation. The common belief that flush is always more premium is overstated: flush only looks premium when tolerances, materials and finish can hold it, and a well-proportioned reveal often reads as more precise.",
+  "term": "Weber's law: designing above the just-noticeable difference",
+  "body": "Weber's law says the smallest change a person can detect, the just-noticeable difference (JND), is roughly a constant fraction of the starting magnitude: ΔI / I = k. For a designer this means steps should be judged as ratios, not fixed amounts: a 1 mm change reads clearly on a 2 mm radius but disappears on a 20 mm one, so a radius or gap hierarchy needs each level to differ by a clear multiple. The same logic applies to gloss, line weight, button travel and colour, where CMF tolerances such as ΔE are set so variation stays below the JND while intentional contrasts sit well above it. The trap is the middle zone: two radii, two greys or two gloss levels that are almost but not quite the same read as a mistake, not a choice. The law is often overstated as exact; k differs by sense and by person, and it breaks down at very small and very large magnitudes, so it is a guide for spacing decisions, not a formula for perception.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Tolerance",
-        "note": "Every joint varies by some fraction of a mm"
+        "label": "ΔI / I = k",
+        "note": "Detectable change scales with the base value"
       },
       {
-        "label": "Flush",
-        "note": "Highlights expose every step and gap change"
+        "label": "Below JND",
+        "note": "Hide tolerance and process variation here"
       },
       {
-        "label": "Reveal",
-        "note": "A channel wider and deeper than the variation",
+        "label": "Dead zone",
+        "note": "Almost-equal steps read as errors"
+      },
+      {
+        "label": "Above JND",
+        "note": "Make intended contrasts a clear ratio",
         "hl": true
-      },
-      {
-        "label": "Shadow",
-        "note": "Eye reads one steady dark line, not errors"
       }
     ],
-    "caption": "Why a designed gap can look more precise than flush"
+    "caption": "Space design steps by ratio, never by near-misses"
   },
   "past": [
+    "Reveals and shadow gaps: featuring the joint",
     "Figure–ground: designing the negative space",
     "Ellipse degree and the minor-axis rule",
     "Trimmed vs untrimmed NURBS patches",
-    "K-factor: where a sheet-metal bend neither stretches nor shrinks",
-    "Weld lines: where melt fronts meet"
+    "K-factor: where a sheet-metal bend neither stretches nor shrinks"
   ]
 };
 
 const DESIGN = {
-  "name": "Lancia Stratos HF",
-  "designer": "Marcello Gandini (Bertone)",
-  "year": "1973",
-  "why": "Gandini wrapped a very short, wide mid-engined chassis in a compact wedge with a deeply curved, visor-like windscreen, so the whole form reads as one purpose-built tool for rallying rather than a styled road car. Built in small numbers to homologate it for competition, it shows how a hard functional brief can produce one of the most distinctive silhouettes of the 1970s.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg?width=1200",
+  "name": "Audi TT (first generation, 8N)",
+  "designer": "Freeman Thomas and Peter Schreyer (Audi)",
+  "year": "1998",
+  "why": "The TT is built from a few strict geometric moves: near-symmetrical front and rear arches, a domed roof and a flat beltline, so the car reads like a Bauhaus object rather than a styled sports coupé. It went from the 1995 concept to production with remarkably little dilution, and its exposed fuel filler, aluminium detailing and circular vents became a reference for disciplined, reductive automotive form.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Audi_TT_8N,_1._Genertion,_front_rechts_(2007-05-06_Sp).JPG?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:1974_Lancia_Stratos_Stradale_at_Greenwich_2021,_front_left.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:Audi_TT_8N,_1._Genertion,_front_rechts_(2007-05-06_Sp).JPG"
   }
 };
 
