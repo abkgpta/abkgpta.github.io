@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "30 Dec 2026, 7:09 AM IST";
+const UPDATED = "31 Dec 2026, 7:02 AM IST";
 
 const QUOTE = {
-  "text": "The most dangerous phrase in the language is, “We’ve always done it this way.”",
-  "author": "Grace Hopper"
+  "text": "The best is the enemy of the good.",
+  "author": "Voltaire"
 };
 
 const NOW = [
@@ -37,28 +37,54 @@ const NOW = [
 
 const NEWS = [
   {
+    "topic": "Startups & Indian startups",
+    "stories": [
+      {
+        "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+        "img": "https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-FTR-100.jpg",
+        "why": "Funding rose 8% from $10.2 Bn; growth-stage money overtook late-stage for the first time since 2014."
+      },
+      {
+        "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
+        "img": "https://asset.inc42.com/2026/12/FT-16.png",
+        "why": "The commute-tech firm's operating revenue grew 44.2% to ₹778.6 Cr in FY26; ₹200.7 Cr goes to debt."
+      },
+      {
+        "title": "Can Battery Smart's ₹1,650 Cr IPO Clear The Path To Profits?",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+        "img": "https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-social.jpg",
+        "why": "The EV battery-swap network lost ₹280.1 Cr in FY26, but its EBITDA loss narrowed to ₹9.5 Cr."
+      }
+    ]
+  },
+  {
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Harley-Davidson bids $27.5m for LiveWire assets while Dust Moto hangs in the balance",
-        "source": "Visordown",
-        "url": "https://www.visordown.com/news/harley-davidson-bids-275m-livewire-assets-while-dust-moto-hangs-balance",
-        "img": "https://www.visordown.com/sites/default/files/2026-05/livewire-dust_pulse_masonry21.jpeg",
-        "why": "Harley is the stalking-horse bidder after LiveWire's Chapter 11 filing; rival offers are due 25 January 2027."
+        "title": "2027 Yamaha R1 and R1M Final Editions revealed",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/2027-yamaha-r1-and-r1m-final-editions-revealed-441701",
+        "img": "https://asset.autocarindia.com/static/news/images/20261228_104908_42b02552.jpg",
+        "why": "The 200hp 997cc superbike gets a send-off in Japan; sales start 10 February 2027."
       },
       {
-        "title": "2027 KTM 160 Duke Launch Price Rs 1.93 L – 20 PS, Quickshifter, 10 Yr Warranty",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/2027-ktm-160-duke-launch-price-rs-1-93-l-20-ps-quickshifter-12564101.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/2027-ktm-duke-160-launch-price-7.jpg",
-        "why": "Power rises to 20 PS and the tank grows from 10.1 to 13.5 litres for about ₹1,300 more."
+        "title": "Ather Energy Begins Trial Production at Maharashtra Factory",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/ather-energy-begins-trial-production-at-maharashtra-factory-136906",
+        "img": "https://img.autocarpro.in/autocarpro/40929c4d-d2ac-4601-aca9-3ea79e813fdc_9312c2dc813844bb9593b6965dec5e40_UntitledDesign_17_.jpg",
+        "why": "The third plant starts at 5 lakh units a year; the Konarc scooter is the first off the line."
       },
       {
-        "title": "125cc Motorcycle Sales Nov 2026 – Shine, Pulsar, Raider, Splendor, Glamour, Xtreme",
+        "title": "2027 Triumph Scrambler, Tracker 400 Spied With 4″ TFT Cluster",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/125cc-motorcycle-sales-nov-2026-shine-pulsar-raider-12564130.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/10/new-tvs-raider-125-updated-reach-showrooms.jpg",
-        "why": "The segment fell 19.45% YoY to 2,55,360 units, while Honda Shine and SP 125 took 56.78% share."
+        "url": "https://www.rushlane.com/2027-triumph-scrambler-tracker-400-spied-with-4-tft-cluster-12564142.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/triumph-scrambler-tracker-400-tft-screen-cruise-control-cover.jpg",
+        "why": "Triumph's 400 range, now eight models from ₹2.10–3.01 lakh, is set for a display upgrade."
       }
     ]
   },
@@ -66,25 +92,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Mahindra Beacon Gets Soft-Close Doors, Frameless Windows – New Teaser Confirms",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/mahindra-beacon-gets-soft-close-doors-frameless-windows-12564075.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/new-mahindra-beacon-teaser-frameless-window-soft-close-doors-2.jpg",
-        "why": "The electric SUV, expected to be over 4.7m long with three rows, launches on 11 January 2027."
+        "title": "December PV Dispatches Likely to Dip up to 2% to Around 4 Lakh Units; 2026 to End at Record 5.36 Million",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/december-pv-dispatches-likely-to-dip-up-to-2-percent-to-around-4-lakh-units-2026-to-end-at-record-536-million-136915",
+        "img": "https://img.autocarpro.in/autocarpro/128d115e-c9a0-4644-97d2-ff5da4e0ad46_pexelstomfisk5992514.jpg",
+        "why": "About 17.5% annual growth; SUVs near a record 58% share and CNG cars pass one million."
       },
       {
-        "title": "Hyundai Boulder Production Version Rendered – 4.9m SUV",
+        "title": "Renault Triber Turbo CNG Launch In January 2027 – Details",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/hyundai-boulder-production-version-rendered-4-9m-suv-12564027.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/hyundai-boulder-suv-rendered-before-launch.jpg",
-        "why": "Hyundai has confirmed an off-road-focused SUV for India by 2030; a Boulder link is not yet confirmed."
+        "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/renault-triber-turbo-review-3.jpg",
+        "why": "Renault's first factory-fitted CNG car pairs the 100 PS 1.0 turbo with CNG, expected around 21–22 January."
       },
       {
-        "title": "Toyota Sales Breakup Nov 2026 – Hyryder Leads, Innova Crysta Overtakes Hycross",
+        "title": "Mercedes Benz At Bharat Mobility 2027 – New GLB, Electric AMG GT 63, GT 53",
         "source": "Rushlane",
-        "url": "https://www.rushlane.com/toyota-sales-breakup-nov-2026-hyryder-leads-innova-crysta-12564029.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/11/toyota-innova-hycross-facelift-launch-price-2.jpg",
-        "why": "Toyota's domestic sales fell 15.96% YoY to 25,283 units; Innova Crysta rose 61.15% to 4,256."
+        "url": "https://www.rushlane.com/mercedes-at-bharat-mobility-2027-new-glb-electric-amg-12564117.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-india-auto-expo-2027-launches-1.jpg",
+        "why": "Mercedes plans five launches and seven cars at the show, led by the new five- and seven-seat GLB."
       }
     ]
   },
@@ -92,51 +118,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "Chiratae-Backed Minus Zero Winds Down After Five Years",
+        "title": "India's Defence AI And The Missing Link",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/chiratae-backed-minus-zero-winds-down-after-five-years/",
-        "img": "https://asset.inc42.com/2026/12/Minus-Zero-profile-social.png",
-        "why": "The autonomous-driving startup raised a $1.7 Mn seed round in 2022 and worked with $3 Mn and 20 people."
+        "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+        "img": "https://asset.inc42.com/2026/12/Defense-ai_AI-Shift-soc.jpg",
+        "why": "ASTRM raised $8.3 Mn for cross-vendor defence interoperability; IIT Kanpur gets a ₹500 Cr drone hub."
       },
       {
-        "title": "What India Actually Shipped in 2026: 13 Semiconductor Milestones",
-        "source": "Analytics India Magazine",
-        "url": "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
-        "img": "https://gspoceeuwjazjpplxtxe.supabase.co/storage/v1/object/public/imported-images/1798103533996-bvh8y4.jpg",
-        "why": "Axiro shipped over 40 million RF chips this year, per MeitY; CG Semi's G1 plant can make 300 million units a year."
+        "title": "BYD Takes On Tesla FSD With Free Lifetime City Driving Assist In China",
+        "source": "Rushlane",
+        "url": "https://www.rushlane.com/byd-takes-on-tesla-fsd-with-free-lifetime-city-driving-assist-in-china-12564085.html",
+        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/byd-gods-eye-self-driving-tech-1.jpg",
+        "why": "An over-the-air rollout to about 3 million cars, against Tesla's 64,000 yuan FSD fee in China."
       },
       {
-        "title": "Perfios Aims Big AI Win With Small Models",
+        "title": "Can India Make AI Companies Answer For Their Systems' Mistakes?",
         "source": "Inc42",
-        "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
-        "img": "https://asset.inc42.com/2026/12/Perfios-AI-Strategy-social.jpg",
-        "why": "Perfios, about 90% BFSI, targets a 30% business uplift from small, task-specific AI models."
-      }
-    ]
-  },
-  {
-    "topic": "Startups & Indian startups",
-    "stories": [
-      {
-        "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
-        "img": "https://asset.inc42.com/2026/11/PhysicsWallah-IPO-social-2-1.jpg",
-        "why": "PW will buy up to 65.85% in tranches to FY32, starting with 25.85% for up to ₹43.72 Cr."
-      },
-      {
-        "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-        "img": "https://asset.inc42.com/2026/12/Social-Daily-Brief-78.png",
-        "why": "Counter-drone startup UNMANND raised about ₹46.5 Cr in an Accel-led seed round for its FURY interceptor."
-      },
-      {
-        "title": "How Newtral Is Using AI To End Manufacturers' Compliance Woes",
-        "source": "Inc42",
-        "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
-        "img": "https://asset.inc42.com/2026/12/Newtral_socl0.jpg",
-        "why": "The seed-funded startup sells AI compliance tools to manufacturers on $20K–$50K enterprise contracts."
+        "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
+        "img": "https://asset.inc42.com/2026/12/SOC-7.jpg",
+        "why": "MeitY's AI consultation paper, released 24 December, is open for comments until 31 January 2027."
       }
     ]
   },
@@ -144,24 +144,24 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Jio Allianz Gets IRDAI Nod To Enter India's General Insurance Market",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
-        "why": "The JV's registration takes India to 30 general insurers; partners put in ₹640.1 Cr in September."
+        "title": "The remains of the year: Six standout India Inc stories that shaped 2026",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/industry/news/the-remains-of-the-year-six-standout-india-inc-stories-that-shaped-2026-126123001239_1.html",
+        "why": "From Jio Platforms' record ₹30,188 crore IPO to the Tata Sons boardroom dispute and SpiceJet's halt."
       },
       {
-        "title": "Ola Electric Surges Over 8% On F&O Entry, Meesho Also Makes The Cut",
+        "title": "Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026",
         "source": "Inc42",
-        "url": "https://inc42.com/buzz/ola-electric-surges-over-8-on-fo-entry-meesho-also-makes-the-cut/",
-        "img": "https://asset.inc42.com/2026/08/Ola-electric-ftr-1.jpg",
-        "why": "Both stocks enter NSE derivatives from 27 January 2027; Ola's Q2 FY27 revenue fell 39% to ₹421 Cr."
+        "url": "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+        "img": "https://asset.inc42.com/2026/12/bank-cyberattack-illustration-social-1200x675-1.jpg",
+        "why": "384 incidents at RBI-regulated entities this year; a revised customer-protection framework starts 1 January."
       },
       {
-        "title": "Nifty, Sensex 2026: 10-yr winning streak set to end after wild ride",
-        "source": "Siasat Daily",
-        "url": "https://www.siasat.com/nifty-sensex-2026-10-yr-winning-streak-set-to-end-after-wild-ride-3607694/",
-        "img": "https://cdn.siasat.com/wp-content/uploads/2026/12/Nifty_50_slips_below_peak_fb50183b-1.jpg",
-        "why": "The Nifty 50 was about 3.2% below its 2025 close on 24 December, the Sensex about 3.6% lower."
+        "title": "Talbros Automotive to Acquire Marelli's 50% Stake in Joint Venture for ₹150 Crore",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/talbros-automotive-to-acquire-marellis-50-percent-stake-in-joint-venture-for-rs-150-crore-136914",
+        "img": "https://img.autocarpro.in/autocarpro/0c5aa318-f764-4117-acbf-c22862985672_e7dc428b852e4bd98312e1d4bc867a9f_talbros.jpg",
+        "why": "Talbros takes full control of the chassis JV for €15.22 million, with a four-year Marelli tech agreement."
       }
     ]
   }
@@ -169,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Wed 30 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Thu 31 Dec",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Mon 4 Jan",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -430,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Jasmine - Demo",
-    "artist": "Jai Paul",
-    "id": "1BYc1M6fuvRA9s9wSugS2h",
-    "why": "A hazy, falsetto-led 2012 single that blurs R&B and electronics, a natural next step from the Frank Ocean and berlioz in your recent plays."
+    "title": "Can You Feel It",
+    "artist": "Mr. Fingers",
+    "id": "4mNwbj8hTUjbyZSHdQVIuL",
+    "why": "Larry Heard's 1986 Chicago deep-house landmark, a warm, patient groove that sits between the DJ Seinfeld and Four Tet in your recent plays."
   },
   "playlist": {
     "name": "Weekly Trance Discovery",
@@ -441,59 +441,59 @@ const MUSIC = {
     "date": "2026-12-28"
   },
   "lately": [
-    "Frank Ocean",
-    "Radiohead",
-    "berlioz",
-    "Aphex Twin",
-    "Thom Yorke",
-    "Sade"
+    "Hamid Al Shaeri",
+    "Najib Alhoush",
+    "Lapgan",
+    "DJ Seinfeld",
+    "Soul Wun",
+    "Four Tet"
   ]
 };
 
 const LEARN = {
-  "term": "Weber's law: designing above the just-noticeable difference",
-  "body": "Weber's law says the smallest change a person can detect, the just-noticeable difference (JND), is roughly a constant fraction of the starting magnitude: ΔI / I = k. For a designer this means steps should be judged as ratios, not fixed amounts: a 1 mm change reads clearly on a 2 mm radius but disappears on a 20 mm one, so a radius or gap hierarchy needs each level to differ by a clear multiple. The same logic applies to gloss, line weight, button travel and colour, where CMF tolerances such as ΔE are set so variation stays below the JND while intentional contrasts sit well above it. The trap is the middle zone: two radii, two greys or two gloss levels that are almost but not quite the same read as a mistake, not a choice. The law is often overstated as exact; k differs by sense and by person, and it breaks down at very small and very large magnitudes, so it is a guide for spacing decisions, not a formula for perception.",
+  "term": "Anisotropic finishes: brushed metal and directional highlights",
+  "body": "A brushed or hairline finish cuts thousands of parallel micro-grooves into the surface, so it reflects light anisotropically: smooth along the grooves, scattered across them. The visible result is that a point light becomes a long streak running perpendicular to the brush direction, which is why a brushed panel's highlight moves differently from a polished one as you turn the part. That makes grain direction a design decision, not a finishing detail: it should follow the product's main axis, stay continuous across adjacent parts, and switch to a circular or spun grain on round features, where the highlight becomes a radial spoke. Grain also hides wear selectively, masking scratches that run with it while making cross-grain scratches stand out, so it belongs on the drawing alongside grit, coating and gloss. The common claim that brushing hides fingerprints is overstated: it disguises fine marks, but oily prints still show, especially under clear anodise or lacquer.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "ΔI / I = k",
-        "note": "Detectable change scales with the base value"
+        "label": "Grooves",
+        "note": "Parallel micro-scratches from the abrasive"
       },
       {
-        "label": "Below JND",
-        "note": "Hide tolerance and process variation here"
+        "label": "Streak ⟂",
+        "note": "Highlight stretches across the grain"
       },
       {
-        "label": "Dead zone",
-        "note": "Almost-equal steps read as errors"
-      },
-      {
-        "label": "Above JND",
-        "note": "Make intended contrasts a clear ratio",
+        "label": "Grain map",
+        "note": "Set direction per part on the drawing",
         "hl": true
+      },
+      {
+        "label": "Wear",
+        "note": "Hides with-grain marks, shows cross-grain"
       }
     ],
-    "caption": "Space design steps by ratio, never by near-misses"
+    "caption": "Specify grain direction like a dimension"
   },
   "past": [
+    "Weber's law: designing above the just-noticeable difference",
     "Reveals and shadow gaps: featuring the joint",
     "Figure–ground: designing the negative space",
     "Ellipse degree and the minor-axis rule",
-    "Trimmed vs untrimmed NURBS patches",
-    "K-factor: where a sheet-metal bend neither stretches nor shrinks"
+    "Trimmed vs untrimmed NURBS patches"
   ]
 };
 
 const DESIGN = {
-  "name": "Audi TT (first generation, 8N)",
-  "designer": "Freeman Thomas and Peter Schreyer (Audi)",
-  "year": "1998",
-  "why": "The TT is built from a few strict geometric moves: near-symmetrical front and rear arches, a domed roof and a flat beltline, so the car reads like a Bauhaus object rather than a styled sports coupé. It went from the 1995 concept to production with remarkably little dilution, and its exposed fuel filler, aluminium detailing and circular vents became a reference for disciplined, reductive automotive form.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Audi_TT_8N,_1._Genertion,_front_rechts_(2007-05-06_Sp).JPG?width=1200",
+  "name": "Citroën DS",
+  "designer": "Flaminio Bertoni (styling) and André Lefèbvre (engineering), Citroën",
+  "year": "1955",
+  "why": "The DS treats body and engineering as one idea: its hydropneumatic suspension, single-spoke wheel and smooth, tapering aerodynamic shell were all part of the same push to make a car glide. Bertoni's tapering tail, floating roof and almost seamless surfaces made every other 1955 saloon look like a box on wheels, and it still reads as a study in how a radical technical concept can drive a coherent form.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Citroen_DS_19_series_1.JPG?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Audi_TT_8N,_1._Genertion,_front_rechts_(2007-05-06_Sp).JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Citroen_DS_19_series_1.JPG"
   }
 };
 
@@ -576,4 +576,3 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
-

@@ -1,6 +1,11 @@
 {
   "recent": [
     {
+      "date": "2026-12-31",
+      "text": "The best is the enemy of the good.",
+      "author": "Voltaire"
+    },
+    {
       "date": "2026-12-30",
       "text": "The most dangerous phrase in the language is, “We’ve always done it this way.”",
       "author": "Grace Hopper"
@@ -294,11 +299,6 @@
       "date": "2026-10-25",
       "text": "The details are not the details. They make the design.",
       "author": "Charles Eames"
-    },
-    {
-      "date": "2026-10-25",
-      "text": "The best way to predict the future is to invent it.",
-      "author": "Alan Kay"
     }
   ]
 }

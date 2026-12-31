@@ -1,6 +1,10 @@
 {
   "recent": [
     {
+      "date": "2026-12-31",
+      "name": "Citroën DS"
+    },
+    {
       "date": "2026-12-30",
       "name": "Audi TT (first generation, 8N)"
     },
@@ -235,10 +239,6 @@
     {
       "date": "2026-10-25",
       "name": "Piaggio Vespa 98"
-    },
-    {
-      "date": "2026-10-25",
-      "name": "Ducati Monster (M900)"
     }
   ]
 }
