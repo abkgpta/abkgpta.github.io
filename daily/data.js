@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "31 Dec 2026, 7:02 AM IST";
+const UPDATED = "1 Jan 2027, 6:53 AM IST";
 
 const QUOTE = {
-  "text": "The best is the enemy of the good.",
-  "author": "Voltaire"
+  "text": "The best way to predict the future is to invent it.",
+  "author": "Alan Kay"
 };
 
 const NOW = [
@@ -37,54 +37,54 @@ const NOW = [
 
 const NEWS = [
   {
-    "topic": "Startups & Indian startups",
+    "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
-        "img": "https://asset.inc42.com/2026/12/AFR-FUNDING_YIR-FTR-100.jpg",
-        "why": "Funding rose 8% from $10.2 Bn; growth-stage money overtook late-stage for the first time since 2014."
+        "title": "Hero Vida sales cross 2.5 lakh units in 2026",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/hero-vida-sales-cross-25-lakh-units-in-cy2026-441715",
+        "img": "https://asset.autocarindia.com/static/news/images/20261230_065550_fbd1c467.jpg",
+        "why": "Up 121% on 2025, with a record Q4; Vida now holds 11% of India's e-two-wheeler market, fourth overall."
       },
       {
-        "title": "Nexus Venture-Backed MoveInSync Files IPO Papers, Eyes ₹320 Cr Fresh Issue",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/nexus-venture-backed-moveinsync-files-ipo-papers-eyes-%e2%82%b9320-cr-fresh-issue/",
-        "img": "https://asset.inc42.com/2026/12/FT-16.png",
-        "why": "The commute-tech firm's operating revenue grew 44.2% to ₹778.6 Cr in FY26; ₹200.7 Cr goes to debt."
+        "title": "Updated KTM 160 Duke launched at Rs 1.93 lakh",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/updated-ktm-160-duke-launched-at-rs-193-lakh-441704",
+        "img": "https://asset.autocarindia.com/static/news/images/20261229_062812_5f6f59dc.jpg",
+        "why": "Now 20hp, with an up-only quickshifter, switchable traction control and a 13.5-litre tank, for Rs 1,263 more."
       },
       {
-        "title": "Can Battery Smart's ₹1,650 Cr IPO Clear The Path To Profits?",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
-        "img": "https://asset.inc42.com/2026/12/Battery-Smart-Shareholding-Pattern-social.jpg",
-        "why": "The EV battery-swap network lost ₹280.1 Cr in FY26, but its EBITDA loss narrowed to ₹9.5 Cr."
+        "title": "Triumph Bonneville T40 gets subtle but welcome update",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/bike-news/triumph-bonneville-t40-gets-subtle-but-welcome-update-441713",
+        "img": "https://asset.autocarindia.com/static/news/images/20261229_102157_dda4b1ad.jpg",
+        "why": "A flipped rear axle bolt means the wheel comes out without removing the exhaust; tubeless tyres may follow."
       }
     ]
   },
   {
-    "topic": "Motorcycles",
+    "topic": "Startups & Indian startups",
     "stories": [
       {
-        "title": "2027 Yamaha R1 and R1M Final Editions revealed",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/2027-yamaha-r1-and-r1m-final-editions-revealed-441701",
-        "img": "https://asset.autocarindia.com/static/news/images/20261228_104908_42b02552.jpg",
-        "why": "The 200hp 997cc superbike gets a send-off in Japan; sales start 10 February 2027."
+        "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/30/feature-image-2026-12-30-11-07-41.png",
+        "why": "1,161 deals; AI led with $3.12 Bn, ahead of fintech's $2.86 Bn, while 26 startups shut down."
       },
       {
-        "title": "Ather Energy Begins Trial Production at Maharashtra Factory",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/ather-energy-begins-trial-production-at-maharashtra-factory-136906",
-        "img": "https://img.autocarpro.in/autocarpro/40929c4d-d2ac-4601-aca9-3ea79e813fdc_9312c2dc813844bb9593b6965dec5e40_UntitledDesign_17_.jpg",
-        "why": "The third plant starts at 5 lakh units a year; the Konarc scooter is the first off the line."
+        "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+        "img": "https://asset.inc42.com/2026/12/IPO-Outlook-2027-socl0.jpg",
+        "why": "22 tech listings raised ₹32,842 Cr in 2026; Inc42 expects 18 to 20 IPOs in 2027."
       },
       {
-        "title": "2027 Triumph Scrambler, Tracker 400 Spied With 4″ TFT Cluster",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/2027-triumph-scrambler-tracker-400-spied-with-4-tft-cluster-12564142.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/triumph-scrambler-tracker-400-tft-screen-cruise-control-cover.jpg",
-        "why": "Triumph's 400 range, now eight models from ₹2.10–3.01 lakh, is set for a display upgrade."
+        "title": "Startup news and updates: Daily roundup (December 29, 2026)",
+        "source": "YourStory",
+        "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026",
+        "img": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
+        "why": "FarEye files for an offer-for-sale IPO; Zelio E-Mobility plans a fifth plant, in Maharashtra."
       }
     ]
   },
@@ -92,25 +92,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "December PV Dispatches Likely to Dip up to 2% to Around 4 Lakh Units; 2026 to End at Record 5.36 Million",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/december-pv-dispatches-likely-to-dip-up-to-2-percent-to-around-4-lakh-units-2026-to-end-at-record-536-million-136915",
-        "img": "https://img.autocarpro.in/autocarpro/128d115e-c9a0-4644-97d2-ff5da4e0ad46_pexelstomfisk5992514.jpg",
-        "why": "About 17.5% annual growth; SUVs near a record 58% share and CNG cars pass one million."
+        "title": "Next-gen Hyundai Creta Electric spied for the first time",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/next-gen-hyundai-creta-electric-spied-for-the-first-time-441730",
+        "img": "https://asset.autocarindia.com/static/news/images/20261231_112429_64ba9506.jpg",
+        "why": "Seen testing in South Korea; the next-gen petrol Creta is expected in India in the second half of 2027."
       },
       {
-        "title": "Renault Triber Turbo CNG Launch In January 2027 – Details",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/renault-triber-turbo-cng-launch-in-january-2027-details-12564166.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/09/renault-triber-turbo-review-3.jpg",
-        "why": "Renault's first factory-fitted CNG car pairs the 100 PS 1.0 turbo with CNG, expected around 21–22 January."
+        "title": "Volkswagen ID. Up announced as brand's new entry-level EV",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/volkswagen-id-up-announced-as-brands-new-entry-level-ev-441717",
+        "img": "https://asset.autocarindia.com/static/news/images/20261230_091818_f283a2b2.jpg",
+        "why": "The production ID. Every1 targets around €20,000 and debuts VW Group's new software architecture in 2027."
       },
       {
-        "title": "Mercedes Benz At Bharat Mobility 2027 – New GLB, Electric AMG GT 63, GT 53",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/mercedes-at-bharat-mobility-2027-new-glb-electric-amg-12564117.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/mercedes-india-auto-expo-2027-launches-1.jpg",
-        "why": "Mercedes plans five launches and seven cars at the show, led by the new five- and seven-seat GLB."
+        "title": "BYD Sealion 7 base price rises by Rs 1 lakh from January 1",
+        "source": "Autocar India",
+        "url": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731",
+        "img": "https://asset.autocarindia.com/static/news/images/20261231_115046_bf7c91e2.jpg",
+        "why": "The Dynamic trim goes to Rs 42.90 lakh, BYD's fourth India price hike in just over a year."
       }
     ]
   },
@@ -118,25 +118,25 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "India's Defence AI And The Missing Link",
-        "source": "Inc42",
-        "url": "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
-        "img": "https://asset.inc42.com/2026/12/Defense-ai_AI-Shift-soc.jpg",
-        "why": "ASTRM raised $8.3 Mn for cross-vendor defence interoperability; IIT Kanpur gets a ₹500 Cr drone hub."
+        "title": "India's artificial intelligence bet isn't on big models, say experts",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/technology/tech-news/india-s-artificial-intelligence-bet-isn-t-on-big-models-say-experts-126123001180_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/30/thumb/fitandfill/1200X628/1798653917-9841.jpg",
+        "why": "Indian startups took 0.4% of $383.5 Bn raised by AI firms globally in nine months of 2026 (Tracxn)."
       },
       {
-        "title": "BYD Takes On Tesla FSD With Free Lifetime City Driving Assist In China",
-        "source": "Rushlane",
-        "url": "https://www.rushlane.com/byd-takes-on-tesla-fsd-with-free-lifetime-city-driving-assist-in-china-12564085.html",
-        "img": "https://www.rushlane.com/wp-content/uploads/2026/12/byd-gods-eye-self-driving-tech-1.jpg",
-        "why": "An over-the-air rollout to about 3 million cars, against Tesla's 64,000 yuan FSD fee in China."
+        "title": "Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/government-steps-up-support-for-deep-tech-startups-with-ai-semiconductor-and-funding-schemes-136926",
+        "img": "https://img.autocarpro.in/autocarpro/4c83f518-d51b-4fcb-9bc9-7f70593dfe55_ur6j0kW3gX54kIShQRNwUl0TeFIRYFE8xHO24ygE1ehtyE5FIZ4yEN3_DxnrmcjSFGkJZr2nG1tfTvHZx8lojdxT5xEja5M_H8w65Sc1EK4PblS6ueLUH6SybgEGDWOCDUkq7DoogDjm0u0_VitF_9Khe_KkIs70kst4Kjp2V7CZMsK6aI7pTB0cxUydGD.jpg",
+        "why": "110 fabless chip startups and MSMEs backed under the ₹1,000 crore design-linked incentive scheme."
       },
       {
-        "title": "Can India Make AI Companies Answer For Their Systems' Mistakes?",
-        "source": "Inc42",
-        "url": "https://inc42.com/features/can-india-make-ai-companies-answer-for-their-systems-mistakes/",
-        "img": "https://asset.inc42.com/2026/12/SOC-7.jpg",
-        "why": "MeitY's AI consultation paper, released 24 December, is open for comments until 31 January 2027."
+        "title": "India's EV Battery Bottleneck: 4 GWh Installed Against 236 GWh Demand by 2032",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/indias-ev-battery-bottleneck-4-gwh-installed-against-236-gwh-demand-by-2032-136924",
+        "img": "https://img.autocarpro.in/autocarpro/f784dd21-b10c-4e8a-8f7a-6becc926294c_image.png",
+        "why": "40 of 50 GWh awarded under the ₹18,100 crore cell PLI; materials are about 76% of cell cost."
       }
     ]
   },
@@ -144,24 +144,24 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "The remains of the year: Six standout India Inc stories that shaped 2026",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/industry/news/the-remains-of-the-year-six-standout-india-inc-stories-that-shaped-2026-126123001239_1.html",
-        "why": "From Jio Platforms' record ₹30,188 crore IPO to the Tata Sons boardroom dispute and SpiceJet's halt."
+        "title": "Sensex jumps 703 points, Nifty gains 231 on final trading day of 2026",
+        "source": "The Pioneer",
+        "url": "https://dailypioneer.com/business/sensex-jumps-703-points-nifty-gains-231-on-final-trading-day-of-2026",
+        "why": "A late rally, but both indices still posted their first annual decline in 11 years: Sensex down 3.48%."
       },
       {
-        "title": "Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026",
-        "source": "Inc42",
-        "url": "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
-        "img": "https://asset.inc42.com/2026/12/bank-cyberattack-illustration-social-1200x675-1.jpg",
-        "why": "384 incidents at RBI-regulated entities this year; a revised customer-protection framework starts 1 January."
-      },
-      {
-        "title": "Talbros Automotive to Acquire Marelli's 50% Stake in Joint Venture for ₹150 Crore",
+        "title": "PLI-Auto Payouts Accelerate While EV Car Import Scheme Gets Zero Applications",
         "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/talbros-automotive-to-acquire-marellis-50-percent-stake-in-joint-venture-for-rs-150-crore-136914",
-        "img": "https://img.autocarpro.in/autocarpro/0c5aa318-f764-4117-acbf-c22862985672_e7dc428b852e4bd98312e1d4bc867a9f_talbros.jpg",
-        "why": "Talbros takes full control of the chassis JV for €15.22 million, with a four-year Marelli tech agreement."
+        "url": "https://www.autocarpro.in/news/pli-auto-payouts-accelerate-while-ev-car-import-scheme-gets-zero-applications-136923",
+        "img": "https://img.autocarpro.in/autocarpro/7f9e4631-3c30-42b3-970e-9a51aab7bf33_ACI-Image-_3_.png",
+        "why": "PLI-Auto investment hit ₹52,806 crore, 24.2% over target; the EV import scheme drew no applicants."
+      },
+      {
+        "title": "Automobiles Drive 57% of India's Old Steel Scrap as Domestic Specialty Steel Capacity Ramps Up",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/automobiles-drive-57-percent-of-indias-old-steel-scrap-as-domestic-specialty-steel-capacity-ramps-up-136925",
+        "img": "https://img.autocarpro.in/autocarpro/b1e40a9f-19e2-4050-87fc-e090ef23ae2e_ACI-Image-_4_.png",
+        "why": "India used 35.6 MT of scrap in FY2025 but generated 26 MT, importing the 9.6 MT gap."
       }
     ]
   }
@@ -169,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Thu 31 Dec",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Fri 1 Jan",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Tue 5 Jan",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -430,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "Can You Feel It",
-    "artist": "Mr. Fingers",
-    "id": "4mNwbj8hTUjbyZSHdQVIuL",
-    "why": "Larry Heard's 1986 Chicago deep-house landmark, a warm, patient groove that sits between the DJ Seinfeld and Four Tet in your recent plays."
+    "title": "If U Ever",
+    "artist": "Overmono",
+    "id": "2Iw3SxqKRZdD1fCqoP0ynP",
+    "why": "Brothers Tom and Ed Russell's UK breakbeat-house, a close neighbour to the Bicep in your recent plays."
   },
   "playlist": {
     "name": "Weekly Trance Discovery",
@@ -441,59 +441,57 @@ const MUSIC = {
     "date": "2026-12-28"
   },
   "lately": [
-    "Hamid Al Shaeri",
-    "Najib Alhoush",
     "Lapgan",
-    "DJ Seinfeld",
-    "Soul Wun",
-    "Four Tet"
+    "BICEP",
+    "DOVE",
+    "Kehina"
   ]
 };
 
 const LEARN = {
-  "term": "Anisotropic finishes: brushed metal and directional highlights",
-  "body": "A brushed or hairline finish cuts thousands of parallel micro-grooves into the surface, so it reflects light anisotropically: smooth along the grooves, scattered across them. The visible result is that a point light becomes a long streak running perpendicular to the brush direction, which is why a brushed panel's highlight moves differently from a polished one as you turn the part. That makes grain direction a design decision, not a finishing detail: it should follow the product's main axis, stay continuous across adjacent parts, and switch to a circular or spun grain on round features, where the highlight becomes a radial spoke. Grain also hides wear selectively, masking scratches that run with it while making cross-grain scratches stand out, so it belongs on the drawing alongside grit, coating and gloss. The common claim that brushing hides fingerprints is overstated: it disguises fine marks, but oily prints still show, especially under clear anodise or lacquer.",
+  "term": "Feature-line run-out: ending a crease gracefully",
+  "body": "A feature line or crease is a G0 edge: the two surfaces meet in position but not in tangent, so a highlight breaks sharply across it. Every crease has to end somewhere, and the run-out is where that tangent break relaxes back to G1 or G2, normally by growing the crease radius until the two sides blend into one smooth surface. Done badly, the fade leaves a lump, a flat spot or a wavy highlight, because the two surfaces are fighting over the same area of sheet; done well, the highlight tapers to nothing along a curve you chose. Designers therefore decide early whether a line fades out, dies into a shut line or lamp, or wraps around a corner, since each needs a different patch layout and control-point budget. The idea that any line can simply 'fade away' is overstated: in stamped sheet metal, springback and minimum die radii soften short fades, so many production lines end at a panel break instead.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "Grooves",
-        "note": "Parallel micro-scratches from the abrasive"
+        "label": "G0 crease",
+        "note": "Sharp tangent break, crisp highlight"
       },
       {
-        "label": "Streak ⟂",
-        "note": "Highlight stretches across the grain"
+        "label": "Radius up",
+        "note": "Crease radius grows along the run-out"
       },
       {
-        "label": "Grain map",
-        "note": "Set direction per part on the drawing",
+        "label": "G2 blend",
+        "note": "Sides merge into one smooth surface",
         "hl": true
       },
       {
-        "label": "Wear",
-        "note": "Hides with-grain marks, shows cross-grain"
+        "label": "Or break",
+        "note": "End the line at a shut line or lamp"
       }
     ],
-    "caption": "Specify grain direction like a dimension"
+    "caption": "Decide where every crease ends before you model it"
   },
   "past": [
+    "Anisotropic finishes: brushed metal and directional highlights",
     "Weber's law: designing above the just-noticeable difference",
     "Reveals and shadow gaps: featuring the joint",
     "Figure–ground: designing the negative space",
-    "Ellipse degree and the minor-axis rule",
-    "Trimmed vs untrimmed NURBS patches"
+    "Ellipse degree and the minor-axis rule"
   ]
 };
 
 const DESIGN = {
-  "name": "Citroën DS",
-  "designer": "Flaminio Bertoni (styling) and André Lefèbvre (engineering), Citroën",
-  "year": "1955",
-  "why": "The DS treats body and engineering as one idea: its hydropneumatic suspension, single-spoke wheel and smooth, tapering aerodynamic shell were all part of the same push to make a car glide. Bertoni's tapering tail, floating roof and almost seamless surfaces made every other 1955 saloon look like a box on wheels, and it still reads as a study in how a radical technical concept can drive a coherent form.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Citroen_DS_19_series_1.JPG?width=1200",
+  "name": "Ducati Monster 900 (M900)",
+  "designer": "Miguel Galluzzi, Ducati",
+  "year": "1993",
+  "why": "Galluzzi built the Monster from existing parts, a 900SS engine and a frame derived from the 888 superbike, and stripped everything else away so the tank, trellis frame and air-cooled V-twin became the whole design. It showed that a naked bike could be an identity rather than a cheap stripped-down version, and the muscular tank-over-frame silhouette it set still defines the family.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ducati_Monster_900_del_1993.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Citroen_DS_19_series_1.JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_900_del_1993.jpg"
   }
 };
 
@@ -576,3 +574,4 @@ const LAUNCHES = {
     "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
   }
 };
+

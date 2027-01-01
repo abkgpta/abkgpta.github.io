@@ -1,6 +1,11 @@
 {
   "recent": [
     {
+      "date": "2027-01-01",
+      "text": "The best way to predict the future is to invent it.",
+      "author": "Alan Kay"
+    },
+    {
       "date": "2026-12-31",
       "text": "The best is the enemy of the good.",
       "author": "Voltaire"
@@ -294,11 +299,6 @@
       "date": "2026-10-26",
       "text": "Design is not just what it looks like and feels like. Design is how it works.",
       "author": "Steve Jobs"
-    },
-    {
-      "date": "2026-10-25",
-      "text": "The details are not the details. They make the design.",
-      "author": "Charles Eames"
     }
   ]
 }
