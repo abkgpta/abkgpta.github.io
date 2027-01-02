@@ -1,6 +1,12 @@
 {
   "recent": [
     {
+      "date": "2027-01-02",
+      "name": "Lamborghini Miura P400",
+      "designer": "Marcello Gandini, Bertone",
+      "year": "1966"
+    },
+    {
       "date": "2027-01-01",
       "name": "Ducati Monster 900 (M900)"
     },
@@ -235,10 +241,6 @@
     {
       "date": "2026-10-27",
       "name": "Olivetti Valentine typewriter"
-    },
-    {
-      "date": "2026-10-26",
-      "name": "Braun SK 4 radio-phonograph"
     }
   ]
 }

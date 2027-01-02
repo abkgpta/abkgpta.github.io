@@ -1,9 +1,9 @@
 // Daily data for abkgpta.github.io/daily. Rewritten every morning.
-const UPDATED = "1 Jan 2027, 6:53 AM IST";
+const UPDATED = "2 Jan 2027, 6:58 AM IST";
 
 const QUOTE = {
-  "text": "The best way to predict the future is to invent it.",
-  "author": "Alan Kay"
+  "text": "The details are not the details. They make the design.",
+  "author": "Charles Eames"
 };
 
 const NOW = [
@@ -40,51 +40,25 @@ const NEWS = [
     "topic": "Motorcycles",
     "stories": [
       {
-        "title": "Hero Vida sales cross 2.5 lakh units in 2026",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/hero-vida-sales-cross-25-lakh-units-in-cy2026-441715",
-        "img": "https://asset.autocarindia.com/static/news/images/20261230_065550_fbd1c467.jpg",
-        "why": "Up 121% on 2025, with a record Q4; Vida now holds 11% of India's e-two-wheeler market, fourth overall."
+        "title": "Royal Enfield reports 46% growth in December sales to record 151,000 units",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/industry/auto/royal-enfield-reports-46-growth-in-december-sales-to-record-151-000-units-127010100347_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2025-05/15/thumb/fitandfill/1200X628/1747327203-8404.jpg",
+        "why": "Its best month ever; above-350cc sales nearly doubled (up 96%), helped by the Himalayan 750 and Flying Flea C6."
       },
       {
-        "title": "Updated KTM 160 Duke launched at Rs 1.93 lakh",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/updated-ktm-160-duke-launched-at-rs-193-lakh-441704",
-        "img": "https://asset.autocarindia.com/static/news/images/20261229_062812_5f6f59dc.jpg",
-        "why": "Now 20hp, with an up-only quickshifter, switchable traction control and a 13.5-litre tank, for Rs 1,263 more."
+        "title": "Hero MotoCorp dispatches rise 19.3% in December 2026",
+        "source": "Autocar Professional",
+        "url": "https://www.autocarpro.in/news/hero-motocorp-dispatches-rise-193-percent-in-december-2026-136953",
+        "img": "https://img.autocarpro.in/autocarpro/76cb94af-7910-413b-9215-6716fa42bc52_Screenshot-20270101-151537.png",
+        "why": "5,44,625 units; VIDA electric dispatches jumped about 133% to 31,462 while exports fell 11.9%."
       },
       {
-        "title": "Triumph Bonneville T40 gets subtle but welcome update",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/bike-news/triumph-bonneville-t40-gets-subtle-but-welcome-update-441713",
-        "img": "https://asset.autocarindia.com/static/news/images/20261229_102157_dda4b1ad.jpg",
-        "why": "A flipped rear axle bolt means the wheel comes out without removing the exhaust; tubeless tyres may follow."
-      }
-    ]
-  },
-  {
-    "topic": "Startups & Indian startups",
-    "stories": [
-      {
-        "title": "Indian startup funding remains flat at $12.9 Bn in 2026 as AI overtakes fintech, IPOs hit record 21",
-        "source": "Entrackr",
-        "url": "https://entrackr.com/report/annual-funding-report/indian-startup-funding-remains-flat-at-129-bn-in-2026-as-ai-overtakes-fintech-ipos-hit-record-21-12962701",
-        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/30/feature-image-2026-12-30-11-07-41.png",
-        "why": "1,161 deals; AI led with $3.12 Bn, ahead of fintech's $2.86 Bn, while 26 startups shut down."
-      },
-      {
-        "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
-        "source": "Inc42",
-        "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
-        "img": "https://asset.inc42.com/2026/12/IPO-Outlook-2027-socl0.jpg",
-        "why": "22 tech listings raised ₹32,842 Cr in 2026; Inc42 expects 18 to 20 IPOs in 2027."
-      },
-      {
-        "title": "Startup news and updates: Daily roundup (December 29, 2026)",
-        "source": "YourStory",
-        "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-29-2026",
-        "img": "https://images.yourstory.com/cs/2/11718bd02d6d11e9aa979329348d4c3e/DailyRoundupImages1600x900-1774005165949.jpg",
-        "why": "FarEye files for an offer-for-sale IPO; Zelio E-Mobility plans a fifth plant, in Maharashtra."
+        "title": "MotoGP 2027: Team launches and pre-season testing schedule",
+        "source": "Motorsport.com",
+        "url": "https://au.motorsport.com/motogp/news/motogp-2027-team-launches-and-pre-season-testing-schedule/10884629/",
+        "img": "https://cdn-1.motorsport.com/images/amp/6VRnobw6/s6/2022-ktm-motogp-launch-teaser.jpg",
+        "why": "Trackhouse launches 14 Jan, Gresini 17 Jan, Ducati 18 Jan; Sepang testing opens 31 Jan."
       }
     ]
   },
@@ -92,25 +66,25 @@ const NEWS = [
     "topic": "Automotive",
     "stories": [
       {
-        "title": "Next-gen Hyundai Creta Electric spied for the first time",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/next-gen-hyundai-creta-electric-spied-for-the-first-time-441730",
-        "img": "https://asset.autocarindia.com/static/news/images/20261231_112429_64ba9506.jpg",
-        "why": "Seen testing in South Korea; the next-gen petrol Creta is expected in India in the second half of 2027."
+        "title": "Maruti Suzuki factory inventory hits zero, dealer stocks at one-day supply",
+        "source": "Business Standard (Reuters)",
+        "url": "https://www.business-standard.com/companies/news/maruti-suzuki-factory-inventory-hits-zero-dealer-stocks-at-one-day-supply-127010100508_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-06/28/thumb/fitandfill/1200X628/1782663267-2144.jpg",
+        "why": "A supplier fire cut December sales 19.1%; Maruti has over 200,000 pending bookings."
       },
       {
-        "title": "Volkswagen ID. Up announced as brand's new entry-level EV",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/volkswagen-id-up-announced-as-brands-new-entry-level-ev-441717",
-        "img": "https://asset.autocarindia.com/static/news/images/20261230_091818_f283a2b2.jpg",
-        "why": "The production ID. Every1 targets around €20,000 and debuts VW Group's new software architecture in 2027."
+        "title": "M&M reports 29% growth in December sales at 1.11 lakh units",
+        "source": "Business Standard",
+        "url": "https://www.business-standard.com/industry/auto/m-m-reports-29-pc-growth-in-december-sales-at-1-11-lakh-units-127010100250_1.html",
+        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-11/05/full/1793902339-8302.jpg",
+        "why": "Domestic SUVs up 23% to 62,612; three-wheelers up 63% and exports up 85%."
       },
       {
-        "title": "BYD Sealion 7 base price rises by Rs 1 lakh from January 1",
-        "source": "Autocar India",
-        "url": "https://www.autocarindia.com/car-news/byd-sealion-7-base-price-rises-by-rs-1-lakh-from-january-1-441731",
-        "img": "https://asset.autocarindia.com/static/news/images/20261231_115046_bf7c91e2.jpg",
-        "why": "The Dynamic trim goes to Rs 42.90 lakh, BYD's fourth India price hike in just over a year."
+        "title": "India's passenger vehicle dispatches cross 5 million mark in 2026; December sales decline",
+        "source": "Deccan Herald (PTI)",
+        "url": "https://www.deccanherald.com/business/indias-passenger-vehicle-dispatches-cross-5-million-mark-in-2026-december-sales-decline-4274354",
+        "img": "https://media.assettype.com/deccanherald%2F2027-01-01%2Fmvpdn42v%2FiStock-538161386.jpg",
+        "why": "Around 53.5 lakh units in 2026, up roughly 18%, though December dipped to about 3.9 lakh."
       }
     ]
   },
@@ -118,25 +92,50 @@ const NEWS = [
     "topic": "Deep tech",
     "stories": [
       {
-        "title": "India's artificial intelligence bet isn't on big models, say experts",
-        "source": "Business Standard",
-        "url": "https://www.business-standard.com/technology/tech-news/india-s-artificial-intelligence-bet-isn-t-on-big-models-say-experts-126123001180_1.html",
-        "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-12/30/thumb/fitandfill/1200X628/1798653917-9841.jpg",
-        "why": "Indian startups took 0.4% of $383.5 Bn raised by AI firms globally in nine months of 2026 (Tracxn)."
+        "title": "Govt bars sensitive data on unapproved AI platforms, backs local models",
+        "source": "BusinessWorld",
+        "url": "https://www.businessworld.in/article/govt-bars-sensitive-data-on-unapproved-ai-platforms-backs-local-models-640671",
+        "img": "https://static.businessworld.in/1615813585_VeZ44q_meity.jpg",
+        "why": "Ministries can use locally hosted IndiaAI models such as Sarvam AI and BharatGen for drafting and translation."
       },
       {
-        "title": "Government Steps Up Support for Deep Tech Startups with AI, Semiconductor and Funding Schemes",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/government-steps-up-support-for-deep-tech-startups-with-ai-semiconductor-and-funding-schemes-136926",
-        "img": "https://img.autocarpro.in/autocarpro/4c83f518-d51b-4fcb-9bc9-7f70593dfe55_ur6j0kW3gX54kIShQRNwUl0TeFIRYFE8xHO24ygE1ehtyE5FIZ4yEN3_DxnrmcjSFGkJZr2nG1tfTvHZx8lojdxT5xEja5M_H8w65Sc1EK4PblS6ueLUH6SybgEGDWOCDUkq7DoogDjm0u0_VitF_9Khe_KkIs70kst4Kjp2V7CZMsK6aI7pTB0cxUydGD.jpg",
-        "why": "110 fabless chip startups and MSMEs backed under the ₹1,000 crore design-linked incentive scheme."
+        "title": "7 major tech trends defining CES 2027: humanoid robots, camera earbuds and the electric BMW M3",
+        "source": "Tom's Guide",
+        "url": "https://www.tomsguide.com/tech-events/ces-2027-7-biggest-tech-trends-to-watch-including-samsungs-humanoid-robot-agentic-ai-tvs-camera-earbuds-and-the-electric-bmw-m3",
+        "why": "LG debuts its first bipedal humanoid and Samsung may show a factory robot; dexterity is the trend to watch."
       },
       {
-        "title": "India's EV Battery Bottleneck: 4 GWh Installed Against 236 GWh Demand by 2032",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/indias-ev-battery-bottleneck-4-gwh-installed-against-236-gwh-demand-by-2032-136924",
-        "img": "https://img.autocarpro.in/autocarpro/f784dd21-b10c-4e8a-8f7a-6becc926294c_image.png",
-        "why": "40 of 50 GWh awarded under the ₹18,100 crore cell PLI; materials are about 76% of cell cost."
+        "title": "2026 in 10 charts: the year AI took over everything",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/2026-in-10-charts-the-year-ai-took-over-everything/",
+        "img": "https://asset.inc42.com/2026/12/Indias-Startup-Landscape-In-10-Charts_YIR-SOC0.jpg",
+        "why": "Indian AI startups raised about $2.19 Bn across 153 deals in 2026, up from $559 Mn."
+      }
+    ]
+  },
+  {
+    "topic": "Startups & Indian startups",
+    "stories": [
+      {
+        "title": "Zepto raises ₹444 Cr in Glade Brook-led pre-IPO placement",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+        "img": "https://asset.inc42.com/2027/01/SOC-41.jpg",
+        "why": "Ten investors joined the first tranche, trimming the IPO's fresh issue to ₹7,565.6 Cr."
+      },
+      {
+        "title": "SaaS funding slumps 60% YoY to $520 Mn in 2026",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+        "img": "https://asset.inc42.com/2026/12/yir26-saas-funding-fall-SOC-100.jpg",
+        "why": "Enterprise tech deal count fell nearly 40%, to 49 from 82."
+      },
+      {
+        "title": "Spinny posts 25% growth for second straight year, revenue nears Rs 6,000 Cr in FY26",
+        "source": "Entrackr",
+        "url": "https://entrackr.com/news/spinny-posts-25-growth-for-second-straight-year-revenue-nears-rs-6000-cr-in-fy26-12963312",
+        "img": "https://img-cdn.publive.online/fit-in/1200x675/entrackr/media/media_files/2026/12/30/spinny-2026-12-30-11-56-42.png",
+        "why": "The used-car platform's revenue hit Rs 5,820 Cr, with losses narrowing to about 8.1% of revenue."
       }
     ]
   },
@@ -144,24 +143,25 @@ const NEWS = [
     "topic": "Indian business",
     "stories": [
       {
-        "title": "Sensex jumps 703 points, Nifty gains 231 on final trading day of 2026",
-        "source": "The Pioneer",
-        "url": "https://dailypioneer.com/business/sensex-jumps-703-points-nifty-gains-231-on-final-trading-day-of-2026",
-        "why": "A late rally, but both indices still posted their first annual decline in 11 years: Sensex down 3.48%."
+        "title": "GST collections surge 24% to Rs 2.16 lakh crore in December",
+        "source": "IANS",
+        "url": "https://ianslive.in/gst-collections-surge-24-pc-to-rs-216-lakh-crore-in-dec--20270101130150",
+        "img": "https://d2lnbwhcsmj8tp.cloudfront.net/ianslive_watermark/202701014068604.jpg",
+        "why": "Imports drove it, up 38.3%; net GST after refunds rose 19.9% to Rs 1.75 lakh crore."
       },
       {
-        "title": "PLI-Auto Payouts Accelerate While EV Car Import Scheme Gets Zero Applications",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/pli-auto-payouts-accelerate-while-ev-car-import-scheme-gets-zero-applications-136923",
-        "img": "https://img.autocarpro.in/autocarpro/7f9e4631-3c30-42b3-970e-9a51aab7bf33_ACI-Image-_3_.png",
-        "why": "PLI-Auto investment hit ₹52,806 crore, 24.2% over target; the EV import scheme drew no applicants."
+        "title": "NPCI extends UPI market share cap deadline, December transactions hit record 2,585 Cr",
+        "source": "Inc42",
+        "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+        "img": "https://asset.inc42.com/2027/01/soc-40.jpg",
+        "why": "Apps get until 31 Dec 2027 to meet the 30% cap; December UPI value was ₹32.4 lakh Cr."
       },
       {
-        "title": "Automobiles Drive 57% of India's Old Steel Scrap as Domestic Specialty Steel Capacity Ramps Up",
-        "source": "Autocar Professional",
-        "url": "https://www.autocarpro.in/news/automobiles-drive-57-percent-of-indias-old-steel-scrap-as-domestic-specialty-steel-capacity-ramps-up-136925",
-        "img": "https://img.autocarpro.in/autocarpro/b1e40a9f-19e2-4050-87fc-e090ef23ae2e_ACI-Image-_4_.png",
-        "why": "India used 35.6 MT of scrap in FY2025 but generated 26 MT, importing the 9.6 MT gap."
+        "title": "The climb to $1 Tn: what 2027 holds for India's startups and digital economy",
+        "source": "Inc42",
+        "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy",
+        "img": "https://asset.inc42.com/2026/12/The-2027-Forecast-2027_-socl0.jpg",
+        "why": "Inc42 projects startup funding to grow about 9% to $12.1 Bn, with AI overtaking fintech."
       }
     ]
   }
@@ -169,53 +169,8 @@ const NEWS = [
 
 const CALENDAR = [
   {
-    "day": "Fri 1 Jan",
-    "items": [
-      {
-        "time": "6:30 AM",
-        "title": "Run"
-      },
-      {
-        "time": "7:15 AM",
-        "title": "Shower + get ready"
-      },
-      {
-        "time": "7:40 AM",
-        "title": "Leave for work"
-      },
-      {
-        "time": "8:00 AM",
-        "title": "Work"
-      },
-      {
-        "time": "8:00 PM",
-        "title": "Leave office"
-      },
-      {
-        "time": "8:30 PM",
-        "title": "Dinner"
-      },
-      {
-        "time": "9:00 PM",
-        "title": "Walk / unwind"
-      },
-      {
-        "time": "9:30 PM",
-        "title": "Bedtime: be in bed"
-      },
-      {
-        "time": "10:00 PM",
-        "title": "Asleep"
-      }
-    ]
-  },
-  {
     "day": "Sat 2 Jan",
     "items": [
-      {
-        "time": "6:00 AM",
-        "title": "Wake up"
-      },
       {
         "time": "6:30 AM",
         "title": "Run"
@@ -388,6 +343,51 @@ const CALENDAR = [
         "title": "Asleep"
       }
     ]
+  },
+  {
+    "day": "Wed 6 Jan",
+    "items": [
+      {
+        "time": "6:00 AM",
+        "title": "Wake up"
+      },
+      {
+        "time": "6:30 AM",
+        "title": "Run"
+      },
+      {
+        "time": "7:15 AM",
+        "title": "Shower + get ready"
+      },
+      {
+        "time": "7:40 AM",
+        "title": "Leave for work"
+      },
+      {
+        "time": "8:00 AM",
+        "title": "Work"
+      },
+      {
+        "time": "8:00 PM",
+        "title": "Leave office"
+      },
+      {
+        "time": "8:30 PM",
+        "title": "Dinner"
+      },
+      {
+        "time": "9:00 PM",
+        "title": "Walk / unwind"
+      },
+      {
+        "time": "9:30 PM",
+        "title": "Bedtime: be in bed"
+      },
+      {
+        "time": "10:00 PM",
+        "title": "Asleep"
+      }
+    ]
   }
 ];
 
@@ -410,7 +410,7 @@ const RACING = {
       "what": "MotoGP: Thai GP, Buriram (season opener)"
     }
   ],
-  "note": "Off-season. From 2027 the Sunday GP moves to 15:00 local and the Sprint to 16:00, and the warm-up is dropped. Qatar GP at Lusail follows on 12–14 Mar 2027.",
+  "note": "Off-season. Team launches: Trackhouse 14 Jan, Gresini 17 Jan, Ducati 18 Jan, Aprilia 10 Feb. From 2027 the Sunday GP moves to 15:00 local and the Sprint to 16:00. Qatar GP at Lusail follows on 12–14 Mar 2027.",
   "source": {
     "name": "motogp.com: 2027 pre-season dates",
     "url": "https://www.motogp.com/en/news/2026/09/02/2027-motogp-pre-season-dates-confirmed/1088122"
@@ -430,10 +430,10 @@ const STRAVA = {
 
 const MUSIC = {
   "song": {
-    "title": "If U Ever",
-    "artist": "Overmono",
-    "id": "2Iw3SxqKRZdD1fCqoP0ynP",
-    "why": "Brothers Tom and Ed Russell's UK breakbeat-house, a close neighbour to the Bicep in your recent plays."
+    "title": "Maria También",
+    "artist": "Khruangbin",
+    "id": "5EvSpCCDpZOJvFwr4ZWSk0",
+    "why": "The Houston trio's psychedelic funk with a Middle Eastern tint, in step with the Glass Beams and Habibi Funk in your recent plays."
   },
   "playlist": {
     "name": "Weekly Trance Discovery",
@@ -442,56 +442,58 @@ const MUSIC = {
   },
   "lately": [
     "Lapgan",
-    "BICEP",
-    "DOVE",
-    "Kehina"
+    "America",
+    "Rod Stewart",
+    "Fleetwood Mac",
+    "Pink Floyd",
+    "Gerry Rafferty"
   ]
 };
 
 const LEARN = {
-  "term": "Feature-line run-out: ending a crease gracefully",
-  "body": "A feature line or crease is a G0 edge: the two surfaces meet in position but not in tangent, so a highlight breaks sharply across it. Every crease has to end somewhere, and the run-out is where that tangent break relaxes back to G1 or G2, normally by growing the crease radius until the two sides blend into one smooth surface. Done badly, the fade leaves a lump, a flat spot or a wavy highlight, because the two surfaces are fighting over the same area of sheet; done well, the highlight tapers to nothing along a curve you chose. Designers therefore decide early whether a line fades out, dies into a shut line or lamp, or wraps around a corner, since each needs a different patch layout and control-point budget. The idea that any line can simply 'fade away' is overstated: in stamped sheet metal, springback and minimum die radii soften short fades, so many production lines end at a panel break instead.",
+  "term": "Parting lines: choosing where the mould splits",
+  "body": "The parting line is where the two halves of a mould, cavity and core, meet, so every moulded part carries a witness line there and is prone to flash and slight mismatch along it. Its position follows from the draw direction: the line normally runs around the part's silhouette, its widest outline seen along the axis the tool opens, so both halves can pull away without undercuts. Designers therefore treat it as a design decision, placing it on a sharp edge, a step or a reveal rather than across a smooth curved face, where any mismatch breaks the highlight. A flat, planar parting line is the cheapest and most durable to tool; a stepped or 3D line adds machining cost and wears faster. The idea that a good toolmaker can make the line disappear is overstated: it can be kept very small, but it still catches light, so the better move is to hide it on an edge that already exists.",
   "diagram": {
     "type": "flow",
     "steps": [
       {
-        "label": "G0 crease",
-        "note": "Sharp tangent break, crisp highlight"
+        "label": "Pull dir",
+        "note": "Fix the direction the tool opens"
       },
       {
-        "label": "Radius up",
-        "note": "Crease radius grows along the run-out"
+        "label": "Silhouette",
+        "note": "Find the widest outline along that axis"
       },
       {
-        "label": "G2 blend",
-        "note": "Sides merge into one smooth surface",
+        "label": "On edge",
+        "note": "Put the split on a sharp edge or step",
         "hl": true
       },
       {
-        "label": "Or break",
-        "note": "End the line at a shut line or lamp"
+        "label": "Flatten",
+        "note": "Flat lines are cheapest; steps cost more"
       }
     ],
-    "caption": "Decide where every crease ends before you model it"
+    "caption": "Let the silhouette decide where the mould splits"
   },
   "past": [
+    "Feature-line run-out: ending a crease gracefully",
     "Anisotropic finishes: brushed metal and directional highlights",
     "Weber's law: designing above the just-noticeable difference",
     "Reveals and shadow gaps: featuring the joint",
-    "Figure–ground: designing the negative space",
-    "Ellipse degree and the minor-axis rule"
+    "Figure–ground: designing the negative space"
   ]
 };
 
 const DESIGN = {
-  "name": "Ducati Monster 900 (M900)",
-  "designer": "Miguel Galluzzi, Ducati",
-  "year": "1993",
-  "why": "Galluzzi built the Monster from existing parts, a 900SS engine and a frame derived from the 888 superbike, and stripped everything else away so the tank, trellis frame and air-cooled V-twin became the whole design. It showed that a naked bike could be an identity rather than a cheap stripped-down version, and the muscular tank-over-frame silhouette it set still defines the family.",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/Ducati_Monster_900_del_1993.jpg?width=1200",
+  "name": "Lamborghini Miura P400",
+  "designer": "Marcello Gandini, Bertone",
+  "year": "1966",
+  "why": "Gandini wrapped a low, taut body barely over a metre tall around a V12 mounted transversely behind the cabin, a layout that set the template for the mid-engined supercar. Its details, the eyelash vents around the headlamps and the louvred engine cover, are decoration that also breathes, and the profile reads as one continuous gesture from nose to tail.",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1968_Lamborghini_Miura_P400.jpg?width=1200",
   "imgCredit": {
     "name": "Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Ducati_Monster_900_del_1993.jpg"
+    "url": "https://commons.wikimedia.org/wiki/File:1968_Lamborghini_Miura_P400.jpg"
   }
 };
 
@@ -564,14 +566,18 @@ const LAUNCHES = {
       "price": "₹9.79–12.99 lakh (est.)"
     },
     {
+      "model": "Norton Manx R and Atlas (India debut)",
+      "when": "28 Jan 2027",
+      "price": "Not yet announced"
+    },
+    {
       "model": "Nissan Patrol (bookings open)",
       "when": "Jan 2027",
       "price": "~₹1.75–1.8 crore (est.)"
     }
   ],
   "source": {
-    "name": "Autocar India: upcoming EV launches in 2027",
-    "url": "https://www.autocarindia.com/car-news/upcoming-ev-launches-in-2027-441587"
+    "name": "Autocar India: upcoming EV launches and Norton India launch",
+    "url": "https://www.autocarindia.com/bike-news/norton-motorcycles-india-launch-on-january-28-441698"
   }
 };
-
